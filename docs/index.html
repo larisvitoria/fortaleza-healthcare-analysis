@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Quem está longe do cuidado? · Acesso a UBS, UPAs e hospitais em Fortaleza</title>
+  <meta name="description" content="Painel interativo sobre a distância e a sobrecarga das UBS, UPAs e hospitais do SUS em Fortaleza, por faixa de renda e por bairro.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M12 4h8v8h8v8h-8v8h-8v-8H4v-8h8z' fill='%23B3282D'/%3E%3C/svg%3E">
+
+  <!-- Fontes do brand kit: Fraunces (títulos), IBM Plex Sans (texto) e IBM Plex Mono (números) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;600&display=swap">
+
+  <style>
+    /* Identidade visual (brand kit) */
+    :root {
+      --tinta: #2B2220;
+      --papel: #F8F4EC;
+      --cruz: #B3282D;
+      --vinho: #6E1A22;
+      --cuidado: #3E6B68;
+      --cinza: #6B5F58;
+      --traco: #E6DED1;
+      --traco-forte: #CFC5B6;
+
+      --serifa: "Fraunces", Georgia, serif;
+      --texto: "IBM Plex Sans", system-ui, sans-serif;
+      --mono: "IBM Plex Mono", ui-monospace, monospace;
+
+      color-scheme: light;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--papel);
+      color: var(--tinta);
+      font: 400 1rem/1.6 var(--texto);
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--vinho); text-underline-offset: 3px; }
+    a:hover { color: var(--cruz); }
+    :focus-visible { outline: 3px solid var(--cuidado); outline-offset: 3px; border-radius: 4px; }
+
+    .pagina { max-width: 1340px; margin: 0 auto; padding: 0 clamp(1rem, 3vw, 2rem); }
+
+    .pular {
+      position: absolute; left: -999px; top: 0.5rem; z-index: 100;
+      background: var(--tinta); color: var(--papel); padding: 0.6rem 1rem; border-radius: 6px;
+    }
+    .pular:focus { left: 0.5rem; }
+
+    /* Cabeçalho */
+    .topo {
+      display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: center;
+      padding-block: clamp(2rem, 6vw, 4.5rem) clamp(1.5rem, 3vw, 2.5rem);
+    }
+    .selo {
+      font: 500 0.78rem/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--cinza);
+      margin: 0 0 1.2rem;
+    }
+    h1 {
+      font: 700 clamp(2.4rem, 7vw, 4.6rem)/1.02 var(--serifa); letter-spacing: -0.01em;
+      margin: 0 0 1rem; max-width: 12ch;
+    }
+    .subtitulo {
+      font: 700 clamp(1.1rem, 2.4vw, 1.5rem)/1.3 var(--serifa); color: var(--cruz); margin: 0 0 1.5rem;
+    }
+    .resumo { max-width: 70ch; margin: 0; color: var(--tinta); font-size: 1.05rem; }
+    .motivo { width: clamp(150px, 22vw, 260px); height: auto; }
+
+    .principios {
+      list-style: none; counter-reset: p; margin: 1.6rem 0 0; padding: 0;
+      display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; color: var(--cinza); font-size: 0.95rem;
+    }
+    .principios li { counter-increment: p; }
+    .principios li::before { content: counter(p) ". "; font-family: var(--mono); font-weight: 500; color: var(--tinta); }
+
+    /* Barra de controles (sempre visível) */
+    .barra {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(248, 244, 236, 0.96); backdrop-filter: blur(6px);
+      border-top: 1px solid var(--traco-forte); border-bottom: 1px solid var(--traco-forte);
+    }
+    .barra__interno {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem 1.8rem; padding-block: 0.7rem;;
+    }
+    .grupo { display: flex; align-items: center; gap: 0.7rem; }
+    .rotulo { font: 600 0.72rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--cinza); }
+
+    .segmentado { display: inline-flex; border: 1.5px solid var(--tinta); border-radius: 999px; overflow: hidden; }
+    .segmentado label { position: relative; cursor: pointer; }
+    .segmentado input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+    .segmentado span {
+      display: block; padding: 0.42rem 0.95rem; font: 600 0.88rem/1.2 var(--texto);
+      transition: background 0.15s, color 0.15s;
+    }
+    .segmentado label + label span { border-left: 1.5px solid var(--tinta); }
+    .segmentado input:checked + span { background: var(--tinta); color: var(--papel); }
+    .segmentado input:not(:checked):hover + span { background: var(--traco); }
+    .segmentado label:has(input:focus-visible) { outline: 3px solid var(--cuidado); outline-offset: -3px; }
+
+    .reiniciar {
+      margin-left: auto; cursor: pointer; border: 1.5px solid var(--vinho); color: var(--vinho); background: transparent;
+      font: 600 0.88rem/1.2 var(--texto); padding: 0.42rem 1rem; border-radius: 999px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .reiniciar:hover { background: var(--vinho); color: var(--papel); }
+
+    /* Painel */
+    .dica {  margin: 1.4rem 0 0.4rem; color: var(--cinza); font-size: 0.95rem; }
+    #painel {
+      display: flex; justify-content: center; overflow-x: auto; padding: 0.5rem 0 2.5rem; min-height: 24rem;
+    }
+    /* Os controles do Vega ficam escondidos: usamos os da barra acima */
+    #painel .vega-bindings { display: none; }
+    #painel canvas, #painel svg { max-width: none; }
+
+    .estado { align-self: center; text-align: center; color: var(--cinza); }
+    .estado strong { display: block; font: 700 1.2rem/1.3 var(--serifa); color: var(--tinta); margin-bottom: 0.4rem; }
+    .estado code { font-family: var(--mono); font-size: 0.85em; background: var(--traco); padding: 0.1em 0.4em; border-radius: 4px; }
+    .estado--erro strong { color: var(--vinho); }
+    .giro {
+      width: 34px; height: 34px; margin: 0 auto 1rem; border-radius: 50%;
+      border: 3px solid var(--traco-forte); border-top-color: var(--cruz); animation: gira 0.9s linear infinite;
+    }
+    @keyframes gira { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .giro { animation-duration: 3s; } html { scroll-behavior: auto; } }
+
+    /* Dica flutuante dos gráficos (tooltip) */
+    #vg-tooltip-element.vg-tooltip {
+      font-family: var(--texto); font-size: 12.5px; color: var(--tinta);
+      background: var(--papel); border: 1px solid var(--traco-forte); border-radius: 8px;
+      box-shadow: 0 6px 20px rgba(43, 34, 32, 0.16); padding: 9px 12px;
+    }
+    #vg-tooltip-element.vg-tooltip table tr td.key { color: var(--cinza); }
+    #vg-tooltip-element.vg-tooltip table tr td.value { font-family: var(--mono); font-weight: 500; }
+
+    /* Nota metodológica */
+    .nota { border-top: 1px solid var(--traco-forte); padding: 2.5rem 0 1rem; }
+    .nota h2 { font: 700 clamp(1.6rem, 3.5vw, 2.1rem)/1.15 var(--serifa); margin: 0 0 1.5rem; }
+    .nota h3 { font: 600 0.78rem/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--cinza); margin: 2rem 0 0.8rem; }
+    .nota dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.4rem 2.4rem; margin: 0; }
+    .nota dt { font: 700 1.05rem/1.3 var(--serifa); margin-bottom: 0.25rem; }
+    .nota dd { margin: 0; color: #4a3f3b; }
+    .nota ul { margin: 0; padding-left: 1.2rem; max-width: 80ch; color: #4a3f3b; }
+    .nota li + li { margin-top: 0.4rem; }
+
+    /* Rodapé */
+    .rodape {
+      margin-top: 2.5rem; padding-block: 1.6rem 2.5rem; border-top: 1px solid var(--traco-forte);
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; color: var(--cinza); font-size: 0.9rem;
+    }
+    .rodape p { margin: 0; }
+    .rodape strong { color: var(--tinta); font-weight: 600; }
+
+    /* Telas pequenas */
+    @media (max-width: 720px) {
+      .topo { grid-template-columns: 1fr; }
+      .motivo { display: none; }
+      .barra__interno { gap: 0.5rem 1rem; }
+      .grupo { flex-wrap: wrap; gap: 0.35rem; }
+      .reiniciar { margin-left: 0; }
+      .segmentado span { padding: 0.4rem 0.75rem; }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="pular" href="#painel">Pular para o painel</a>
+
+  <header class="pagina topo">
+    <div>
+      <p class="selo">Visualização de dados · 2026.2</p>
+      <h1>Quem está longe do cuidado?</h1>
+      <p class="subtitulo">Acesso a UBS, UPAs e hospitais em Fortaleza.</p>
+      <p class="resumo">
+        Cada setor censitário de Fortaleza foi ligado à UBS, à UPA e ao hospital do SUS mais próximos.
+        O painel mostra onde a rede deixa mais gente longe ou sobrecarregada, e quanto disso recai sobre quem tem menos renda.
+      </p>
+    </div>
+  </header>
+
+  <div class="barra">
+    <div class="pagina barra__interno" role="group" aria-label="Controles do painel">
+      <div class="grupo" role="radiogroup" aria-labelledby="rotulo-nivel">
+        <span class="rotulo" id="rotulo-nivel">Nível de cuidado</span>
+        <div class="segmentado">
+          <label><input type="radio" name="nivel" value="UBS" checked><span>UBS</span></label>
+          <label><input type="radio" name="nivel" value="UPA"><span>UPA</span></label>
+          <label><input type="radio" name="nivel" value="Hospital"><span>Hospital</span></label>
+        </div>
+      </div>
+
+      <div class="grupo" role="radiogroup" aria-labelledby="rotulo-base">
+        <span class="rotulo" id="rotulo-base">Distância medida em</span>
+        <div class="segmentado">
+          <label><input type="radio" name="base" value="Linha reta" checked><span>Linha reta</span></label>
+          <label><input type="radio" name="base" value="Pelas vias"><span>Pelas vias</span></label>
+        </div>
+      </div>
+
+      <button type="button" class="reiniciar" id="reiniciar">Reiniciar painel</button>
+    </div>
+  </div>
+
+  <main class="pagina">
+    <p class="dica">
+        Clique em um bairro ou em uma faixa de renda para filtrar os outros gráficos. Duplo clique limpa a seleção.
+    </p>
+
+    <div class="barra"></div>
+
+
+    <section id="painel" aria-label="Painel de gráficos interativos" aria-busy="true">
+      <div class="estado" id="estado">
+        <div class="giro" aria-hidden="true"></div>
+        <strong>Carregando o painel…</strong>
+        <span>Os dados são lidos uma única vez.</span>
+      </div>
+      <noscript>Este painel precisa de JavaScript para funcionar.</noscript>
+    </section>
+
+    <section class="nota" aria-labelledby="titulo-nota">
+      <h2 id="titulo-nota">Como ler este painel</h2>
+      <dl>
+        <div>
+          <dt>Setor censitário</dt>
+          <dd>A unidade de análise é o setor do Censo 2022 (IBGE). Cada setor é ligado à unidade de saúde mais próxima de cada nível, medindo a partir do centro do setor.</dd>
+        </div>
+        <div>
+          <dt>Nível de cuidado</dt>
+          <dd>UBS (atenção básica), UPA (urgência) e hospital. Os dados vêm do CNES/DATASUS, com unidades ativas e com atendimento SUS.</dd>
+        </div>
+        <div>
+          <dt>Distância</dt>
+          <dd>Em linha reta ou pelas vias (malha viária do OpenStreetMap). Distância não é tempo de deslocamento nem garante vaga no atendimento.</dd>
+        </div>
+        <div>
+          <dt>Carga</dt>
+          <dd>População dos setores que têm aquela unidade como a mais próxima. Mostra de quantas pessoas a unidade é a referência geográfica, não a capacidade dela.</dd>
+        </div>
+        <div>
+          <dt>Desassistência</dt>
+          <dd>Cada setor é classificado como adequado, moderado ou severo conforme o limiar de distância do nível (as linhas verticais das curvas). O limiar é mais rígido em setores vulneráveis.</dd>
+        </div>
+        <div>
+          <dt>Renda</dt>
+          <dd>Rendimento nominal médio do responsável pelo domicílio, em faixas de salário mínimo (SM). Setores sem informação de renda ficam fora das barras de renda, e o texto do gráfico informa quantas pessoas são.</dd>
+        </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="pagina rodape">
+    <p>
+      <strong>Larissa Vitória Santos Menezes</strong> e <strong>Maria Cecília Alves Castro</strong><br>
+      Professora: Dr.ª Emanuele Marques Rodrigues Santos
+    </p>
+    <p>
+      Universidade Federal do Ceará · Visualização de Dados 2026.2<br>
+      Fontes: <a href="https://www.ibge.gov.br/" rel="noopener">IBGE (Censo 2022)</a> e
+      <a href="https://cnes.datasus.gov.br/" rel="noopener">CNES/DATASUS</a>
+    </p>
+  </footer>
+
+  <!-- Vega, Vega-Lite e Vega-Embed. A versão do Vega-Lite é a mesma que o Altair usou para gerar os gráficos. -->
+  <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
+
+  <script>
+    "use strict";
+
+    // Configuração
+    const ESPECIFICACOES = {
+      largo: "specs/painel_largo.json",
+      estreito: "specs/painel_estreito.json",
+    };
+    const LARGURA_MINIMA_LARGO = 1340;    // Em telas mais estreitas, usa o painel de uma coluna
+    const PADRAO = { nivel: "UBS", base: "Linha reta" };
+
+    // Números no formato brasileiro (1.592.122 e 44,6)
+    const LOCALE_PT_BR = { decimal: ",", thousands: ".", grouping: [3], currency: ["R$", ""] };
+
+    // Estado
+    const estado = { ...PADRAO };
+    let leiauteAtual = null;
+    let visao = null;                    // A "view" do Vega, usada para mudar os controles
+    let montagem = 0;                    // Evita que duas montagens simultâneas se atropelem
+    const cacheEspecificacoes = new Map();
+
+    const areaPainel = document.getElementById("painel");
+
+    // Utilitários
+    const escolherLeiaute = () =>
+      document.documentElement.clientWidth >= LARGURA_MINIMA_LARGO ? "largo" : "estreito";
+
+    function mostrarMensagem(titulo, detalhe, erro = false) {
+      areaPainel.setAttribute("aria-busy", erro ? "false" : "true");
+      areaPainel.replaceChildren();
+      const caixa = document.createElement("div");
+      caixa.className = "estado" + (erro ? " estado--erro" : "");
+      caixa.id = "estado";
+      if (!erro) {
+        const giro = document.createElement("div");
+        giro.className = "giro";
+        giro.setAttribute("aria-hidden", "true");
+        caixa.append(giro);
+      }
+      const forte = document.createElement("strong");
+      forte.textContent = titulo;
+      caixa.append(forte);
+      if (detalhe) {
+        const texto = document.createElement("span");
+        texto.innerHTML = detalhe;
+        caixa.append(texto);
+      }
+      areaPainel.append(caixa);
+    }
+
+    // Espera as fontes ficarem prontas (o canvas desenha com a fonte que já carregou)
+    async function aguardarFontes() {
+      if (!document.fonts || !document.fonts.load) return;
+      const pedidos = [
+        '700 18px Fraunces', '400 12px "IBM Plex Sans"', '600 12px "IBM Plex Sans"', '500 11px "IBM Plex Mono"',
+      ].map((fonte) => document.fonts.load(fonte));
+      const limite = new Promise((resolver) => setTimeout(resolver, 2500));
+      await Promise.race([Promise.allSettled(pedidos), limite]);
+    }
+
+    async function carregarEspecificacao(leiaute) {
+      if (!cacheEspecificacoes.has(leiaute)) {
+        const resposta = await fetch(ESPECIFICACOES[leiaute]);
+        if (!resposta.ok) throw new Error(`HTTP ${resposta.status} em ${ESPECIFICACOES[leiaute]}`);
+        cacheEspecificacoes.set(leiaute, await resposta.text());
+      }
+      // Cada montagem recebe uma cópia nova (o Vega-Embed pode alterar o objeto)
+      return JSON.parse(cacheEspecificacoes.get(leiaute));
+    }
+
+    // Montagem do painel
+    async function montar(leiaute) {
+      const minhaVez = ++montagem;
+      mostrarMensagem("Carregando o painel…", "Os dados são lidos uma única vez.");
+      try {
+        const [especificacao] = await Promise.all([carregarEspecificacao(leiaute), aguardarFontes()]);
+        if (minhaVez !== montagem) return;    // Chegou outra montagem mais nova
+
+        areaPainel.replaceChildren();
+        const resultado = await vegaEmbed(areaPainel, especificacao, {
+          renderer: "canvas",
+          actions: false,
+          formatLocale: LOCALE_PT_BR,
+        });
+        if (minhaVez !== montagem) { resultado.finalize(); return; }
+
+        if (visao) visao.finalize();
+        visao = resultado.view;
+        leiauteAtual = leiaute;
+        areaPainel.setAttribute("aria-busy", "false");
+
+        // Aplica ao painel o que já está escolhido na barra de controles
+        await visao.signal("nivel", estado.nivel).signal("base", estado.base).runAsync();
+      } catch (erro) {
+        console.error(erro);
+        mostrarMensagem(
+          "Não foi possível carregar o painel",
+          `Se você abriu o arquivo direto no navegador, rode <code>python3 -m http.server</code> dentro da pasta
+           <code>docs</code> e acesse <code>localhost:8000</code>.<br>Detalhe: ${String(erro.message || erro)}`,
+          true,
+        );
+      }
+    }
+
+    // Controles
+    function aplicarControle(nome, valor) {
+      estado[nome] = valor;
+      if (visao) visao.signal(nome, valor).runAsync();
+    }
+
+    document.querySelectorAll('input[name="nivel"], input[name="base"]').forEach((entrada) => {
+      entrada.addEventListener("change", () => aplicarControle(entrada.name, entrada.value));
+    });
+
+    // Reiniciar: limpa as seleções (bairro e faixa de renda) e volta os controles ao padrão
+    document.getElementById("reiniciar").addEventListener("click", async () => {
+      for (const [nome, valor] of Object.entries(PADRAO)) {
+        estado[nome] = valor;
+        document.querySelector(`input[name="${nome}"][value="${valor}"]`).checked = true;
+      }
+      if (!visao) return;
+      for (const armazem of ["bairro_store", "faixa_store"]) {
+        visao.change(armazem, vega.changeset().remove(() => true));
+      }
+      await visao.signal("nivel", PADRAO.nivel).signal("base", PADRAO.base).runAsync();
+    });
+
+    // Troca de painel quando a janela cruza o limite entre largo e estreito
+    let esperaRedimensionar;
+    window.addEventListener("resize", () => {
+      clearTimeout(esperaRedimensionar);
+      esperaRedimensionar = setTimeout(() => {
+        const novo = escolherLeiaute();
+        if (novo !== leiauteAtual) montar(novo);
+      }, 250);
+    });
+
+    montar(escolherLeiaute());
+  </script>
+</body>
+</html>
