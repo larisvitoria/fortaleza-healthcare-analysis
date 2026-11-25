@@ -18,14 +18,14 @@ Este guia tem o objetivo de orientar quem vai consumir os arquivos de saída, ge
 
 Os níveis de saúde aparecem nos nomes de colunas com os sufixos `ubs`, `upa` e `hosp`.
 
-Para análise em SIG, o notebook também gera `data/output/qgis/analise_fortaleza.gpkg`.
+Para análise em SIG, o notebook também gera `docs/data/qgis/analise_fortaleza.gpkg`.
 
 ## **Convenções**
 
-* **Sistemas de coordenadas.** Os GeoJSON e as colunas `lon`/`lat` estão em WGS 84 (EPSG:4326), para desenho no D3. As colunas `x`/`y` estão em metros, em SIRGAS 2000 / UTM 24S (EPSG:31984), para distâncias e simulações.
+* **Sistemas de coordenadas.** Os GeoJSON e as colunas `lon`/`lat` estão em WGS 84 (EPSG:4326), para desenho no Vega-Lite. As colunas `x`/`y` estão em metros, em SIRGAS 2000 / UTM 24S (EPSG:31984), para distâncias e simulações.
 * **Distâncias** em metros, inteiras.
-* **Códigos como texto.** `CD_SETOR` e `CD_BAIRRO` são identificadores. Em D3, é recomendado ler como texto para que as junções com as propriedades do GeoJSON funcionem.
-* **Booleanos** no CSV aparecem como `True` e `False` (com inicial maiúscula), que o D3 não converte; compare com o texto, como no exemplo abaixo.
+* **Códigos como texto.** `CD_SETOR` e `CD_BAIRRO` são identificadores. Ao ler no Vega-Lite, declare esses campos como texto em `format.parse`, para que as junções com as propriedades do GeoJSON funcionem.
+* **Booleanos** no CSV aparecem como `True` e `False` (com inicial maiúscula). Compare-os com o texto, como no exemplo abaixo.
 * **Valores ausentes** aparecem como campo vazio (por exemplo, `renda` de setores com dado suprimido).
 
 ## `setores.csv`
@@ -133,33 +133,46 @@ Registra a data de geração, os CRS, a contagem de setores e a população, os 
 
 * **Bairros.** Os setores cujo nome de bairro não existe na malha de bairros foram associados ao bairro que contém o seu ponto interno (por exemplo, o Dendê consta em Rachel de Queiroz).
 
-## **Exemplo de leitura em D3**
+## **Exemplo de leitura em Vega-Lite**
 
-```js
-const setores = await d3.csv("setores.csv", (d) => ({
-  ...d3.autoType(d),
-  CD_SETOR: d.CD_SETOR,       // identificadores como texto
-  CD_BAIRRO: d.CD_BAIRRO,
-  vulneravel: d.vulneravel === "True",   // booleano em texto
-}));
-const bairros = await d3.json("bairros.geojson");
-const unidades = await d3.csv("unidades.csv", (d) => ({ ...d3.autoType(d), em_fortaleza: d.em_fortaleza === "True" }));
-const unidadePorId = new Map(unidades.map((u) => [u.id, u]));
+No Vega-Lite, a leitura é declarada na própria especificação: `data.url` aponta para o arquivo, e `format.parse` define o tipo de cada coluna. O exemplo soma a população em desassistência severa de UPA, pela via:
 
-// População em desassistência severa de UPA, pela via
-const pop = d3.sum(setores.filter((s) => s.cls_via_upa === 2), (s) => s.populacao);
+```json
+{
+  "data": {
+    "url": "setores.csv",
+    "format": {
+      "type": "csv",
+      "parse": {
+        "CD_SETOR": "string",
+        "CD_BAIRRO": "string",
+        "populacao": "number",
+        "cls_via_upa": "number"
+      }
+    }
+  },
+  "transform": [
+    { "filter": "datum.cls_via_upa === 2" },
+    { "aggregate": [{ "op": "sum", "field": "populacao", "as": "pop" }] }
+  ],
+  "mark": "text",
+  "encoding": { "text": { "field": "pop", "type": "quantitative" } }
+}
 ```
 
-O `d3.autoType` converte números e transforma campos vazios em `null`.
+Em `parse`, `"number"` converte o texto em número, e campos vazios viram `null`. `"string"` mantém o texto, como nos identificadores. Para os booleanos em texto, a comparação é feita com o texto, por exemplo `datum.vulneravel === 'True'` em um `filter`. Os demais arquivos seguem o mesmo padrão.
 
 ## **Uso no QGIS**
 
-`data/output/qgis/analise_fortaleza.gpkg` reúne, em um só arquivo, três camadas já unidas e prontas para abrir (Camada > Adicionar camada > Adicionar camada vetorial):
+`docs/data/qgis/analise_fortaleza.gpkg` reúne, em um só arquivo, seis camadas já unidas e prontas para abrir (Camada > Adicionar camada > Adicionar camada vetorial):
 
 | Camada | Geometria | Conteúdo |
 |---|---|---|
 | `setores` | Polígono | Todas as colunas de `setores.csv`, mais `nome_un_*`, `carga_un_*`, `nome_un_via_*` e `carga_un_via_*` (nome e carga da unidade mais próxima de cada nível, em linha reta e pela via) |
 | `bairros` | Polígono | As propriedades de `bairros.geojson` |
 | `unidades` | Ponto | As colunas de `unidades.csv`, mais `tipo` (código de tipo de unidade do CNES) |
+| `centroides` | Ponto | Centroide de cada setor, com `CD_SETOR`, `CD_BAIRRO`, `nome_bairro`, `populacao`, `renda_sm` e coordenadas |
+| `linhas_retas` | Linha | Segmento reto do centroide de cada setor até a unidade mais próxima, por nível (uma linha por setor e nível), com distância, unidade e classe |
+| `vias_ligacao` | Linha | Percurso pela malha viária até a unidade mais próxima, por nível (uma linha por setor e nível), com distância, unidade e classe |
 
 Diferenças em relação aos arquivos da aplicação: a geometria é a original (sem simplificação), todas as camadas estão em SIRGAS 2000 / UTM 24S (EPSG:31984, em metros), e os booleanos são booleanos de verdade, e não texto.
