@@ -103,12 +103,67 @@
     .segmentado input:not(:checked):hover + span { background: var(--traco); }
     .segmentado label:has(input:focus-visible) { outline: 3px solid var(--cuidado); outline-offset: -3px; }
 
+    .acoes { margin-left: auto; display: flex; gap: 0.6rem; flex-wrap: wrap; }
+
     .reiniciar {
-      margin-left: auto; cursor: pointer; border: 1.5px solid var(--vinho); color: var(--vinho); background: transparent;
+      cursor: pointer; border: 1.5px solid var(--vinho); color: var(--vinho); background: transparent;
       font: 600 0.88rem/1.2 var(--texto); padding: 0.42rem 1rem; border-radius: 999px;
       transition: background 0.15s, color 0.15s;
     }
     .reiniciar:hover { background: var(--vinho); color: var(--papel); }
+
+    .simular {
+      cursor: pointer; border: 1.5px solid var(--cuidado); color: var(--cuidado); background: transparent;
+      font: 600 0.88rem/1.2 var(--texto); padding: 0.42rem 1rem; border-radius: 999px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .simular:hover { background: var(--cuidado); color: var(--papel); }
+    .simular[aria-pressed="true"] { background: var(--cuidado); color: var(--papel); border-color: var(--cuidado); }
+
+    /* Controle desativado enquanto a simulação está ligada */
+    .segmentado--travado { opacity: 0.45; }
+    .segmentado--travado label { cursor: not-allowed; }
+
+    /* Cartão de resultado da simulação.
+       Fica fixo à direita, à altura do mapa: assim a leitura acompanha o clique sem rolar a página. */
+    .cartao {
+      position: fixed; right: clamp(0.4rem, 1vw, 0.9rem); top: 4.6rem; z-index: 30;
+      width: min(340px, 30vw); max-height: calc(100vh - 6rem); overflow-y: auto;
+      border: 2px solid var(--cuidado); border-radius: 10px; background: #fff;
+      padding: 1rem 1.15rem;
+      box-shadow: 0 10px 34px rgba(43, 34, 32, 0.2);
+    }
+    .cartao[hidden] { display: none; }
+    /* Durante a simulação a página encolhe para abrir o lado direito ao cartão,
+       em vez de ele cobrir o ranking e as barras de renda. */
+    @media (min-width: 1001px) {
+      body.com-cartao { padding-right: calc(min(340px, 30vw) + 1.4rem); }
+    }
+    /* Em telas estreitas não há lado: volta a ser um bloco no fluxo da página */
+    @media (max-width: 1000px) {
+      .cartao {
+        position: static; width: auto; max-height: none; margin: 0 0 1.5rem;
+        box-shadow: none;
+      }
+    }
+    .cartao h2 { font: 700 1.15rem/1.2 var(--serifa); margin: 0 0 0.15rem; }
+    .cartao .onde { font: 500 0.72rem/1.3 var(--mono); color: var(--cinza); margin: 0 0 0.8rem; }
+    .cartao .destaque { font: 700 2.1rem/1 var(--serifa); color: var(--cuidado); display: block; }
+    .cartao .frase { margin: 0.2rem 0 0; font-size: 0.93rem; line-height: 1.45; }
+    .cartao .numero { font-family: var(--mono); font-weight: 500; }
+    .cartao .blocos { margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid var(--traco); }
+    .cartao .blocos > div + div { margin-top: 0.9rem; }
+    .cartao h3 {
+      font: 600 0.68rem/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--cinza); margin: 0 0 0.35rem;
+    }
+    .cartao ul { margin: 0; padding: 0; list-style: none; font-size: 0.9rem; }
+    .cartao li + li { margin-top: 0.4rem; }
+    .cartao li strong { font-weight: 600; font-size: 0.85rem; }
+    .cartao .rodape-nota {
+      color: var(--cinza); font-size: 0.8rem; line-height: 1.4;
+      margin: 0.9rem 0 0; padding-top: 0.7rem; border-top: 1px solid var(--traco);
+    }
 
     /* Painel */
     .dica {  margin: 1.4rem 0 0.4rem; color: var(--cinza); font-size: 0.95rem; }
@@ -197,23 +252,25 @@
 
       <div class="grupo" role="radiogroup" aria-labelledby="rotulo-base">
         <span class="rotulo" id="rotulo-base">Distância medida em</span>
-        <div class="segmentado">
+        <div class="segmentado" id="segmentado-base">
           <label><input type="radio" name="base" value="Linha reta" checked><span>Linha reta</span></label>
           <label><input type="radio" name="base" value="Pelas vias"><span>Pelas vias</span></label>
         </div>
       </div>
 
-      <button type="button" class="reiniciar" id="reiniciar">Reiniciar painel</button>
+      <div class="acoes">
+        <button type="button" class="simular" id="simular" aria-pressed="false">Simular nova unidade</button>
+        <button type="button" class="reiniciar" id="reiniciar">Reiniciar painel</button>
+      </div>
     </div>
   </div>
 
   <main class="pagina">
-    <p class="dica">
-        Clique em um bairro ou em uma faixa de renda para filtrar os outros gráficos. Duplo clique limpa a seleção.
+    <p class="dica" id="dica">
+        Clique em uma unidade do mapa para ver o território que ela atende. Clique em um bairro ou em uma faixa de renda para filtrar os outros gráficos.
     </p>
 
-    <div class="barra"></div>
-
+    <section class="cartao" id="cartao" aria-live="polite" hidden></section>
 
     <section id="painel" aria-label="Painel de gráficos interativos" aria-busy="true">
       <div class="estado" id="estado">
@@ -272,6 +329,10 @@
   <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
   <script src="https://cdn.jsdelivr.net/npm/vega-embed@7.3.0"></script>
 
+  <!-- Conversão de longitude e latitude para metros (SIRGAS 2000 / UTM 24S) e motor da simulação -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/proj4js/2.19.10/proj4.js"></script>
+  <script src="simulacao.js"></script>
+
   <script>
     "use strict";
 
@@ -280,6 +341,13 @@
       largo: "specs/painel_largo.json",
       estreito: "specs/painel_estreito.json",
     };
+    const SINAL_CLIQUE = "ponto_clicado";
+    const SINAL_ITEM = "item_clicado";
+    // Mesma ordem do charts.ipynb: a classe 0 é "Adequada", a 2 é "Severa"
+    const CLASSES = ["Adequada", "Moderada", "Severa"];
+    // Um tom por nível de cuidado, igual ao COR_NIVEL do charts.ipynb. A cor do território
+    // vai pronta para o mapa, porque lá ela é usada como valor literal, sem escala.
+    const COR_NIVEL = { UBS: "#3E6B68", UPA: "#B8864B", Hospital: "#5B3A4A" };
     const LARGURA_MINIMA_LARGO = 1340;    // Em telas mais estreitas, usa o painel de uma coluna
     const PADRAO = { nivel: "UBS", base: "Linha reta" };
 
@@ -291,9 +359,29 @@
     let leiauteAtual = null;
     let visao = null;                    // A "view" do Vega, usada para mudar os controles
     let montagem = 0;                    // Evita que duas montagens simultâneas se atropelem
+    let modoSimulacao = false;
+    // Os dados originais de "bairros_longo" e "coordenadas" (ranking, dispersão e coordenadas
+    // paralelas), capturados a cada montagem, para recalcular durante a simulação e depois repor.
+    let baseBairrosLongo = null;
+    let baseCoordenadas = null;
+    // As linhas de "setores_longo" em linha reta, pela chave setor|nível|base, com os valores
+    // originais dos campos que a simulação altera; e as chaves alteradas pela simulação atual.
+    let linhasDosSetores = null;
+    let setoresAlterados = [];
     const cacheEspecificacoes = new Map();
 
     const areaPainel = document.getElementById("painel");
+    const areaCartao = document.getElementById("cartao");
+    const areaDica = document.getElementById("dica");
+    const botaoSimular = document.getElementById("simular");
+    const TEXTO_DICA = areaDica.textContent.trim();
+    const DICA_SIMULANDO =
+      "Clique em qualquer ponto do mapa para abrir ali uma unidade do nível escolhido. " +
+      "A simulação usa sempre a distância em linha reta.";
+
+    const numero = new Intl.NumberFormat("pt-BR");
+    const decimal = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+    const grau = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 5, maximumFractionDigits: 5 });
 
     // Utilitários
     const escolherLeiaute = () =>
@@ -334,12 +422,63 @@
 
     async function carregarEspecificacao(leiaute) {
       if (!cacheEspecificacoes.has(leiaute)) {
-        const resposta = await fetch(ESPECIFICACOES[leiaute]);
+        // "no-cache" obriga o navegador a confirmar com o servidor se o arquivo mudou.
+        // Sem isso, depois de regerar as especificações o navegador serve a versão antiga,
+        // que não tem as camadas da simulação, e o clique no mapa não desenha nada.
+        const resposta = await fetch(ESPECIFICACOES[leiaute], { cache: "no-cache" });
         if (!resposta.ok) throw new Error(`HTTP ${resposta.status} em ${ESPECIFICACOES[leiaute]}`);
         cacheEspecificacoes.set(leiaute, await resposta.text());
       }
       // Cada montagem recebe uma cópia nova (o Vega-Embed pode alterar o objeto)
       return JSON.parse(cacheEspecificacoes.get(leiaute));
+    }
+
+    /* Acrescenta à especificação Vega já compilada um sinal que devolve a coordenada de
+       qualquer ponto clicado no mapa.
+
+       O Vega-Lite sozinho não sabe fazer isso: as seleções dele devolvem o dado de uma marca
+       existente, nunca um ponto arbitrário. Em Vega são poucas linhas, e `invert` usa a própria
+       projeção do mapa — por isso funciona igual no painel largo e no estreito, que têm mapas de
+       tamanhos diferentes.
+
+       A projeção fica no escopo de um grupo, então o sinal é declarado lá dentro e escreve no
+       sinal externo com `push: "outer"`. A marca de mapa é encontrada pelo transform `geoshape`,
+       que carrega o nome da projeção: assim nada aqui depende de como o Altair nomeia as coisas. */
+    function acrescentarSinalDeClique(especificacaoVega) {
+      let alvo = null;
+      (function vasculhar(no, grupoPai) {
+        if (!no || !Array.isArray(no.marks)) return;
+        for (const marca of no.marks) {
+          const geo = (marca.transform || []).find((t) => t.type === "geoshape");
+          if (geo && !alvo) alvo = { projecao: geo.projection, grupo: grupoPai };
+          vasculhar(marca, marca.type === "group" ? marca : grupoPai);
+        }
+      })(especificacaoVega, null);
+
+      if (!alvo || !alvo.grupo) {
+        console.warn("Mapa não encontrado na especificação: a simulação fica indisponível.");
+        return especificacaoVega;
+      }
+
+      especificacaoVega.signals = especificacaoVega.signals || [];
+      especificacaoVega.signals.push({ name: SINAL_CLIQUE, value: null });
+      especificacaoVega.signals.push({ name: SINAL_ITEM, value: null });
+
+      alvo.grupo.signals = alvo.grupo.signals || [];
+      alvo.grupo.signals.push({
+        name: SINAL_CLIQUE,
+        push: "outer",
+        on: [{ events: "click", update: `invert('${alvo.projecao}', xy(group()))` }],
+      });
+      // `datum` é o dado da marca sob o cursor: a unidade, quando o clique cai num ponto,
+      // ou o setor, quando cai no mapa. É assim que sabemos em qual unidade se clicou.
+      alvo.grupo.signals.push({
+        name: SINAL_ITEM,
+        push: "outer",
+        on: [{ events: "click", update: "datum" }],
+      });
+
+      return especificacaoVega;
     }
 
     // Montagem do painel
@@ -352,9 +491,14 @@
 
         areaPainel.replaceChildren();
         const resultado = await vegaEmbed(areaPainel, especificacao, {
-          renderer: "canvas",
+          // SVG, e não canvas: com canvas, os eventos no escopo do grupo do mapa não
+          // chegam aos sinais, e nem o clique de simulação nem a seleção de bairro pelo
+          // mapa funcionam. Medido: os dois renderizadores desenham igual, e o SVG ainda
+          // deixa o contorno dos bairros parar de interceptar o clique.
+          renderer: "svg",
           actions: false,
           formatLocale: LOCALE_PT_BR,
+          patch: acrescentarSinalDeClique,
         });
         if (minhaVez !== montagem) { resultado.finalize(); return; }
 
@@ -362,6 +506,22 @@
         visao = resultado.view;
         leiauteAtual = leiaute;
         areaPainel.setAttribute("aria-busy", "false");
+
+        // Guarda os dados originais do ranking, da dispersão e das coordenadas paralelas,
+        // para recalculá-los durante a simulação (ver desenharResultado) e repor depois.
+        baseBairrosLongo = visao.data("bairros_longo").map((linha) => ({ ...linha }));
+        baseCoordenadas = visao.data("coordenadas").map((linha) => ({ ...linha }));
+        linhasDosSetores = new Map(visao.data("setores_longo")
+          .filter((linha) => linha.base === "Linha reta")
+          .map((linha) => [linha.chave, { linha, original: copiarCamposSimulados(linha) }]));
+        setoresAlterados = [];
+
+        // A simulação reage ao sinal, não a um clique no DOM: assim, clique fora do
+        // mapa simplesmente não chega aqui. O setTimeout deixa o Vega terminar de processar
+        // o clique antes de a página mandar dados novos; chamados durante o processamento,
+        // os runAsync() da página dariam "Dataflow already running".
+        visao.addSignalListener(SINAL_CLIQUE, (_, coordenada) => setTimeout(() => aoClicarNoMapa(coordenada)));
+        visao.addSignalListener(SINAL_ITEM, (_, dado) => setTimeout(() => aoClicarEmItem(dado)));
 
         // Aplica ao painel o que já está escolhido na barra de controles
         await visao.signal("nivel", estado.nivel).signal("base", estado.base).runAsync();
@@ -383,11 +543,356 @@
     }
 
     document.querySelectorAll('input[name="nivel"], input[name="base"]').forEach((entrada) => {
-      entrada.addEventListener("change", () => aplicarControle(entrada.name, entrada.value));
+      entrada.addEventListener("change", () => {
+        aplicarControle(entrada.name, entrada.value);
+        if (modoSimulacao) {
+          // Trocar de nível reaproveita o ponto: a pergunta vira "e se fosse uma UPA aqui?"
+          if (entrada.name === "nivel") desenharResultado();
+        } else if (unidadeSelecionada) {
+          // Trocar o nível troca as unidades no mapa, então o território destacado perde sentido.
+          // Trocar a base mantém a unidade, mas muda quais setores ela atende.
+          if (entrada.name === "nivel") esconderCartao();
+          else desenharUnidade();
+        }
+      });
     });
+
+    // ---------------------------------------------------------------------
+    // Simulação de nova unidade
+    // ---------------------------------------------------------------------
+    let ultimoPonto = null;                       // [lon, lat] do último clique aceito
+    let unidadeSelecionada = null;                // unidade existente cujo território está destacado
+
+    const criar = (tag, classe, texto) => {
+      const no = document.createElement(tag);
+      if (classe) no.className = classe;
+      if (texto !== undefined) no.textContent = texto;
+      return no;
+    };
+
+    function travarBase(travar) {
+      const caixa = document.getElementById("segmentado-base");
+      caixa.classList.toggle("segmentado--travado", travar);
+      caixa.querySelectorAll("input").forEach((entrada) => { entrada.disabled = travar; });
+    }
+
+    /** Mostra o cartão e encolhe a página, para ele ficar ao lado do mapa em vez de cobri-lo. */
+    function abrirCartao() {
+      areaCartao.hidden = false;
+      document.body.classList.add("com-cartao");
+    }
+
+    function recadoNoCartao(titulo, detalhe) {
+      areaCartao.replaceChildren(criar("h2", null, titulo));
+      if (detalhe) areaCartao.append(criar("p", "frase", detalhe));
+      abrirCartao();
+    }
+
+    function esconderCartao() {
+      areaCartao.hidden = true;
+      areaCartao.replaceChildren();
+      document.body.classList.remove("com-cartao");
+      ultimoPonto = null;
+      enviarAoMapa(null);
+      limparUnidade();
+      restaurarBairrosECoordenadas();
+    }
+
+    /* Troca todo o conteúdo de um dataset nomeado do Vega. Precisa ser remover-e-depois-inserir
+       em dois passos (dois runAsync): "bairros_longo" e "coordenadas" alimentam mais de um
+       gráfico ao mesmo tempo, e removida e inserida no mesmo changeset, o Vega casa as linhas
+       antigas com as novas pela chave (CD_BAIRRO/nivel/base) e fica com os valores antigos. */
+    async function substituirDataset(nome, linhas) {
+      await visao.change(nome, vega.changeset().remove(() => true)).runAsync();
+      await visao.change(nome, vega.changeset().insert(linhas)).runAsync();
+    }
+
+    /* Repõe o ranking, a dispersão e as coordenadas paralelas como estavam antes da simulação. */
+    async function restaurarBairrosECoordenadas() {
+      if (!visao) return;
+      await substituirDataset("bairros_longo", baseBairrosLongo.map((linha) => ({ ...linha })));
+      await substituirDataset("coordenadas", baseCoordenadas.map((linha) => ({ ...linha })));
+    }
+
+    /* Manda ao painel o resultado da simulação (ou o desfaz, com null): os setores que mudam de
+       classe e a posição da unidade simulada, que vão para conjuntos declarados vazios na
+       especificação (ver `exportar`, no charts.ipynb), e as linhas novas de "setores_longo".
+       O desenho continua todo do Vega-Lite, só os números é que vêm daqui. */
+    function enviarAoMapa(resultado) {
+      if (!visao) return;
+      const valido = resultado && !resultado.fora;
+      const setores = valido
+        ? resultado.setoresQueMudam.map((s) => ({
+            CD_SETOR: s.CD_SETOR, classe_depois: CLASSES[s.classeDepois] }))
+        : [];
+      const ponto = valido
+        ? [{ lon: resultado.lon, lat: resultado.lat, nivel: resultado.nivel,
+             rotulo: `${resultado.nivel} simulada · ${numero.format(resultado.cargaNova)} pessoas` }]
+        : [];
+      // Num só ciclo do Vega: as camadas da simulação, o véu dos gráficos que não se recalculam
+      // e as linhas de "setores_longo" (indicadores, barras de renda e cores do mapa)
+      visao
+        .data("sim_setores", setores)
+        .data("sim_ponto", ponto)
+        .signal("simulando", Boolean(valido))
+        .change("setores_longo", mudancasNosSetores(valido ? resultado : null))
+        .runAsync();
+    }
+
+    // Os campos de "setores_longo" que a simulação altera (os mesmos de montar_setores_longo, no charts.ipynb)
+    const copiarCamposSimulados = (linha) => ({
+      dist: linha.dist, classe: linha.classe, unidade: linha.unidade,
+      pop_fora: linha.pop_fora, pop_severa: linha.pop_severa,
+    });
+
+    /* Changeset que desfaz a simulação anterior em "setores_longo" e aplica a nova (ou só
+       desfaz, com resultado null). Só mudam os setores que migram para a unidade nova.
+       `modify` altera as linhas no lugar, sem o problema de remover e inserir de substituirDataset. */
+    function mudancasNosSetores(resultado) {
+      const mudancas = vega.changeset();
+      const alterar = (linha, valores) => {
+        for (const [campo, valor] of Object.entries(valores)) mudancas.modify(linha, campo, valor);
+      };
+
+      for (const chave of setoresAlterados) {
+        const { linha, original } = linhasDosSetores.get(chave);
+        alterar(linha, original);
+      }
+      setoresAlterados = [];
+      if (!resultado) return mudancas;
+
+      for (const m of resultado.migrados) {
+        const chave = `${m.CD_SETOR}|${resultado.nivel}|Linha reta`;
+        const { linha } = linhasDosSetores.get(chave);
+        const classe = CLASSES[m.classe];
+        alterar(linha, {
+          dist: Math.round(m.dist),
+          classe,
+          unidade: `${resultado.nivel} simulada`,
+          pop_fora: classe !== "Adequada" ? linha.populacao : 0,
+          pop_severa: classe === "Severa" ? linha.populacao : 0,
+        });
+        setoresAlterados.push(chave);
+      }
+      return mudancas;
+    }
+
+    /* Lê os dados da simulação na primeira vez em que são pedidos, com um recado no cartão
+       enquanto isso. Devolve false se a leitura falhar. */
+    async function garantirDados() {
+      if (Simulacao.pronto()) return true;
+      recadoNoCartao("Carregando os dados…", "São lidos uma única vez.");
+      try {
+        await Simulacao.carregar("data/");
+        return true;
+      } catch (erro) {
+        recadoNoCartao("Não foi possível carregar os dados.", String(erro.message || erro));
+        return false;
+      }
+    }
+
+    async function alternarSimulacao() {
+      modoSimulacao = !modoSimulacao;
+      botaoSimular.setAttribute("aria-pressed", String(modoSimulacao));
+      botaoSimular.textContent = modoSimulacao ? "Sair da simulação" : "Simular nova unidade";
+      areaDica.textContent = modoSimulacao ? DICA_SIMULANDO : TEXTO_DICA;
+      travarBase(modoSimulacao);
+
+      if (!modoSimulacao) { esconderCartao(); return; }
+      esconderCartao();                           // some com o território de uma unidade existente
+
+      // A nova unidade só pode ser avaliada em linha reta: a distância pela malha
+      // viária não se recalcula no navegador.
+      if (estado.base !== "Linha reta") {
+        document.querySelector('input[name="base"][value="Linha reta"]').checked = true;
+        aplicarControle("base", "Linha reta");
+      }
+
+      if (!(await garantirDados())) return;
+      recadoNoCartao("Clique no mapa","Escolha onde abrir a nova unidade do nível selecionado.");
+    }
+
+    botaoSimular.addEventListener("click", alternarSimulacao);
+
+    async function aoClicarNoMapa(coordenada) {
+      if (!modoSimulacao || !Array.isArray(coordenada)) return;
+      ultimoPonto = coordenada;
+      desenharResultado();
+      // Durante a simulação o clique não deve também filtrar o painel por bairro.
+      // O Vega grava a seleção no mesmo clique, então a limpeza espera o ciclo terminar:
+      // feita antes, ela é desfeita e o bairro aparece contornado em vinho.
+      if (!visao) return;
+      await visao.runAsync();
+      await visao.change("bairro_store", vega.changeset().remove(() => true)).runAsync();
+    }
+
+    function desenharResultado() {
+      if (!ultimoPonto || !Simulacao.pronto()) return;
+      const resultado = Simulacao.simular(ultimoPonto[0], ultimoPonto[1], estado.nivel);
+      if (!resultado) return;
+      if (resultado.fora) {
+        recadoNoCartao("Esse ponto está fora de Fortaleza.", "Clique dentro da área da cidade.");
+        enviarAoMapa(null);
+        restaurarBairrosECoordenadas();
+        return;
+      }
+      // O cartão primeiro: se o mapa falhar, o resultado ainda aparece
+      montarCartao(resultado);
+      enviarAoMapa(resultado);
+      atualizarBairrosECoordenadas(resultado);
+    }
+
+    /* Recalcula o ranking, a dispersão e as coordenadas paralelas com a nova unidade
+       (ver recalcularBairrosLongo/recalcularCoordenadas, em simulacao.js). Os indicadores, as
+       barras de renda e o mapa se recalculam por "setores_longo" (ver mudancasNosSetores). As
+       curvas de cobertura não se recalculam e ficam cobertas pelo véu do sinal "simulando". */
+    async function atualizarBairrosECoordenadas(resultado) {
+      if (!visao) return;
+      await substituirDataset("bairros_longo", Simulacao.recalcularBairrosLongo(baseBairrosLongo, resultado));
+      await substituirDataset("coordenadas", Simulacao.recalcularCoordenadas(baseCoordenadas, resultado));
+    }
+
+    function montarCartao(r) {
+      const artigo = estado.nivel === "Hospital" ? "Um" : "Uma";
+      const baixaRenda = r.porFaixa["Até 2 SM"] || 0;
+
+      areaCartao.replaceChildren(criar("h2", null, `${artigo} ${r.nivel} aqui`));
+      areaCartao.append(criar("p", "onde", `${grau.format(r.lat)}°, ${grau.format(r.lon)}°`));
+
+      areaCartao.append(criar("span", "destaque", numero.format(r.saemDaDesassistencia)));
+
+      // Com poucas pessoas, "0,0% da cidade" parece engano; a frase diz o que isso significa
+      const parcela = r.pctDaCidade < 0.05 ? "menos de 0,1%" : decimal.format(r.pctDaCidade) + "%";
+      const frase = criar("p", "frase");
+      frase.append(r.saemDaDesassistencia === 1 ? "pessoa sairia" : "pessoas sairiam");
+      frase.append(` da desassistência, ${parcela} da cidade.`);
+      if (baixaRenda > 0) {
+        frase.append(" Dessas, ");
+        frase.append(criar("span", "numero", numero.format(baixaRenda)));
+        frase.append(" moram em setores de até 2 salários mínimos.");
+      }
+      areaCartao.append(frase);
+
+      const blocos = criar("div", "blocos");
+
+      if (r.saemDaSevera > 0) {
+        const severa = criar("div");
+        severa.append(criar("h3", null, "Saem da desassistência severa"));
+        severa.append(criar("p", "frase",
+          `${numero.format(r.saemDaSevera)} pessoas, que hoje estão acima do limiar severo deste nível.`));
+        blocos.append(severa);
+      }
+
+      const carga = criar("div");
+      carga.append(criar("h3", null, "Carga da nova unidade"));
+      carga.append(criar("p", "frase",
+        `${numero.format(r.cargaNova)} pessoas, em ${numero.format(r.setoresQueMigram)} setores, ` +
+        `passariam a ter esta unidade como a mais próxima.`));
+      blocos.append(carga);
+
+      if (r.unidadesAliviadas.length) {
+        const aliviadas = criar("div");
+        aliviadas.append(criar("h3", null, "Unidades mais aliviadas"));
+        const lista = criar("ul");
+        for (const u of r.unidadesAliviadas.slice(0, 3)) {
+          const item = criar("li");
+          item.append(criar("strong", null, u.nome));
+          item.append(criar("br"));
+          item.append(criar("span", "numero",
+            `${numero.format(u.cargaAntes)} → ${numero.format(u.cargaDepois)}`));
+          item.append(` (−${numero.format(u.perde)})`);
+          lista.append(item);
+        }
+        aliviadas.append(lista);
+        blocos.append(aliviadas);
+      }
+
+      areaCartao.append(blocos);
+      areaCartao.append(criar("p", "rodape-nota",
+        "Simulação em linha reta. A carga mede demanda geográfica, ou seja, de quantas pessoas a " +
+        "unidade é a referência mais próxima — não a capacidade dela."));
+      abrirCartao();
+    }
+
+    // ---------------------------------------------------------------------
+    // Território de uma unidade existente: clicar num ponto do mapa destaca
+    // os setores de que aquela unidade é a mais próxima.
+    // ---------------------------------------------------------------------
+
+    function limparUnidade() {
+      unidadeSelecionada = null;
+      if (visao) visao.data("sel_setores", []).data("sel_unidade", []).runAsync();
+    }
+
+    async function aoClicarEmItem(dado) {
+      if (modoSimulacao) return;                  // na simulação o clique abre uma unidade nova
+      // As unidades são as únicas marcas do mapa com código e nível
+      const ehUnidade = dado && dado.id !== undefined && dado.nivel !== undefined
+                        && dado.lon !== undefined;
+      if (!ehUnidade) {
+        if (unidadeSelecionada) esconderCartao();  // clicou fora: desfaz o destaque
+        return;
+      }
+      if (!(await garantirDados())) return;
+      unidadeSelecionada = dado;
+      desenharUnidade();
+    }
+
+    function desenharUnidade() {
+      if (!unidadeSelecionada || !Simulacao.pronto()) return;
+      const u = unidadeSelecionada;
+      const territorio = Simulacao.setoresDaUnidade(u.id, u.nivel, estado.base);
+      if (!territorio) return;
+      montarCartaoUnidade(u, territorio);
+      if (!visao) return;
+      visao
+        .data("sel_setores", territorio.setores.map((cd) => ({
+          CD_SETOR: cd, nivel_sel: u.nivel, cor: COR_NIVEL[u.nivel] || "#3E6B68" })))
+        .data("sel_unidade", [{ lon: u.lon, lat: u.lat, rotulo: u.nome }])
+        .runAsync();
+    }
+
+    function montarCartaoUnidade(u, t) {
+      areaCartao.replaceChildren(criar("h2", null, u.nome));
+      areaCartao.append(criar("p", "onde", `${u.nivel} · CNES ${u.id}`));
+      areaCartao.append(criar("span", "destaque", numero.format(t.populacao)));
+
+      const frase = criar("p", "frase");
+      frase.append(t.populacao === 1 ? "pessoa tem" : "pessoas têm");
+      frase.append(` esta como a unidade mais próxima, em ${numero.format(t.setores.length)} `);
+      frase.append(t.setores.length === 1 ? "setor." : "setores.");
+      areaCartao.append(frase);
+
+      const blocos = criar("div", "blocos");
+
+      const distancia = criar("div");
+      distancia.append(criar("h3", null,
+        t.base === "Pelas vias" ? "Distância pelas vias" : "Distância em linha reta"));
+      distancia.append(criar("p", "frase",
+        `Média de ${numero.format(t.distanciaMedia)} m, ponderada pela população. ` +
+        `O setor mais distante está a ${numero.format(t.distanciaMaxima)} m.`));
+      blocos.append(distancia);
+
+      const baixaRenda = t.porFaixa["Até 2 SM"] || 0;
+      if (baixaRenda > 0) {
+        const renda = criar("div");
+        renda.append(criar("h3", null, "Quem mora no território"));
+        renda.append(criar("p", "frase",
+          `${numero.format(baixaRenda)} pessoas moram em setores de até 2 salários mínimos, ` +
+          `${decimal.format((100 * baixaRenda) / t.populacao)}% do território.`));
+        blocos.append(renda);
+      }
+      areaCartao.append(blocos);
+
+      areaCartao.append(criar("p", "rodape-nota",
+        "Território por proximidade: os setores de que esta unidade é a mais próxima. " +
+        "Mede demanda geográfica, não a capacidade de atendimento."));
+      abrirCartao();
+    }
 
     // Reiniciar: limpa as seleções (bairro e faixa de renda) e volta os controles ao padrão
     document.getElementById("reiniciar").addEventListener("click", async () => {
+      if (modoSimulacao) await alternarSimulacao();
       for (const [nome, valor] of Object.entries(PADRAO)) {
         estado[nome] = valor;
         document.querySelector(`input[name="${nome}"][value="${valor}"]`).checked = true;
