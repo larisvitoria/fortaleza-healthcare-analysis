@@ -377,8 +377,8 @@
       <div class="grupo" role="radiogroup" aria-labelledby="rotulo-base">
         <span class="rotulo" id="rotulo-base">Distância medida em</span>
         <div class="segmentado" id="segmentado-base">
-          <label><input type="radio" name="base" value="Linha reta" checked><span>Linha reta</span></label>
-          <label><input type="radio" name="base" value="Pelas vias"><span>Pelas vias</span></label>
+          <label><input type="radio" name="base" value="Linha reta"><span>Linha reta</span></label>
+          <label><input type="radio" name="base" value="Pelas vias" checked><span>Pelas vias</span></label>
         </div>
       </div>
 
@@ -488,7 +488,7 @@
     // (1340 px) pode ganhar rolagem horizontal abaixo de ~1700 px; para nunca ter rolagem,
     // some a largura da aba: 1340 + 360.
     const LARGURA_MINIMA_LARGO = 1340;
-    const PADRAO = { nivel: "UBS", base: "Linha reta" };
+    const PADRAO = { nivel: "UBS", base: "Pelas vias" };
 
     // Números no formato brasileiro (1.592.122 e 44,6)
     const LOCALE_PT_BR = { decimal: ",", thousands: ".", grouping: [3], currency: ["R$", ""] };
@@ -499,6 +499,11 @@
     let visao = null;                    // A "view" do Vega, usada para mudar os controles
     let montagem = 0;                    // Evita que duas montagens simultâneas se atropelem
     let modoSimulacao = false;
+    let baseAntesDaSimulacao = null;    // base escolhida antes de a simulação forçar "Linha reta"
+    function escolherBase(valor) {      // marca o rádio e aplica ao painel
+      document.querySelector(`input[name="base"][value="${valor}"]`).checked = true;
+      aplicarControle("base", valor);
+    }
     // Os dados originais de "bairros_longo" e "coordenadas" (ranking, dispersão e coordenadas
     // paralelas), capturados a cada montagem, para recalcular durante a simulação e depois repor.
     let baseBairrosLongo = null;
@@ -891,7 +896,11 @@
       document.body.classList.toggle("simulando", modoSimulacao);
 
       esconderCartao();                           // some com o território de uma unidade existente
-      if (!modoSimulacao) return;
+      if (!modoSimulacao) {
+        // Ao sair, devolve a medida que o usuário tinha antes
+        if (baseAntesDaSimulacao) { escolherBase(baseAntesDaSimulacao); baseAntesDaSimulacao = null; }
+        return;
+      }
 
       // Leva o mapa e a barra de controles para a tela: é onde o clique vai acontecer
       areaDica.scrollIntoView({ block: "start" });
@@ -899,8 +908,8 @@
       // A nova unidade só pode ser avaliada em linha reta: a distância pela malha
       // viária não se recalcula no navegador.
       if (estado.base !== "Linha reta") {
-        document.querySelector('input[name="base"][value="Linha reta"]').checked = true;
-        aplicarControle("base", "Linha reta");
+        baseAntesDaSimulacao = estado.base;      // guarda antes de forçar
+        escolherBase("Linha reta");
       }
 
       if (!(await garantirDados())) return;
