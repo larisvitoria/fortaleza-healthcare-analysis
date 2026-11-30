@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Metodologia · Quem está longe do cuidado?</title>
+  <meta name="description" content="Como os dados foram tratados, como a distância e a desassistência são calculadas, quais são os limiares e quais são as limitações do painel.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M12 4h8v8h8v8h-8v8h-8v-8H4v-8h8z' fill='%23B3282D'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;600&display=swap">
+
+  <style>
+    :root {
+      --tinta: #2B2220; --papel: #F8F4EC; --cruz: #B3282D; --vinho: #6E1A22; --cuidado: #3E6B68;
+      --cinza: #6B5F58; --traco: #E6DED1; --traco-forte: #CFC5B6;
+      --serifa: "Fraunces", Georgia, serif;
+      --texto: "IBM Plex Sans", system-ui, sans-serif;
+      --mono: "IBM Plex Mono", ui-monospace, monospace;
+      color-scheme: light;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 1rem/1.65 var(--texto); -webkit-font-smoothing: antialiased; }
+    a { color: var(--vinho); text-underline-offset: 3px; }
+    a:hover { color: var(--cruz); }
+    :focus-visible { outline: 3px solid var(--cuidado); outline-offset: 3px; border-radius: 4px; }
+
+    main, .rodape { max-width: 760px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2rem); }
+    .voltar { display: inline-block; margin: clamp(1.5rem, 4vw, 2.5rem) 0 0; font: 600 0.88rem/1 var(--texto); }
+    h1 { font: 700 clamp(2rem, 6vw, 3rem)/1.1 var(--serifa); letter-spacing: -0.01em; margin: 1.2rem 0 0.8rem; }
+    .lead { color: var(--cinza); font-size: 1.05rem; margin: 0 0 1rem; }
+    h2 { font: 700 1.35rem/1.25 var(--serifa); margin: 2.6rem 0 0.7rem; padding-top: 1.4rem; border-top: 1px solid var(--traco-forte); }
+    p { margin: 0 0 0.9rem; }
+    ul { margin: 0 0 0.9rem; padding-left: 1.2rem; }
+    li + li { margin-top: 0.4rem; }
+    strong { font-weight: 600; }
+
+    .tabela { overflow-x: auto; margin: 0.4rem 0 1rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+    th {
+      font: 600 0.72rem/1.25 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--cinza);
+      text-align: left; padding: 0.5rem 1rem 0.5rem 0; border-bottom: 1.5px solid var(--traco-forte);
+    }
+    td { padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid var(--traco); }
+    td:first-child { font-weight: 600; }
+    td.num { font-family: var(--mono); font-weight: 500; white-space: nowrap; }
+
+    .rodape { padding-block: 2rem 3rem; margin-top: 2.6rem; border-top: 1px solid var(--traco-forte); color: var(--cinza); font-size: 0.9rem; }
+    .rodape p { margin: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="voltar" href="./">← Voltar ao painel</a>
+    <h1>Metodologia</h1>
+    <p class="lead">Como os dados foram tratados, como cada número do painel é calculado e o que ele não mostra.</p>
+
+    <h2>Dados</h2>
+    <ul>
+      <li><strong>Setores censitários.</strong> Censo 2022 (IBGE): população e rendimento nominal médio dos responsáveis pelos domicílios. Foram analisados 4.268 setores com população, que somam 2.412.350 habitantes.</li>
+      <li><strong>Bairros e regionais.</strong> Malhas do IPLANFOR: 121 bairros.</li>
+      <li><strong>Unidades de saúde.</strong> CNES/DATASUS, só as ativas e com atendimento pelo SUS, em Fortaleza e num entorno de 5&nbsp;km (para os setores de borda não parecerem sem atendimento). São 193 unidades: 143 UBS (postos, centros de saúde e unidades mistas), 13 UPAs (pronto atendimento e pronto-socorro) e 37 hospitais (gerais e especializados). Nove ficam no entorno e entram no cálculo, mas não no mapa.</li>
+      <li><strong>Rede viária.</strong> OpenStreetMap, obtida com o OSMnx.</li>
+    </ul>
+    <p>Dados processados em 25/11/2026. Setores sem população e 45 setores do Censo sem correspondência na malha (cerca de 0,7% dos habitantes) ficam fora da análise.</p>
+
+    <h2>Distância e carga</h2>
+    <ul>
+      <li><strong>Distância.</strong> Para cada setor, medida do centroide (o centro geométrico do setor) até a unidade mais próxima de cada nível, em linha reta, em metros (SIRGAS 2000 / UTM 24S).</li>
+      <li><strong>Pelas vias.</strong> O caminho mais curto sobre a malha do OpenStreetMap, a pé para a UBS e de veículo para a UPA e o hospital, respeitando o sentido das ruas. Costuma ser cerca de 1,4 vez a linha reta, então a linha reta mostra o mínimo da desassistência.</li>
+      <li><strong>Carga.</strong> População dos setores que têm a unidade como a mais próxima. É sempre calculada em linha reta, e indica a população de referência, não a capacidade da unidade.</li>
+    </ul>
+
+    <h2>Desassistência e limiares</h2>
+    <p>Um setor está em desassistência <strong>moderada</strong> quando a distância até a unidade mais próxima passa do primeiro limiar do nível, e <strong>severa</strong> quando passa do segundo.</p>
+    <div class="tabela">
+      <table>
+        <thead>
+          <tr><th scope="col">Nível</th><th scope="col">Moderada acima de</th><th scope="col">Severa acima de</th><th scope="col">Setores vulneráveis (×&nbsp;0,8)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>UBS</td><td class="num">1.000 m</td><td class="num">1.300 m</td><td class="num">800 m · 1.040 m</td></tr>
+          <tr><td>UPA</td><td class="num">3.500 m</td><td class="num">4.500 m</td><td class="num">2.800 m · 3.600 m</td></tr>
+          <tr><td>Hospital</td><td class="num">3.000 m</td><td class="num">4.000 m</td><td class="num">2.400 m · 3.200 m</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>São <strong>vulneráveis</strong> os setores de renda média de até 1&nbsp;SM (645 setores, 12,4% da população). Neles os limiares são multiplicados por 0,8, porque a mesma distância pesa mais para quem depende de caminhar ou de transporte público.</p>
+    <p>Não há norma oficial para esses valores. Eles vêm de uma <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/notebooks/exploratory_analysis.ipynb" rel="noopener">análise exploratória</a> das distâncias em Fortaleza, ponderadas pela população: o limiar moderado fica aproximadamente entre os percentis 75 e 90, e o severo, entre os percentis 90 e 95, ajustados à ordem de grandeza de deslocamento de cada tipo de serviço. O fator 0,8 é uma escolha do projeto. Como partem da própria distribuição da cidade, os limiares não definem o que seria adequado: são uma referência de leitura, e outros valores mudariam os números do painel.</p>
+
+    <h2>Renda</h2>
+    <p>Rendimento nominal médio mensal dos responsáveis pelos domicílios do setor, em faixas de salário mínimo (SM, referência de R$&nbsp;1.212): até 2&nbsp;SM, de 2 a 5&nbsp;SM e mais de 5&nbsp;SM. É a média do setor, e não a renda de cada morador: um setor com média de 2&nbsp;SM pode ter moradores muito acima e muito abaixo disso. Por isso as comparações são entre setores de renda média baixa, média ou alta. Os 25 setores sem informação de renda (183 pessoas) ficam fora das barras de renda.</p>
+
+    <h2>Simulação de nova unidade</h2>
+    <p>No modo de simulação, um clique no mapa recalcula, em linha reta, quantas pessoas deixariam a desassistência, quem são elas por faixa de renda e quais unidades vizinhas perderiam população. As curvas de cobertura, que a simulação não recalcula, ficam cobertas por um aviso.</p>
+
+    <h2>O que o painel não mostra</h2>
+    <ul>
+      <li>Tempo de deslocamento, transporte, horários, filas ou vagas: a distância é só uma parte do acesso.</li>
+      <li>Capacidade das unidades.</li>
+      <li>Quem usa plano de saúde privado: o painel trata o SUS como referência para toda a população.</li>
+      <li>Diferenças dentro de um setor: a distância sai do centroide, e a renda é a média do setor.</li>
+      <li>Trechos que o OpenStreetMap não registra: a rede viária pode estar incompleta em algumas áreas.</li>
+    </ul>
+
+    <h2>Fontes e código</h2>
+    <ul>
+      <li><a href="https://www.ibge.gov.br/estatisticas/sociais/populacao/22838-censo-demografico-2022.html" rel="noopener">IBGE, Censo Demográfico 2022</a> (agregados por setores censitários) e <a href="https://mapas.fortaleza.ce.gov.br/mapa/786/setores-censitarios-2022" rel="noopener">malha de setores de Fortaleza</a>.</li>
+      <li>IPLANFOR: malhas de <a href="https://mapas.fortaleza.ce.gov.br/mapa/21/bairros-de-fortaleza" rel="noopener">bairros</a> e de <a href="https://mapas.fortaleza.ce.gov.br/mapa/17/secretarias-executivas-regionais" rel="noopener">regionais</a>.</li>
+      <li><a href="https://datasus.saude.gov.br/cnes" rel="noopener">CNES/DATASUS</a>, Cadastro Nacional de Estabelecimentos de Saúde.</li>
+      <li><a href="https://www.openstreetmap.org/copyright" rel="noopener">© colaboradores do OpenStreetMap</a>, licença ODbL, obtido com o <a href="https://osmnx.readthedocs.io/" rel="noopener">OSMnx</a>.</li>
+      <li><a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis" rel="noopener">Código no GitHub</a> e <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/doc-files/guia_dados.md" rel="noopener">guia dos dados</a>.</li>
+    </ul>
+  </main>
+
+  <footer class="rodape">
+    <p>
+      <strong>Larissa Vitória Santos Menezes</strong> e <strong>Maria Cecília Alves Castro</strong><br>
+      Universidade Federal do Ceará · Visualização de Dados 2026.2
+    </p>
+  </footer>
+</body>
+</html>
