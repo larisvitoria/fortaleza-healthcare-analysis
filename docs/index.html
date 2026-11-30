@@ -29,6 +29,10 @@
       --texto: "IBM Plex Sans", system-ui, sans-serif;
       --mono: "IBM Plex Mono", ui-monospace, monospace;
 
+      /* Largura da aba lateral de resultado. */
+      --largura-aba: clamp(310px, 23vw, 380px);
+      --tempo-aba: 0.4s;
+
       color-scheme: light;
     }
 
@@ -40,6 +44,11 @@
       color: var(--tinta);
       font: 400 1rem/1.6 var(--texto);
       -webkit-font-smoothing: antialiased;
+      /* "shift": ao abrir a aba, o conteúdo desliza para a esquerda, em vez de ficar coberto! */
+      transition: padding-right var(--tempo-aba) cubic-bezier(.2, .8, .2, 1);
+    }
+    @media (min-width: 1001px) {
+      body.com-cartao { padding-right: var(--largura-aba); }
     }
     a { color: var(--vinho); text-underline-offset: 3px; }
     a:hover { color: var(--cruz); }
@@ -82,11 +91,11 @@
     /* Barra de controles (sempre visível) */
     .barra {
       position: sticky; top: 0; z-index: 20;
-      background: rgba(248, 244, 236, 0.96); backdrop-filter: blur(6px);
+      background: rgba(248, 244, 236, 0.99); backdrop-filter: blur(6px);
       border-top: 1px solid var(--traco-forte); border-bottom: 1px solid var(--traco-forte);
     }
     .barra__interno {
-      display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem 1.8rem; padding-block: 0.7rem;;
+      display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem 1.8rem; padding-block: 0.7rem;
     }
     .grupo { display: flex; align-items: center; gap: 0.7rem; }
     .rotulo { font: 600 0.72rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--cinza); }
@@ -124,51 +133,160 @@
     .segmentado--travado { opacity: 0.45; }
     .segmentado--travado label { cursor: not-allowed; }
 
-    /* Cartão de resultado da simulação.
-       Fica fixo à direita, à altura do mapa: assim a leitura acompanha o clique sem rolar a página. */
-    .cartao {
-      position: fixed; right: clamp(0.4rem, 1vw, 0.9rem); top: 4.6rem; z-index: 30;
-      width: min(340px, 30vw); max-height: calc(100vh - 6rem); overflow-y: auto;
-      border: 2px solid var(--cuidado); border-radius: 10px; background: #fff;
-      padding: 1rem 1.15rem;
-      box-shadow: 0 10px 34px rgba(43, 34, 32, 0.2);
+    /* ======================================================================
+       Aba lateral de resultado
+       Fica fixa na borda direita, em toda a altura da tela, então o resultado
+       cabe sempre inteiro à vista. A página abre espaço para ela (padding do body).
+       ====================================================================== */
+    .aba {
+      --nivel: #8CC2BC;                      
+      --suave: #B9AEA4;
+      --linha: rgba(248, 244, 236, 0.14);
+
+      position: fixed; top: 0; right: 0; bottom: 0; z-index: 35;
+      width: var(--largura-aba);
+      background:
+        /* radial-gradient(120% 55% at 100% 0%, color-mix(in srgb, var(--nivel) 18%, transparent), transparent 62%), */
+        var(--tinta);
+      color: var(--papel);
+      box-shadow: -18px 0 40px -20px rgba(43, 34, 32, 0.6);
+      transform: translateX(100%);
+      visibility: hidden;
+      transition: transform var(--tempo-aba) cubic-bezier(.2, .8, .2, 1), visibility 0s var(--tempo-aba);
     }
-    .cartao[hidden] { display: none; }
-    /* Durante a simulação a página encolhe para abrir o lado direito ao cartão,
-       em vez de ele cobrir o ranking e as barras de renda. */
-    @media (min-width: 1001px) {
-      body.com-cartao { padding-right: calc(min(340px, 30vw) + 1.4rem); }
-    }
-    /* Em telas estreitas não há lado: volta a ser um bloco no fluxo da página */
-    @media (max-width: 1000px) {
-      .cartao {
-        position: static; width: auto; max-height: none; margin: 0 0 1.5rem;
-        box-shadow: none;
-      }
-    }
-    .cartao h2 { font: 700 1.15rem/1.2 var(--serifa); margin: 0 0 0.15rem; }
-    .cartao .onde { font: 500 0.72rem/1.3 var(--mono); color: var(--cinza); margin: 0 0 0.8rem; }
-    .cartao .destaque { font: 700 2.1rem/1 var(--serifa); color: var(--cuidado); display: block; }
-    .cartao .frase { margin: 0.2rem 0 0; font-size: 0.93rem; line-height: 1.45; }
-    .cartao .numero { font-family: var(--mono); font-weight: 500; }
-    .cartao .blocos { margin-top: 1rem; padding-top: 0.9rem; border-top: 1px solid var(--traco); }
-    .cartao .blocos > div + div { margin-top: 0.9rem; }
-    .cartao h3 {
-      font: 600 0.68rem/1 var(--mono); letter-spacing: 0.08em; text-transform: uppercase;
-      color: var(--cinza); margin: 0 0 0.35rem;
-    }
-    .cartao ul { margin: 0; padding: 0; list-style: none; font-size: 0.9rem; }
-    .cartao li + li { margin-top: 0.4rem; }
-    .cartao li strong { font-weight: 600; font-size: 0.85rem; }
-    .cartao .rodape-nota {
-      color: var(--cinza); font-size: 0.8rem; line-height: 1.4;
-      margin: 0.9rem 0 0; padding-top: 0.7rem; border-top: 1px solid var(--traco);
+    body.com-cartao .aba {
+      transform: none; visibility: visible;
+      transition: transform var(--tempo-aba) cubic-bezier(.2, .8, .2, 1), visibility 0s;
     }
 
+    .aba__fechar {
+      position: absolute; top: 0.9rem; right: 0.9rem; z-index: 2; width: 30px; height: 30px;
+      border: 1px solid var(--linha); border-radius: 50%; background: transparent;
+      color: var(--suave); font: 600 0.8rem/1 var(--texto); cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .aba__fechar:hover { background: var(--papel); color: var(--tinta); }
+    .aba :focus-visible { outline-color: var(--nivel); }
+
+    .cartao {
+      height: 100%; overflow-y: auto; overscroll-behavior: contain;
+      padding: 1.5rem 1.4rem 1.6rem;
+      scrollbar-width: thin; scrollbar-color: var(--linha) transparent;
+    }
+    .cartao > :first-child { margin-top: 0; }
+
+    /* Cabeçalho do resultado */
+    .sim-eyebrow {
+      display: flex; align-items: center; gap: 0.55rem; margin: 0 2.4rem 0 0;
+      font: 600 0.7rem/1.2 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--suave);
+    }
+    .sim-eyebrow::before {
+      content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--nivel);
+      box-shadow: 0 0 0 4px color-mix(in srgb, var(--nivel) 25%, transparent);
+    }
+    .sim-titulo { font: 700 1.3rem/1.2 var(--serifa); margin: 0.9rem 2.4rem 0 0; }
+    .sim-onde { font: 500 0.7rem/1.3 var(--mono); color: var(--suave); margin: 0.45rem 0 0; opacity: 0.85; }
+
+    /* Número principal */
+    .sim-num {
+      display: block; margin-top: clamp(0.8rem, 2.4vh, 1.5rem);
+      font: 700 clamp(2.8rem, 8.5vh, 3.9rem)/0.95 var(--serifa); letter-spacing: -0.02em;
+      color: var(--papel); font-variant-numeric: tabular-nums;
+    }
+    .sim-rotulo { margin: 0.55rem 0 0.8rem; font-size: 0.93rem; line-height: 1.4; color: #E9E1D4; }
+    .sim-chip {
+      display: inline-block; padding: 0.3rem 0.7rem; border-radius: 999px;
+      font: 600 0.72rem/1 var(--mono); letter-spacing: 0.04em; color: var(--tinta); background: var(--nivel);
+    }
+
+    /* Azulejos */
+    .sim-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-top: clamp(1rem, 2.6vh, 1.5rem); }
+    .sim-tile { padding: 0.8rem 0.85rem; border: 1px solid var(--linha); border-radius: 10px; background: rgba(248, 244, 236, 0.04); }
+    .sim-tile b { display: block; font: 700 1.4rem/1 var(--serifa); color: var(--papel); font-variant-numeric: tabular-nums; }
+    .sim-tile span { display: block; margin-top: 0.4rem; font-size: 0.77rem; line-height: 1.3; color: var(--suave); }
+
+    /* Seções */
+    .sim-secao { margin-top: clamp(1.1rem, 2.8vh, 1.6rem); }
+    .sim-secao h3 {
+      display: flex; align-items: center; gap: 0.7rem; margin: 0 0 0.75rem;
+      font: 600 0.68rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--suave);
+    }
+    .sim-secao h3::after { content: ""; flex: 1; height: 1px; background: var(--linha); }
+
+    /* Renda: barra empilhada */
+    .sim-renda { display: flex; gap: 3px; height: 12px; }
+    .sim-renda i { display: block; min-width: 4px; border-radius: 3px; background: var(--nivel); }
+    .sim-legenda { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin-top: 0.6rem; font-size: 0.75rem; color: var(--suave); }
+    .sim-legenda span { display: inline-flex; align-items: center; gap: 0.35rem; }
+    .sim-legenda i { width: 8px; height: 8px; border-radius: 2px; background: var(--nivel); }
+    .sim-legenda b { font: 500 0.75rem var(--mono); color: var(--papel); }
+
+    /* Unidades aliviadas */
+    .sim-un + .sim-un { margin-top: 0.85rem; }
+    .sim-un__nome { font: 600 0.78rem/1.25 var(--texto); text-transform: uppercase; letter-spacing: 0.02em; }
+    .sim-un__barra { display: flex; height: 8px; margin: 0.4rem 0 0.3rem; border-radius: 4px; overflow: hidden; background: var(--linha); }
+    .sim-un__barra .fica { background: var(--nivel); }
+    .sim-un__barra .sai {
+      flex: 1; background: repeating-linear-gradient(135deg, rgba(248, 244, 236, .55) 0 2px, transparent 2px 5px);
+    }
+    .sim-un__num { display: flex; justify-content: space-between; font: 500 0.74rem var(--mono); color: var(--suave); }
+    .sim-un__num em { font-style: normal; color: var(--papel); }
+
+    .cartao .rodape-nota {
+      margin: clamp(1.1rem, 2.8vh, 1.7rem) 0 0; padding-top: 0.9rem; border-top: 1px solid var(--linha);
+      font-size: 0.75rem; line-height: 1.45; color: var(--suave);
+    }
+
+    /* Em notebooks de pouca altura, o resultado fica mais compacto para caber sem rolar */
+    @media (min-width: 1001px) and (max-height: 820px) {
+      .cartao { padding-top: 1.2rem; padding-bottom: 1.2rem; }
+      .sim-tile { padding: 0.65rem 0.75rem; }
+      .sim-tile b { font-size: 1.2rem; }
+      .sim-un + .sim-un { margin-top: 0.65rem; }
+      .cartao .rodape-nota { font-size: 0.72rem; }
+    }
+
+    /* Celular e tablet: a aba vira uma folha que sobe da base, e a página ganha espaço embaixo */
+    @media (max-width: 1000px) {
+      .aba {
+        top: auto; left: 0; width: auto; max-height: 56vh;
+        border-radius: 18px 18px 0 0; box-shadow: 0 -14px 40px -16px rgba(43, 34, 32, 0.6);
+        transform: translateY(100%);
+      }
+      .cartao { max-height: 56vh; height: auto; }
+      body.com-cartao { padding-bottom: 56vh; }
+    }
+
+    /* Aviso flutuante (toast) com a instrução da simulação */
+    .aviso {
+      position: fixed; left: 50%; bottom: 1.4rem; z-index: 40;
+      display: flex; align-items: center; gap: 0.7rem;
+      max-width: min(92vw, 560px); padding: 0.7rem 1.2rem 0.7rem 1rem;
+      background: var(--tinta); color: var(--papel); border-radius: 999px;
+      font: 600 0.9rem/1.35 var(--texto);
+      box-shadow: 0 12px 30px -8px rgba(43, 34, 32, 0.5);
+      opacity: 0; pointer-events: none; transform: translate(-50%, 16px);
+      transition: opacity 0.25s, transform 0.3s cubic-bezier(.2, .8, .2, 1);
+    }
+    .aviso.visivel { opacity: 1; transform: translate(-50%, 0); }
+    .aviso::before {
+      content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%;
+      background: #8CC2BC; animation: pulso 1.6s ease-out infinite;
+    }
+    .aviso--erro::before { background: #E0585D; animation: none; }
+    @keyframes pulso {
+      0% { box-shadow: 0 0 0 0 rgba(140, 194, 188, .7); }
+      100% { box-shadow: 0 0 0 10px rgba(140, 194, 188, 0); }
+    }
+
+    /* Mira no mapa durante a simulação */
+    body.simulando #painel svg { cursor: crosshair; }
+
     /* Painel */
-    .dica {  margin: 1.4rem 0 0.4rem; color: var(--cinza); font-size: 0.95rem; }
+    .dica { margin: 1.4rem 0 0.4rem; color: var(--cinza); font-size: 0.95rem; scroll-margin-top: 5.5rem; }
     #painel {
-      display: flex; justify-content: center; overflow-x: auto; padding: 0.5rem 0 2.5rem; min-height: 24rem;
+      /* "safe": se o painel for mais largo que a área disponível, começa na borda e rola, sem cortar o início */
+      display: flex; justify-content: safe center; overflow-x: auto; padding: 0.5rem 0 2.5rem; min-height: 24rem;
     }
     /* Os controles do Vega ficam escondidos: usamos os da barra acima */
     #painel .vega-bindings { display: none; }
@@ -183,7 +301,12 @@
       border: 3px solid var(--traco-forte); border-top-color: var(--cruz); animation: gira 0.9s linear infinite;
     }
     @keyframes gira { to { transform: rotate(360deg); } }
-    @media (prefers-reduced-motion: reduce) { .giro { animation-duration: 3s; } html { scroll-behavior: auto; } }
+    @media (prefers-reduced-motion: reduce) {
+      .giro { animation-duration: 3s; }
+      html { scroll-behavior: auto; }
+      body, .aba, .aviso { transition-duration: 0.01s; }
+      .aviso::before { animation: none; }
+    }
 
     /* Dica flutuante dos gráficos (tooltip) */
     #vg-tooltip-element.vg-tooltip {
@@ -259,8 +382,8 @@
       </div>
 
       <div class="acoes">
-        <button type="button" class="simular" id="simular" aria-pressed="false">Simular nova unidade</button>
-        <button type="button" class="reiniciar" id="reiniciar">Reiniciar painel</button>
+        <button type="button" class="simular" id="simular" aria-pressed="false">SIMULAR NOVA UNIDADE</button>
+        <button type="button" class="reiniciar" id="reiniciar">REINICIAR PAINEL</button>
       </div>
     </div>
   </div>
@@ -269,8 +392,6 @@
     <p class="dica" id="dica">
         Clique em uma unidade do mapa para ver o território que ela atende. Clique em um bairro ou em uma faixa de renda para filtrar os outros gráficos.
     </p>
-
-    <section class="cartao" id="cartao" aria-live="polite" hidden></section>
 
     <section id="painel" aria-label="Painel de gráficos interativos" aria-busy="true">
       <div class="estado" id="estado">
@@ -324,6 +445,15 @@
     </p>
   </footer>
 
+  <!-- Aba lateral de resultado: fixa à direita, em toda a altura da tela -->
+  <aside class="aba" id="aba" aria-label="Resultado da simulação" aria-hidden="true">
+    <button type="button" class="aba__fechar" id="fechar-aba" aria-label="Fechar resultado">✕</button>
+    <section class="cartao" id="cartao" aria-live="polite"></section>
+  </aside>
+
+  <!-- Aviso flutuante com a instrução da simulação -->
+  <div class="aviso" id="aviso" role="status" aria-live="polite" aria-hidden="true"></div>
+
   <!-- Vega, Vega-Lite e Vega-Embed. A versão do Vega-Lite é a mesma que o Altair usou para gerar os gráficos. -->
   <script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
   <script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
@@ -348,7 +478,12 @@
     // Um tom por nível de cuidado, igual ao COR_NIVEL do charts.ipynb. A cor do território
     // vai pronta para o mapa, porque lá ela é usada como valor literal, sem escala.
     const COR_NIVEL = { UBS: "#3E6B68", UPA: "#B8864B", Hospital: "#5B3A4A" };
-    const LARGURA_MINIMA_LARGO = 1340;    // Em telas mais estreitas, usa o painel de uma coluna
+    // Versões claras dos mesmos tons, para o fundo escuro da aba de resultado
+    const COR_NIVEL_CLARA = { UBS: "#8CC2BC", UPA: "#E2B877", Hospital: "#e0b7bb" };
+    // Em telas mais estreitas, usa o painel de uma coluna. Com a aba aberta, o painel largo
+    // (1340 px) pode ganhar rolagem horizontal abaixo de ~1700 px; para nunca ter rolagem,
+    // some a largura da aba: 1340 + 360.
+    const LARGURA_MINIMA_LARGO = 1340;
     const PADRAO = { nivel: "UBS", base: "Linha reta" };
 
     // Números no formato brasileiro (1.592.122 e 44,6)
@@ -372,6 +507,8 @@
 
     const areaPainel = document.getElementById("painel");
     const areaCartao = document.getElementById("cartao");
+    const areaAba = document.getElementById("aba");
+    const areaAviso = document.getElementById("aviso");
     const areaDica = document.getElementById("dica");
     const botaoSimular = document.getElementById("simular");
     const TEXTO_DICA = areaDica.textContent.trim();
@@ -547,7 +684,10 @@
         aplicarControle(entrada.name, entrada.value);
         if (modoSimulacao) {
           // Trocar de nível reaproveita o ponto: a pergunta vira "e se fosse uma UPA aqui?"
-          if (entrada.name === "nivel") desenharResultado();
+          if (entrada.name === "nivel") {
+            if (ultimoPonto) desenharResultado();
+            else avisoDeInstrucao();
+          }
         } else if (unidadeSelecionada) {
           // Trocar o nível troca as unidades no mapa, então o território destacado perde sentido.
           // Trocar a base mantém a unidade, mas muda quais setores ela atende.
@@ -576,22 +716,68 @@
       caixa.querySelectorAll("input").forEach((entrada) => { entrada.disabled = travar; });
     }
 
-    /** Mostra o cartão e encolhe a página, para ele ficar ao lado do mapa em vez de cobri-lo. */
-    function abrirCartao() {
-      areaCartao.hidden = false;
+    // ---- Aviso flutuante (toast) ----
+    let temporizadorAviso = null;
+
+    function mostrarAviso(texto, erro = false) {
+      clearTimeout(temporizadorAviso);
+      areaAviso.textContent = texto;
+      areaAviso.classList.toggle("aviso--erro", erro);
+      areaAviso.classList.add("visivel");
+      areaAviso.setAttribute("aria-hidden", "false");
+      if (erro) {
+        temporizadorAviso = setTimeout(() => {
+          if (modoSimulacao && !cartaoAberto()) avisoDeInstrucao(); else esconderAviso();
+        }, 4500);
+      }
+    }
+
+    function esconderAviso() {
+      clearTimeout(temporizadorAviso);
+      areaAviso.classList.remove("visivel");
+      areaAviso.setAttribute("aria-hidden", "true");
+    }
+
+    function avisoDeInstrucao() {
+      const artigo = estado.nivel === "Hospital" ? "um" : "uma";
+      mostrarAviso(`Clique no mapa para abrir ${artigo} ${estado.nivel} ali.`);
+    }
+
+    // ---- Aba lateral ----
+    const cartaoAberto = () => document.body.classList.contains("com-cartao");
+
+    /** Abre a aba: ela desliza da direita e a página abre espaço para ela (shift). */
+    function abrirCartao(nivel = estado.nivel) {
+      areaAba.style.setProperty("--nivel", COR_NIVEL_CLARA[nivel] || "#8CC2BC");
+      areaAba.setAttribute("aria-hidden", "false");
       document.body.classList.add("com-cartao");
     }
 
-    function recadoNoCartao(titulo, detalhe) {
-      areaCartao.replaceChildren(criar("h2", null, titulo));
-      if (detalhe) areaCartao.append(criar("p", "frase", detalhe));
-      abrirCartao();
+    /** Só recolhe a aba, sem mexer no resto. O conteúdo fica até ela sair de vista. */
+    function recolherAba() {
+      document.body.classList.remove("com-cartao");
+      areaAba.setAttribute("aria-hidden", "true");
     }
 
+    /** Botão x e tecla Esc: na simulação, volta a convidar para clicar; fora dela, limpa tudo. */
+    function fecharAba() {
+      if (!modoSimulacao) { esconderCartao(); return; }
+      recolherAba();
+      ultimoPonto = null;
+      enviarAoMapa(null);
+      restaurarBairrosECoordenadas();
+      avisoDeInstrucao();
+    }
+
+    document.getElementById("fechar-aba").addEventListener("click", fecharAba);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && cartaoAberto()) fecharAba();
+    });
+
     function esconderCartao() {
-      areaCartao.hidden = true;
-      areaCartao.replaceChildren();
-      document.body.classList.remove("com-cartao");
+      recolherAba();
+      esconderAviso();
+      setTimeout(() => { if (!cartaoAberto()) areaCartao.replaceChildren(); }, 450);
       ultimoPonto = null;
       enviarAoMapa(null);
       limparUnidade();
@@ -677,16 +863,17 @@
       return mudancas;
     }
 
-    /* Lê os dados da simulação na primeira vez em que são pedidos, com um recado no cartão
-       enquanto isso. Devolve false se a leitura falhar. */
+    /* Lê os dados da simulação na primeira vez em que são pedidos, com um aviso enquanto isso.
+       Devolve false se a leitura falhar. */
     async function garantirDados() {
       if (Simulacao.pronto()) return true;
-      recadoNoCartao("Carregando os dados…", "São lidos uma única vez.");
+      mostrarAviso("Carregando os dados…");
       try {
         await Simulacao.carregar("data/");
+        esconderAviso();
         return true;
       } catch (erro) {
-        recadoNoCartao("Não foi possível carregar os dados.", String(erro.message || erro));
+        mostrarAviso("Não foi possível carregar os dados. " + String(erro.message || erro), true);
         return false;
       }
     }
@@ -694,12 +881,16 @@
     async function alternarSimulacao() {
       modoSimulacao = !modoSimulacao;
       botaoSimular.setAttribute("aria-pressed", String(modoSimulacao));
-      botaoSimular.textContent = modoSimulacao ? "Sair da simulação" : "Simular nova unidade";
+      botaoSimular.textContent = modoSimulacao ? "SAIR DA SIMULAÇÃO" : "SIMULAR NOVA UNIDADE";
       areaDica.textContent = modoSimulacao ? DICA_SIMULANDO : TEXTO_DICA;
       travarBase(modoSimulacao);
+      document.body.classList.toggle("simulando", modoSimulacao);
 
-      if (!modoSimulacao) { esconderCartao(); return; }
       esconderCartao();                           // some com o território de uma unidade existente
+      if (!modoSimulacao) return;
+
+      // Leva o mapa e a barra de controles para a tela: é onde o clique vai acontecer
+      areaDica.scrollIntoView({ block: "start" });
 
       // A nova unidade só pode ser avaliada em linha reta: a distância pela malha
       // viária não se recalcula no navegador.
@@ -709,7 +900,7 @@
       }
 
       if (!(await garantirDados())) return;
-      recadoNoCartao("Clique no mapa","Escolha onde abrir a nova unidade do nível selecionado.");
+      if (modoSimulacao) avisoDeInstrucao();
     }
 
     botaoSimular.addEventListener("click", alternarSimulacao);
@@ -731,12 +922,14 @@
       const resultado = Simulacao.simular(ultimoPonto[0], ultimoPonto[1], estado.nivel);
       if (!resultado) return;
       if (resultado.fora) {
-        recadoNoCartao("Esse ponto está fora de Fortaleza.", "Clique dentro da área da cidade.");
+        recolherAba();
+        mostrarAviso("Esse ponto está fora de Fortaleza. Clique dentro da cidade.", true);
         enviarAoMapa(null);
         restaurarBairrosECoordenadas();
         return;
       }
-      // O cartão primeiro: se o mapa falhar, o resultado ainda aparece
+      esconderAviso();
+      // A aba primeiro: se o mapa falhar, o resultado ainda aparece
       montarCartao(resultado);
       enviarAoMapa(resultado);
       atualizarBairrosECoordenadas(resultado);
@@ -752,66 +945,121 @@
       await substituirDataset("coordenadas", Simulacao.recalcularCoordenadas(baseCoordenadas, resultado));
     }
 
-    function montarCartao(r) {
-      const artigo = estado.nivel === "Hospital" ? "Um" : "Uma";
-      const baixaRenda = r.porFaixa["Até 2 SM"] || 0;
+    // ---- Peças do resultado (usadas pelos dois cartões) ----
 
-      areaCartao.replaceChildren(criar("h2", null, `${artigo} ${r.nivel} aqui`));
-      areaCartao.append(criar("p", "onde", `${grau.format(r.lat)}°, ${grau.format(r.lon)}°`));
-
-      areaCartao.append(criar("span", "destaque", numero.format(r.saemDaDesassistencia)));
-
-      // Com poucas pessoas, "0,0% da cidade" parece engano; a frase diz o que isso significa
-      const parcela = r.pctDaCidade < 0.05 ? "menos de 0,1%" : decimal.format(r.pctDaCidade) + "%";
-      const frase = criar("p", "frase");
-      frase.append(r.saemDaDesassistencia === 1 ? "pessoa sairia" : "pessoas sairiam");
-      frase.append(` da desassistência, ${parcela} da cidade.`);
-      if (baixaRenda > 0) {
-        frase.append(" Dessas, ");
-        frase.append(criar("span", "numero", numero.format(baixaRenda)));
-        frase.append(" moram em setores de até 2 salários mínimos.");
+    /** Conta de 0 até o valor em ~700 ms (respeita prefers-reduced-motion). */
+    function animarNumero(no, valor) {
+      if (matchMedia("(prefers-reduced-motion: reduce)").matches || valor < 2) {
+        no.textContent = numero.format(valor);
+        return;
       }
-      areaCartao.append(frase);
+      const inicio = performance.now(), duracao = 700;
+      (function passo(agora) {
+        const t = Math.min(1, (agora - inicio) / duracao);
+        no.textContent = numero.format(Math.round(valor * (1 - Math.pow(1 - t, 3))));
+        if (t < 1) requestAnimationFrame(passo);
+      })(inicio);
+    }
 
-      const blocos = criar("div", "blocos");
+    function azulejo(valor, texto) {
+      const a = criar("div", "sim-tile");
+      a.append(criar("b", null, valor), criar("span", null, texto));
+      return a;
+    }
 
-      if (r.saemDaSevera > 0) {
-        const severa = criar("div");
-        severa.append(criar("h3", null, "Saem da desassistência severa"));
-        severa.append(criar("p", "frase",
-          `${numero.format(r.saemDaSevera)} pessoas, que hoje estão acima do limiar severo deste nível.`));
-        blocos.append(severa);
-      }
+    const FAIXAS_RENDA = [
+      ["Até 2 SM", "até 2 SM"], ["De 2 a 5 SM", "2 a 5 SM"], ["Mais de 5 SM", "mais de 5 SM"],
+    ];
+    const OPACIDADE_FAIXA = [1, 0.6, 0.3];
 
-      const carga = criar("div");
-      carga.append(criar("h3", null, "Carga da nova unidade"));
-      carga.append(criar("p", "frase",
-        `${numero.format(r.cargaNova)} pessoas, em ${numero.format(r.setoresQueMigram)} setores, ` +
-        `passariam a ter esta unidade como a mais próxima.`));
-      blocos.append(carga);
-
-      if (r.unidadesAliviadas.length) {
-        const aliviadas = criar("div");
-        aliviadas.append(criar("h3", null, "Unidades mais aliviadas"));
-        const lista = criar("ul");
-        for (const u of r.unidadesAliviadas.slice(0, 3)) {
-          const item = criar("li");
-          item.append(criar("strong", null, u.nome));
-          item.append(criar("br"));
-          item.append(criar("span", "numero",
-            `${numero.format(u.cargaAntes)} → ${numero.format(u.cargaDepois)}`));
-          item.append(` (−${numero.format(u.perde)})`);
-          lista.append(item);
+    /** Barra empilhada com a divisão por faixa de renda. Devolve null se não há ninguém. */
+    function secaoRenda(porFaixa, titulo) {
+      const total = FAIXAS_RENDA.reduce((t, [f]) => t + (porFaixa[f] || 0), 0);
+      if (total === 0) return null;
+      const secao = criar("div", "sim-secao");
+      secao.append(criar("h3", null, titulo));
+      const barra = criar("div", "sim-renda");
+      const legenda = criar("div", "sim-legenda");
+      FAIXAS_RENDA.forEach(([faixa, rotulo], i) => {
+        const v = porFaixa[faixa] || 0;
+        if (v > 0) {
+          const seg = criar("i");
+          seg.style.flex = String(v);
+          seg.style.opacity = String(OPACIDADE_FAIXA[i]);
+          seg.title = `${rotulo}: ${numero.format(v)} pessoas`;
+          barra.append(seg);
         }
-        aliviadas.append(lista);
-        blocos.append(aliviadas);
+        const item = criar("span");
+        const ponto = criar("i");
+        ponto.style.opacity = String(OPACIDADE_FAIXA[i]);
+        item.append(ponto, `${rotulo} `, criar("b", null, `${Math.round((100 * v) / total)}%`));
+        legenda.append(item);
+      });
+      secao.append(barra, legenda);
+      return secao;
+    }
+
+    function montarCartao(r) {
+      const artigo = r.nivel === "Hospital" ? "um" : "uma";
+      const total = r.saemDaDesassistencia;
+      const parcela = r.pctDaCidade < 0.05 ? "< 0,1%" : decimal.format(r.pctDaCidade) + "%";
+
+      areaCartao.replaceChildren(criar("p", "sim-eyebrow", `Simulação · ${r.nivel}`));
+      areaCartao.append(criar("p", "sim-onde", `${grau.format(r.lat)}°, ${grau.format(r.lon)}°`));
+
+      // Número principal
+      const num = criar("span", "sim-num", "0");
+      areaCartao.append(num);
+      areaCartao.append(criar("p", "sim-rotulo",
+        `${total === 1 ? "pessoa sairia" : "pessoas sairiam"} da desassistência ao abrir ${artigo} ${r.nivel} aqui`));
+      areaCartao.append(criar("span", "sim-chip", `${parcela} DA CIDADE`));
+      animarNumero(num, total);
+
+      // Azulejos
+      const azulejos = criar("div", "sim-tiles");
+      azulejos.append(
+        azulejo(numero.format(r.saemDaSevera), "saem da desassistência severa"),
+        azulejo(numero.format(r.cargaNova), `passam a ter esta unidade como a mais próxima, em ${numero.format(r.setoresQueMigram)} setores`),
+      );
+      areaCartao.append(azulejos);
+
+      // Renda de quem sai da desassistência
+      const renda = secaoRenda(r.porFaixa, "Quem sai da desassistência");
+      if (renda) areaCartao.append(renda);
+
+      // Unidades aliviadas
+      if (r.unidadesAliviadas.length) {
+        const secao = criar("div", "sim-secao");
+        secao.append(criar("h3", null, "Unidades aliviadas"));
+        for (const u of r.unidadesAliviadas.slice(0, 3)) {
+          const pctFica = u.cargaAntes > 0 ? Math.max(0, (100 * u.cargaDepois) / u.cargaAntes) : 0;
+          const un = criar("div", "sim-un");
+          un.append(criar("div", "sim-un__nome", u.nome));
+          const barra = criar("div", "sim-un__barra");
+          const fica = criar("span", "fica");
+          fica.style.width = pctFica + "%";
+          barra.append(fica, criar("span", "sai"));
+          const nums = criar("div", "sim-un__num");
+          nums.append(
+            criar("span", null, `${numero.format(u.cargaAntes)} → ${numero.format(u.cargaDepois)}`),
+            criar("em", null, `−${numero.format(u.perde)}`),
+          );
+          un.append(barra, nums);
+          secao.append(un);
+        }
+        areaCartao.append(secao);
       }
 
-      areaCartao.append(blocos);
-      areaCartao.append(criar("p", "rodape-nota",
-        "Simulação em linha reta. A carga mede demanda geográfica, ou seja, de quantas pessoas a " +
-        "unidade é a referência mais próxima — não a capacidade dela."));
-      abrirCartao();
+      const nota = criar("p", "rodape-nota", "Simulação em linha reta. A carga ");
+      nota.append(
+        criar("strong", "", "mede demanda geográfica"),
+        ", de quantas pessoas a unidade é a referência mais próxima, não a capacidade dela. ",
+        criar("em", "", "Clique em outro ponto para testar de novo.")
+      );
+      areaCartao.append(nota);
+
+      areaCartao.scrollTop = 0;
+      abrirCartao(r.nivel);
     }
 
     // ---------------------------------------------------------------------
@@ -853,41 +1101,39 @@
     }
 
     function montarCartaoUnidade(u, t) {
-      areaCartao.replaceChildren(criar("h2", null, u.nome));
-      areaCartao.append(criar("p", "onde", `${u.nivel} · CNES ${u.id}`));
-      areaCartao.append(criar("span", "destaque", numero.format(t.populacao)));
+      areaCartao.replaceChildren(criar("p", "sim-eyebrow", `Território · ${u.nivel}`));
+      areaCartao.append(criar("h2", "sim-titulo", u.nome));
+      areaCartao.append(criar("p", "sim-onde", `CNES ${u.id}`));
 
-      const frase = criar("p", "frase");
-      frase.append(t.populacao === 1 ? "pessoa tem" : "pessoas têm");
-      frase.append(` esta como a unidade mais próxima, em ${numero.format(t.setores.length)} `);
-      frase.append(t.setores.length === 1 ? "setor." : "setores.");
-      areaCartao.append(frase);
-
-      const blocos = criar("div", "blocos");
-
-      const distancia = criar("div");
-      distancia.append(criar("h3", null,
-        t.base === "Pelas vias" ? "Distância pelas vias" : "Distância em linha reta"));
-      distancia.append(criar("p", "frase",
-        `Média de ${numero.format(t.distanciaMedia)} m, ponderada pela população. ` +
-        `O setor mais distante está a ${numero.format(t.distanciaMaxima)} m.`));
-      blocos.append(distancia);
+      const num = criar("span", "sim-num", "0");
+      areaCartao.append(num);
+      areaCartao.append(criar("p", "sim-rotulo",
+        `${t.populacao === 1 ? "pessoa tem" : "pessoas têm"} esta como a unidade mais próxima, ` +
+        `em ${numero.format(t.setores.length)} ${t.setores.length === 1 ? "setor" : "setores"}`));
+      animarNumero(num, t.populacao);
 
       const baixaRenda = t.porFaixa["Até 2 SM"] || 0;
-      if (baixaRenda > 0) {
-        const renda = criar("div");
-        renda.append(criar("h3", null, "Quem mora no território"));
-        renda.append(criar("p", "frase",
-          `${numero.format(baixaRenda)} pessoas moram em setores de até 2 salários mínimos, ` +
-          `${decimal.format((100 * baixaRenda) / t.populacao)}% do território.`));
-        blocos.append(renda);
+      if (baixaRenda > 0 && t.populacao > 0) {
+        areaCartao.append(criar("span", "sim-chip",
+          `${decimal.format((100 * baixaRenda) / t.populacao)}% EM SETORES DE ATÉ 2 SM`));
       }
-      areaCartao.append(blocos);
+
+      const base = t.base === "Pelas vias" ? "pelas vias" : "em linha reta";
+      const azulejos = criar("div", "sim-tiles");
+      azulejos.append(
+        azulejo(`${numero.format(t.distanciaMedia)} m`, `distância média ${base}, ponderada pela população`),
+        azulejo(`${numero.format(t.distanciaMaxima)} m`, "até o setor mais distante"),
+      );
+      areaCartao.append(azulejos);
+
+      const renda = secaoRenda(t.porFaixa, "Quem mora no território");
+      if (renda) areaCartao.append(renda);
 
       areaCartao.append(criar("p", "rodape-nota",
         "Território por proximidade: os setores de que esta unidade é a mais próxima. " +
         "Mede demanda geográfica, não a capacidade de atendimento."));
-      abrirCartao();
+      areaCartao.scrollTop = 0;
+      abrirCartao(u.nivel);
     }
 
     // Reiniciar: limpa as seleções (bairro e faixa de renda) e volta os controles ao padrão
