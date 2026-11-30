@@ -1,0 +1,68 @@
+{
+  "gerado_em": "2026-11-25",
+  "municipio": "2304400",
+  "crs_geometria": "EPSG:4326",
+  "crs_metros": "EPSG:31984",
+  "n_setores": 4268,
+  "populacao_total": 2412350,
+  "renda": {
+    "fonte": "Censo 2022, agregados por setor: rendimento nominal médio mensal dos responsáveis",
+    "salario_minimo_referencia_reais": 1212,
+    "cortes_sm": [
+      2,
+      5
+    ],
+    "faixas": [
+      "Até 2 SM",
+      "De 2 a 5 SM",
+      "Mais de 5 SM"
+    ],
+    "limitacao": "renda média por setor",
+    "pct_setores_sem_dado": 0.59,
+    "pct_populacao_sem_dado": 0.01
+  },
+  "limiares_m": {
+    "UBS": [
+      1000,
+      1300
+    ],
+    "UPA": [
+      3500,
+      4500
+    ],
+    "Hospital": [
+      3000,
+      4000
+    ]
+  },
+  "limiar_rigido": {
+    "descricao": "Em setores com renda média até o limite, os limiares são multiplicados pelo fator",
+    "renda_sm_ate": 1,
+    "fator": 0.8,
+    "pct_populacao_vulneravel": 12.4
+  },
+  "unidades_entorno_removidas": {
+    "UBS": 54,
+    "UPA": 1,
+    "Hospital": 2
+  },
+  "classes_desassistencia": {
+    "0": "adequado",
+    "1": "moderada",
+    "2": "severa"
+  },
+  "rede_viaria": {
+    "fonte": "OpenStreetMap, via osmnx",
+    "modo_por_nivel": {
+      "UBS": "walk",
+      "UPA": "drive",
+      "Hospital": "drive"
+    }
+  },
+  "unidades": {
+    "UBS": 143,
+    "UPA": 13,
+    "Hospital": 37
+  },
+  "buffer_entorno_m": 5000
+}
