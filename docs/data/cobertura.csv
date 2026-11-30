@@ -1,0 +1,3511 @@
+base,nivel,faixa,distancia_m,pct_pop_ate
+linha_reta,UBS,Todas,0,0.0
+linha_reta,UBS,Todas,100,1.89
+linha_reta,UBS,Todas,200,8.93
+linha_reta,UBS,Todas,300,19.15
+linha_reta,UBS,Todas,400,31.31
+linha_reta,UBS,Todas,500,44.59
+linha_reta,UBS,Todas,600,57.05
+linha_reta,UBS,Todas,700,68.05
+linha_reta,UBS,Todas,800,75.91
+linha_reta,UBS,Todas,900,82.58
+linha_reta,UBS,Todas,1000,87.03
+linha_reta,UBS,Todas,1100,90.95
+linha_reta,UBS,Todas,1200,93.66
+linha_reta,UBS,Todas,1300,95.26
+linha_reta,UBS,Todas,1400,96.63
+linha_reta,UBS,Todas,1500,97.79
+linha_reta,UBS,Todas,1600,98.36
+linha_reta,UBS,Todas,1700,98.72
+linha_reta,UBS,Todas,1800,99.09
+linha_reta,UBS,Todas,1900,99.34
+linha_reta,UBS,Todas,2000,99.6
+linha_reta,UBS,Todas,2100,99.78
+linha_reta,UBS,Todas,2200,99.83
+linha_reta,UBS,Todas,2300,99.98
+linha_reta,UBS,Todas,2400,100.0
+linha_reta,UBS,Todas,2500,100.0
+linha_reta,UBS,Todas,2600,100.0
+linha_reta,UBS,Todas,2700,100.0
+linha_reta,UBS,Todas,2800,100.0
+linha_reta,UBS,Todas,2900,100.0
+linha_reta,UBS,Todas,3000,100.0
+linha_reta,UBS,Todas,3100,100.0
+linha_reta,UBS,Todas,3200,100.0
+linha_reta,UBS,Todas,3300,100.0
+linha_reta,UBS,Todas,3400,100.0
+linha_reta,UBS,Todas,3500,100.0
+linha_reta,UBS,Todas,3600,100.0
+linha_reta,UBS,Todas,3700,100.0
+linha_reta,UBS,Todas,3800,100.0
+linha_reta,UBS,Todas,3900,100.0
+linha_reta,UBS,Todas,4000,100.0
+linha_reta,UBS,Todas,4100,100.0
+linha_reta,UBS,Todas,4200,100.0
+linha_reta,UBS,Todas,4300,100.0
+linha_reta,UBS,Todas,4400,100.0
+linha_reta,UBS,Todas,4500,100.0
+linha_reta,UBS,Todas,4600,100.0
+linha_reta,UBS,Todas,4700,100.0
+linha_reta,UBS,Todas,4800,100.0
+linha_reta,UBS,Todas,4900,100.0
+linha_reta,UBS,Todas,5000,100.0
+linha_reta,UBS,Todas,5100,100.0
+linha_reta,UBS,Todas,5200,100.0
+linha_reta,UBS,Todas,5300,100.0
+linha_reta,UBS,Todas,5400,100.0
+linha_reta,UBS,Todas,5500,100.0
+linha_reta,UBS,Todas,5600,100.0
+linha_reta,UBS,Todas,5700,100.0
+linha_reta,UBS,Todas,5800,100.0
+linha_reta,UBS,Todas,5900,100.0
+linha_reta,UBS,Todas,6000,100.0
+linha_reta,UBS,Todas,6100,100.0
+linha_reta,UBS,Todas,6200,100.0
+linha_reta,UBS,Todas,6300,100.0
+linha_reta,UBS,Todas,6400,100.0
+linha_reta,UBS,Todas,6500,100.0
+linha_reta,UBS,Todas,6600,100.0
+linha_reta,UBS,Todas,6700,100.0
+linha_reta,UBS,Todas,6800,100.0
+linha_reta,UBS,Todas,6900,100.0
+linha_reta,UBS,Todas,7000,100.0
+linha_reta,UBS,Todas,7100,100.0
+linha_reta,UBS,Todas,7200,100.0
+linha_reta,UBS,Todas,7300,100.0
+linha_reta,UBS,Todas,7400,100.0
+linha_reta,UBS,Todas,7500,100.0
+linha_reta,UBS,Todas,7600,100.0
+linha_reta,UBS,Todas,7700,100.0
+linha_reta,UBS,Todas,7800,100.0
+linha_reta,UBS,Todas,7900,100.0
+linha_reta,UBS,Todas,8000,100.0
+linha_reta,UBS,Todas,8100,100.0
+linha_reta,UBS,Todas,8200,100.0
+linha_reta,UBS,Todas,8300,100.0
+linha_reta,UBS,Todas,8400,100.0
+linha_reta,UBS,Todas,8500,100.0
+linha_reta,UBS,Todas,8600,100.0
+linha_reta,UBS,Todas,8700,100.0
+linha_reta,UBS,Todas,8800,100.0
+linha_reta,UBS,Todas,8900,100.0
+linha_reta,UBS,Todas,9000,100.0
+linha_reta,UBS,Todas,9100,100.0
+linha_reta,UBS,Todas,9200,100.0
+linha_reta,UBS,Todas,9300,100.0
+linha_reta,UBS,Todas,9400,100.0
+linha_reta,UBS,Todas,9500,100.0
+linha_reta,UBS,Todas,9600,100.0
+linha_reta,UBS,Todas,9700,100.0
+linha_reta,UBS,Todas,9800,100.0
+linha_reta,UBS,Todas,9900,100.0
+linha_reta,UBS,Todas,10000,100.0
+linha_reta,UBS,Todas,10100,100.0
+linha_reta,UBS,Todas,10200,100.0
+linha_reta,UBS,Todas,10300,100.0
+linha_reta,UBS,Todas,10400,100.0
+linha_reta,UBS,Todas,10500,100.0
+linha_reta,UBS,Todas,10600,100.0
+linha_reta,UBS,Todas,10700,100.0
+linha_reta,UBS,Todas,10800,100.0
+linha_reta,UBS,Todas,10900,100.0
+linha_reta,UBS,Todas,11000,100.0
+linha_reta,UBS,Todas,11100,100.0
+linha_reta,UBS,Todas,11200,100.0
+linha_reta,UBS,Todas,11300,100.0
+linha_reta,UBS,Todas,11400,100.0
+linha_reta,UBS,Todas,11500,100.0
+linha_reta,UBS,Todas,11600,100.0
+linha_reta,UBS,Até 2 SM,0,0.0
+linha_reta,UBS,Até 2 SM,100,1.96
+linha_reta,UBS,Até 2 SM,200,10.72
+linha_reta,UBS,Até 2 SM,300,22.71
+linha_reta,UBS,Até 2 SM,400,37.39
+linha_reta,UBS,Até 2 SM,500,52.2
+linha_reta,UBS,Até 2 SM,600,65.87
+linha_reta,UBS,Até 2 SM,700,76.4
+linha_reta,UBS,Até 2 SM,800,83.92
+linha_reta,UBS,Até 2 SM,900,90.2
+linha_reta,UBS,Até 2 SM,1000,94.13
+linha_reta,UBS,Até 2 SM,1100,96.73
+linha_reta,UBS,Até 2 SM,1200,98.47
+linha_reta,UBS,Até 2 SM,1300,99.16
+linha_reta,UBS,Até 2 SM,1400,99.65
+linha_reta,UBS,Até 2 SM,1500,99.79
+linha_reta,UBS,Até 2 SM,1600,99.84
+linha_reta,UBS,Até 2 SM,1700,99.84
+linha_reta,UBS,Até 2 SM,1800,99.84
+linha_reta,UBS,Até 2 SM,1900,99.89
+linha_reta,UBS,Até 2 SM,2000,99.9
+linha_reta,UBS,Até 2 SM,2100,99.93
+linha_reta,UBS,Até 2 SM,2200,99.93
+linha_reta,UBS,Até 2 SM,2300,99.96
+linha_reta,UBS,Até 2 SM,2400,100.0
+linha_reta,UBS,Até 2 SM,2500,100.0
+linha_reta,UBS,Até 2 SM,2600,100.0
+linha_reta,UBS,Até 2 SM,2700,100.0
+linha_reta,UBS,Até 2 SM,2800,100.0
+linha_reta,UBS,Até 2 SM,2900,100.0
+linha_reta,UBS,Até 2 SM,3000,100.0
+linha_reta,UBS,Até 2 SM,3100,100.0
+linha_reta,UBS,Até 2 SM,3200,100.0
+linha_reta,UBS,Até 2 SM,3300,100.0
+linha_reta,UBS,Até 2 SM,3400,100.0
+linha_reta,UBS,Até 2 SM,3500,100.0
+linha_reta,UBS,Até 2 SM,3600,100.0
+linha_reta,UBS,Até 2 SM,3700,100.0
+linha_reta,UBS,Até 2 SM,3800,100.0
+linha_reta,UBS,Até 2 SM,3900,100.0
+linha_reta,UBS,Até 2 SM,4000,100.0
+linha_reta,UBS,Até 2 SM,4100,100.0
+linha_reta,UBS,Até 2 SM,4200,100.0
+linha_reta,UBS,Até 2 SM,4300,100.0
+linha_reta,UBS,Até 2 SM,4400,100.0
+linha_reta,UBS,Até 2 SM,4500,100.0
+linha_reta,UBS,Até 2 SM,4600,100.0
+linha_reta,UBS,Até 2 SM,4700,100.0
+linha_reta,UBS,Até 2 SM,4800,100.0
+linha_reta,UBS,Até 2 SM,4900,100.0
+linha_reta,UBS,Até 2 SM,5000,100.0
+linha_reta,UBS,Até 2 SM,5100,100.0
+linha_reta,UBS,Até 2 SM,5200,100.0
+linha_reta,UBS,Até 2 SM,5300,100.0
+linha_reta,UBS,Até 2 SM,5400,100.0
+linha_reta,UBS,Até 2 SM,5500,100.0
+linha_reta,UBS,Até 2 SM,5600,100.0
+linha_reta,UBS,Até 2 SM,5700,100.0
+linha_reta,UBS,Até 2 SM,5800,100.0
+linha_reta,UBS,Até 2 SM,5900,100.0
+linha_reta,UBS,Até 2 SM,6000,100.0
+linha_reta,UBS,Até 2 SM,6100,100.0
+linha_reta,UBS,Até 2 SM,6200,100.0
+linha_reta,UBS,Até 2 SM,6300,100.0
+linha_reta,UBS,Até 2 SM,6400,100.0
+linha_reta,UBS,Até 2 SM,6500,100.0
+linha_reta,UBS,Até 2 SM,6600,100.0
+linha_reta,UBS,Até 2 SM,6700,100.0
+linha_reta,UBS,Até 2 SM,6800,100.0
+linha_reta,UBS,Até 2 SM,6900,100.0
+linha_reta,UBS,Até 2 SM,7000,100.0
+linha_reta,UBS,Até 2 SM,7100,100.0
+linha_reta,UBS,Até 2 SM,7200,100.0
+linha_reta,UBS,Até 2 SM,7300,100.0
+linha_reta,UBS,Até 2 SM,7400,100.0
+linha_reta,UBS,Até 2 SM,7500,100.0
+linha_reta,UBS,Até 2 SM,7600,100.0
+linha_reta,UBS,Até 2 SM,7700,100.0
+linha_reta,UBS,Até 2 SM,7800,100.0
+linha_reta,UBS,Até 2 SM,7900,100.0
+linha_reta,UBS,Até 2 SM,8000,100.0
+linha_reta,UBS,Até 2 SM,8100,100.0
+linha_reta,UBS,Até 2 SM,8200,100.0
+linha_reta,UBS,Até 2 SM,8300,100.0
+linha_reta,UBS,Até 2 SM,8400,100.0
+linha_reta,UBS,Até 2 SM,8500,100.0
+linha_reta,UBS,Até 2 SM,8600,100.0
+linha_reta,UBS,Até 2 SM,8700,100.0
+linha_reta,UBS,Até 2 SM,8800,100.0
+linha_reta,UBS,Até 2 SM,8900,100.0
+linha_reta,UBS,Até 2 SM,9000,100.0
+linha_reta,UBS,Até 2 SM,9100,100.0
+linha_reta,UBS,Até 2 SM,9200,100.0
+linha_reta,UBS,Até 2 SM,9300,100.0
+linha_reta,UBS,Até 2 SM,9400,100.0
+linha_reta,UBS,Até 2 SM,9500,100.0
+linha_reta,UBS,Até 2 SM,9600,100.0
+linha_reta,UBS,Até 2 SM,9700,100.0
+linha_reta,UBS,Até 2 SM,9800,100.0
+linha_reta,UBS,Até 2 SM,9900,100.0
+linha_reta,UBS,Até 2 SM,10000,100.0
+linha_reta,UBS,Até 2 SM,10100,100.0
+linha_reta,UBS,Até 2 SM,10200,100.0
+linha_reta,UBS,Até 2 SM,10300,100.0
+linha_reta,UBS,Até 2 SM,10400,100.0
+linha_reta,UBS,Até 2 SM,10500,100.0
+linha_reta,UBS,Até 2 SM,10600,100.0
+linha_reta,UBS,Até 2 SM,10700,100.0
+linha_reta,UBS,Até 2 SM,10800,100.0
+linha_reta,UBS,Até 2 SM,10900,100.0
+linha_reta,UBS,Até 2 SM,11000,100.0
+linha_reta,UBS,Até 2 SM,11100,100.0
+linha_reta,UBS,Até 2 SM,11200,100.0
+linha_reta,UBS,Até 2 SM,11300,100.0
+linha_reta,UBS,Até 2 SM,11400,100.0
+linha_reta,UBS,Até 2 SM,11500,100.0
+linha_reta,UBS,Até 2 SM,11600,100.0
+linha_reta,UBS,De 2 a 5 SM,0,0.0
+linha_reta,UBS,De 2 a 5 SM,100,2.45
+linha_reta,UBS,De 2 a 5 SM,200,7.51
+linha_reta,UBS,De 2 a 5 SM,300,16.14
+linha_reta,UBS,De 2 a 5 SM,400,24.93
+linha_reta,UBS,De 2 a 5 SM,500,37.98
+linha_reta,UBS,De 2 a 5 SM,600,49.35
+linha_reta,UBS,De 2 a 5 SM,700,63.0
+linha_reta,UBS,De 2 a 5 SM,800,72.57
+linha_reta,UBS,De 2 a 5 SM,900,78.72
+linha_reta,UBS,De 2 a 5 SM,1000,83.47
+linha_reta,UBS,De 2 a 5 SM,1100,89.42
+linha_reta,UBS,De 2 a 5 SM,1200,93.17
+linha_reta,UBS,De 2 a 5 SM,1300,95.84
+linha_reta,UBS,De 2 a 5 SM,1400,97.87
+linha_reta,UBS,De 2 a 5 SM,1500,98.82
+linha_reta,UBS,De 2 a 5 SM,1600,99.3
+linha_reta,UBS,De 2 a 5 SM,1700,99.47
+linha_reta,UBS,De 2 a 5 SM,1800,99.47
+linha_reta,UBS,De 2 a 5 SM,1900,99.69
+linha_reta,UBS,De 2 a 5 SM,2000,99.93
+linha_reta,UBS,De 2 a 5 SM,2100,99.95
+linha_reta,UBS,De 2 a 5 SM,2200,100.0
+linha_reta,UBS,De 2 a 5 SM,2300,100.0
+linha_reta,UBS,De 2 a 5 SM,2400,100.0
+linha_reta,UBS,De 2 a 5 SM,2500,100.0
+linha_reta,UBS,De 2 a 5 SM,2600,100.0
+linha_reta,UBS,De 2 a 5 SM,2700,100.0
+linha_reta,UBS,De 2 a 5 SM,2800,100.0
+linha_reta,UBS,De 2 a 5 SM,2900,100.0
+linha_reta,UBS,De 2 a 5 SM,3000,100.0
+linha_reta,UBS,De 2 a 5 SM,3100,100.0
+linha_reta,UBS,De 2 a 5 SM,3200,100.0
+linha_reta,UBS,De 2 a 5 SM,3300,100.0
+linha_reta,UBS,De 2 a 5 SM,3400,100.0
+linha_reta,UBS,De 2 a 5 SM,3500,100.0
+linha_reta,UBS,De 2 a 5 SM,3600,100.0
+linha_reta,UBS,De 2 a 5 SM,3700,100.0
+linha_reta,UBS,De 2 a 5 SM,3800,100.0
+linha_reta,UBS,De 2 a 5 SM,3900,100.0
+linha_reta,UBS,De 2 a 5 SM,4000,100.0
+linha_reta,UBS,De 2 a 5 SM,4100,100.0
+linha_reta,UBS,De 2 a 5 SM,4200,100.0
+linha_reta,UBS,De 2 a 5 SM,4300,100.0
+linha_reta,UBS,De 2 a 5 SM,4400,100.0
+linha_reta,UBS,De 2 a 5 SM,4500,100.0
+linha_reta,UBS,De 2 a 5 SM,4600,100.0
+linha_reta,UBS,De 2 a 5 SM,4700,100.0
+linha_reta,UBS,De 2 a 5 SM,4800,100.0
+linha_reta,UBS,De 2 a 5 SM,4900,100.0
+linha_reta,UBS,De 2 a 5 SM,5000,100.0
+linha_reta,UBS,De 2 a 5 SM,5100,100.0
+linha_reta,UBS,De 2 a 5 SM,5200,100.0
+linha_reta,UBS,De 2 a 5 SM,5300,100.0
+linha_reta,UBS,De 2 a 5 SM,5400,100.0
+linha_reta,UBS,De 2 a 5 SM,5500,100.0
+linha_reta,UBS,De 2 a 5 SM,5600,100.0
+linha_reta,UBS,De 2 a 5 SM,5700,100.0
+linha_reta,UBS,De 2 a 5 SM,5800,100.0
+linha_reta,UBS,De 2 a 5 SM,5900,100.0
+linha_reta,UBS,De 2 a 5 SM,6000,100.0
+linha_reta,UBS,De 2 a 5 SM,6100,100.0
+linha_reta,UBS,De 2 a 5 SM,6200,100.0
+linha_reta,UBS,De 2 a 5 SM,6300,100.0
+linha_reta,UBS,De 2 a 5 SM,6400,100.0
+linha_reta,UBS,De 2 a 5 SM,6500,100.0
+linha_reta,UBS,De 2 a 5 SM,6600,100.0
+linha_reta,UBS,De 2 a 5 SM,6700,100.0
+linha_reta,UBS,De 2 a 5 SM,6800,100.0
+linha_reta,UBS,De 2 a 5 SM,6900,100.0
+linha_reta,UBS,De 2 a 5 SM,7000,100.0
+linha_reta,UBS,De 2 a 5 SM,7100,100.0
+linha_reta,UBS,De 2 a 5 SM,7200,100.0
+linha_reta,UBS,De 2 a 5 SM,7300,100.0
+linha_reta,UBS,De 2 a 5 SM,7400,100.0
+linha_reta,UBS,De 2 a 5 SM,7500,100.0
+linha_reta,UBS,De 2 a 5 SM,7600,100.0
+linha_reta,UBS,De 2 a 5 SM,7700,100.0
+linha_reta,UBS,De 2 a 5 SM,7800,100.0
+linha_reta,UBS,De 2 a 5 SM,7900,100.0
+linha_reta,UBS,De 2 a 5 SM,8000,100.0
+linha_reta,UBS,De 2 a 5 SM,8100,100.0
+linha_reta,UBS,De 2 a 5 SM,8200,100.0
+linha_reta,UBS,De 2 a 5 SM,8300,100.0
+linha_reta,UBS,De 2 a 5 SM,8400,100.0
+linha_reta,UBS,De 2 a 5 SM,8500,100.0
+linha_reta,UBS,De 2 a 5 SM,8600,100.0
+linha_reta,UBS,De 2 a 5 SM,8700,100.0
+linha_reta,UBS,De 2 a 5 SM,8800,100.0
+linha_reta,UBS,De 2 a 5 SM,8900,100.0
+linha_reta,UBS,De 2 a 5 SM,9000,100.0
+linha_reta,UBS,De 2 a 5 SM,9100,100.0
+linha_reta,UBS,De 2 a 5 SM,9200,100.0
+linha_reta,UBS,De 2 a 5 SM,9300,100.0
+linha_reta,UBS,De 2 a 5 SM,9400,100.0
+linha_reta,UBS,De 2 a 5 SM,9500,100.0
+linha_reta,UBS,De 2 a 5 SM,9600,100.0
+linha_reta,UBS,De 2 a 5 SM,9700,100.0
+linha_reta,UBS,De 2 a 5 SM,9800,100.0
+linha_reta,UBS,De 2 a 5 SM,9900,100.0
+linha_reta,UBS,De 2 a 5 SM,10000,100.0
+linha_reta,UBS,De 2 a 5 SM,10100,100.0
+linha_reta,UBS,De 2 a 5 SM,10200,100.0
+linha_reta,UBS,De 2 a 5 SM,10300,100.0
+linha_reta,UBS,De 2 a 5 SM,10400,100.0
+linha_reta,UBS,De 2 a 5 SM,10500,100.0
+linha_reta,UBS,De 2 a 5 SM,10600,100.0
+linha_reta,UBS,De 2 a 5 SM,10700,100.0
+linha_reta,UBS,De 2 a 5 SM,10800,100.0
+linha_reta,UBS,De 2 a 5 SM,10900,100.0
+linha_reta,UBS,De 2 a 5 SM,11000,100.0
+linha_reta,UBS,De 2 a 5 SM,11100,100.0
+linha_reta,UBS,De 2 a 5 SM,11200,100.0
+linha_reta,UBS,De 2 a 5 SM,11300,100.0
+linha_reta,UBS,De 2 a 5 SM,11400,100.0
+linha_reta,UBS,De 2 a 5 SM,11500,100.0
+linha_reta,UBS,De 2 a 5 SM,11600,100.0
+linha_reta,UBS,Mais de 5 SM,0,0.0
+linha_reta,UBS,Mais de 5 SM,100,0.4
+linha_reta,UBS,Mais de 5 SM,200,1.35
+linha_reta,UBS,Mais de 5 SM,300,4.44
+linha_reta,UBS,Mais de 5 SM,400,8.69
+linha_reta,UBS,Mais de 5 SM,500,13.59
+linha_reta,UBS,Mais de 5 SM,600,21.2
+linha_reta,UBS,Mais de 5 SM,700,29.66
+linha_reta,UBS,Mais de 5 SM,800,36.08
+linha_reta,UBS,Mais de 5 SM,900,46.06
+linha_reta,UBS,Mais de 5 SM,1000,52.88
+linha_reta,UBS,Mais de 5 SM,1100,60.54
+linha_reta,UBS,Mais de 5 SM,1200,66.69
+linha_reta,UBS,Mais de 5 SM,1300,71.47
+linha_reta,UBS,Mais de 5 SM,1400,76.63
+linha_reta,UBS,Mais de 5 SM,1500,84.15
+linha_reta,UBS,Mais de 5 SM,1600,87.86
+linha_reta,UBS,Mais de 5 SM,1700,90.67
+linha_reta,UBS,Mais de 5 SM,1800,94.0
+linha_reta,UBS,Mais de 5 SM,1900,95.46
+linha_reta,UBS,Mais de 5 SM,2000,97.22
+linha_reta,UBS,Mais de 5 SM,2100,98.57
+linha_reta,UBS,Mais de 5 SM,2200,98.89
+linha_reta,UBS,Mais de 5 SM,2300,100.0
+linha_reta,UBS,Mais de 5 SM,2400,100.0
+linha_reta,UBS,Mais de 5 SM,2500,100.0
+linha_reta,UBS,Mais de 5 SM,2600,100.0
+linha_reta,UBS,Mais de 5 SM,2700,100.0
+linha_reta,UBS,Mais de 5 SM,2800,100.0
+linha_reta,UBS,Mais de 5 SM,2900,100.0
+linha_reta,UBS,Mais de 5 SM,3000,100.0
+linha_reta,UBS,Mais de 5 SM,3100,100.0
+linha_reta,UBS,Mais de 5 SM,3200,100.0
+linha_reta,UBS,Mais de 5 SM,3300,100.0
+linha_reta,UBS,Mais de 5 SM,3400,100.0
+linha_reta,UBS,Mais de 5 SM,3500,100.0
+linha_reta,UBS,Mais de 5 SM,3600,100.0
+linha_reta,UBS,Mais de 5 SM,3700,100.0
+linha_reta,UBS,Mais de 5 SM,3800,100.0
+linha_reta,UBS,Mais de 5 SM,3900,100.0
+linha_reta,UBS,Mais de 5 SM,4000,100.0
+linha_reta,UBS,Mais de 5 SM,4100,100.0
+linha_reta,UBS,Mais de 5 SM,4200,100.0
+linha_reta,UBS,Mais de 5 SM,4300,100.0
+linha_reta,UBS,Mais de 5 SM,4400,100.0
+linha_reta,UBS,Mais de 5 SM,4500,100.0
+linha_reta,UBS,Mais de 5 SM,4600,100.0
+linha_reta,UBS,Mais de 5 SM,4700,100.0
+linha_reta,UBS,Mais de 5 SM,4800,100.0
+linha_reta,UBS,Mais de 5 SM,4900,100.0
+linha_reta,UBS,Mais de 5 SM,5000,100.0
+linha_reta,UBS,Mais de 5 SM,5100,100.0
+linha_reta,UBS,Mais de 5 SM,5200,100.0
+linha_reta,UBS,Mais de 5 SM,5300,100.0
+linha_reta,UBS,Mais de 5 SM,5400,100.0
+linha_reta,UBS,Mais de 5 SM,5500,100.0
+linha_reta,UBS,Mais de 5 SM,5600,100.0
+linha_reta,UBS,Mais de 5 SM,5700,100.0
+linha_reta,UBS,Mais de 5 SM,5800,100.0
+linha_reta,UBS,Mais de 5 SM,5900,100.0
+linha_reta,UBS,Mais de 5 SM,6000,100.0
+linha_reta,UBS,Mais de 5 SM,6100,100.0
+linha_reta,UBS,Mais de 5 SM,6200,100.0
+linha_reta,UBS,Mais de 5 SM,6300,100.0
+linha_reta,UBS,Mais de 5 SM,6400,100.0
+linha_reta,UBS,Mais de 5 SM,6500,100.0
+linha_reta,UBS,Mais de 5 SM,6600,100.0
+linha_reta,UBS,Mais de 5 SM,6700,100.0
+linha_reta,UBS,Mais de 5 SM,6800,100.0
+linha_reta,UBS,Mais de 5 SM,6900,100.0
+linha_reta,UBS,Mais de 5 SM,7000,100.0
+linha_reta,UBS,Mais de 5 SM,7100,100.0
+linha_reta,UBS,Mais de 5 SM,7200,100.0
+linha_reta,UBS,Mais de 5 SM,7300,100.0
+linha_reta,UBS,Mais de 5 SM,7400,100.0
+linha_reta,UBS,Mais de 5 SM,7500,100.0
+linha_reta,UBS,Mais de 5 SM,7600,100.0
+linha_reta,UBS,Mais de 5 SM,7700,100.0
+linha_reta,UBS,Mais de 5 SM,7800,100.0
+linha_reta,UBS,Mais de 5 SM,7900,100.0
+linha_reta,UBS,Mais de 5 SM,8000,100.0
+linha_reta,UBS,Mais de 5 SM,8100,100.0
+linha_reta,UBS,Mais de 5 SM,8200,100.0
+linha_reta,UBS,Mais de 5 SM,8300,100.0
+linha_reta,UBS,Mais de 5 SM,8400,100.0
+linha_reta,UBS,Mais de 5 SM,8500,100.0
+linha_reta,UBS,Mais de 5 SM,8600,100.0
+linha_reta,UBS,Mais de 5 SM,8700,100.0
+linha_reta,UBS,Mais de 5 SM,8800,100.0
+linha_reta,UBS,Mais de 5 SM,8900,100.0
+linha_reta,UBS,Mais de 5 SM,9000,100.0
+linha_reta,UBS,Mais de 5 SM,9100,100.0
+linha_reta,UBS,Mais de 5 SM,9200,100.0
+linha_reta,UBS,Mais de 5 SM,9300,100.0
+linha_reta,UBS,Mais de 5 SM,9400,100.0
+linha_reta,UBS,Mais de 5 SM,9500,100.0
+linha_reta,UBS,Mais de 5 SM,9600,100.0
+linha_reta,UBS,Mais de 5 SM,9700,100.0
+linha_reta,UBS,Mais de 5 SM,9800,100.0
+linha_reta,UBS,Mais de 5 SM,9900,100.0
+linha_reta,UBS,Mais de 5 SM,10000,100.0
+linha_reta,UBS,Mais de 5 SM,10100,100.0
+linha_reta,UBS,Mais de 5 SM,10200,100.0
+linha_reta,UBS,Mais de 5 SM,10300,100.0
+linha_reta,UBS,Mais de 5 SM,10400,100.0
+linha_reta,UBS,Mais de 5 SM,10500,100.0
+linha_reta,UBS,Mais de 5 SM,10600,100.0
+linha_reta,UBS,Mais de 5 SM,10700,100.0
+linha_reta,UBS,Mais de 5 SM,10800,100.0
+linha_reta,UBS,Mais de 5 SM,10900,100.0
+linha_reta,UBS,Mais de 5 SM,11000,100.0
+linha_reta,UBS,Mais de 5 SM,11100,100.0
+linha_reta,UBS,Mais de 5 SM,11200,100.0
+linha_reta,UBS,Mais de 5 SM,11300,100.0
+linha_reta,UBS,Mais de 5 SM,11400,100.0
+linha_reta,UBS,Mais de 5 SM,11500,100.0
+linha_reta,UBS,Mais de 5 SM,11600,100.0
+linha_reta,UBS,Sem dado,0,0.0
+linha_reta,UBS,Sem dado,100,8.74
+linha_reta,UBS,Sem dado,200,23.5
+linha_reta,UBS,Sem dado,300,27.87
+linha_reta,UBS,Sem dado,400,40.98
+linha_reta,UBS,Sem dado,500,41.53
+linha_reta,UBS,Sem dado,600,52.46
+linha_reta,UBS,Sem dado,700,66.12
+linha_reta,UBS,Sem dado,800,84.15
+linha_reta,UBS,Sem dado,900,84.15
+linha_reta,UBS,Sem dado,1000,87.43
+linha_reta,UBS,Sem dado,1100,87.43
+linha_reta,UBS,Sem dado,1200,97.27
+linha_reta,UBS,Sem dado,1300,100.0
+linha_reta,UBS,Sem dado,1400,100.0
+linha_reta,UBS,Sem dado,1500,100.0
+linha_reta,UBS,Sem dado,1600,100.0
+linha_reta,UBS,Sem dado,1700,100.0
+linha_reta,UBS,Sem dado,1800,100.0
+linha_reta,UBS,Sem dado,1900,100.0
+linha_reta,UBS,Sem dado,2000,100.0
+linha_reta,UBS,Sem dado,2100,100.0
+linha_reta,UBS,Sem dado,2200,100.0
+linha_reta,UBS,Sem dado,2300,100.0
+linha_reta,UBS,Sem dado,2400,100.0
+linha_reta,UBS,Sem dado,2500,100.0
+linha_reta,UBS,Sem dado,2600,100.0
+linha_reta,UBS,Sem dado,2700,100.0
+linha_reta,UBS,Sem dado,2800,100.0
+linha_reta,UBS,Sem dado,2900,100.0
+linha_reta,UBS,Sem dado,3000,100.0
+linha_reta,UBS,Sem dado,3100,100.0
+linha_reta,UBS,Sem dado,3200,100.0
+linha_reta,UBS,Sem dado,3300,100.0
+linha_reta,UBS,Sem dado,3400,100.0
+linha_reta,UBS,Sem dado,3500,100.0
+linha_reta,UBS,Sem dado,3600,100.0
+linha_reta,UBS,Sem dado,3700,100.0
+linha_reta,UBS,Sem dado,3800,100.0
+linha_reta,UBS,Sem dado,3900,100.0
+linha_reta,UBS,Sem dado,4000,100.0
+linha_reta,UBS,Sem dado,4100,100.0
+linha_reta,UBS,Sem dado,4200,100.0
+linha_reta,UBS,Sem dado,4300,100.0
+linha_reta,UBS,Sem dado,4400,100.0
+linha_reta,UBS,Sem dado,4500,100.0
+linha_reta,UBS,Sem dado,4600,100.0
+linha_reta,UBS,Sem dado,4700,100.0
+linha_reta,UBS,Sem dado,4800,100.0
+linha_reta,UBS,Sem dado,4900,100.0
+linha_reta,UBS,Sem dado,5000,100.0
+linha_reta,UBS,Sem dado,5100,100.0
+linha_reta,UBS,Sem dado,5200,100.0
+linha_reta,UBS,Sem dado,5300,100.0
+linha_reta,UBS,Sem dado,5400,100.0
+linha_reta,UBS,Sem dado,5500,100.0
+linha_reta,UBS,Sem dado,5600,100.0
+linha_reta,UBS,Sem dado,5700,100.0
+linha_reta,UBS,Sem dado,5800,100.0
+linha_reta,UBS,Sem dado,5900,100.0
+linha_reta,UBS,Sem dado,6000,100.0
+linha_reta,UBS,Sem dado,6100,100.0
+linha_reta,UBS,Sem dado,6200,100.0
+linha_reta,UBS,Sem dado,6300,100.0
+linha_reta,UBS,Sem dado,6400,100.0
+linha_reta,UBS,Sem dado,6500,100.0
+linha_reta,UBS,Sem dado,6600,100.0
+linha_reta,UBS,Sem dado,6700,100.0
+linha_reta,UBS,Sem dado,6800,100.0
+linha_reta,UBS,Sem dado,6900,100.0
+linha_reta,UBS,Sem dado,7000,100.0
+linha_reta,UBS,Sem dado,7100,100.0
+linha_reta,UBS,Sem dado,7200,100.0
+linha_reta,UBS,Sem dado,7300,100.0
+linha_reta,UBS,Sem dado,7400,100.0
+linha_reta,UBS,Sem dado,7500,100.0
+linha_reta,UBS,Sem dado,7600,100.0
+linha_reta,UBS,Sem dado,7700,100.0
+linha_reta,UBS,Sem dado,7800,100.0
+linha_reta,UBS,Sem dado,7900,100.0
+linha_reta,UBS,Sem dado,8000,100.0
+linha_reta,UBS,Sem dado,8100,100.0
+linha_reta,UBS,Sem dado,8200,100.0
+linha_reta,UBS,Sem dado,8300,100.0
+linha_reta,UBS,Sem dado,8400,100.0
+linha_reta,UBS,Sem dado,8500,100.0
+linha_reta,UBS,Sem dado,8600,100.0
+linha_reta,UBS,Sem dado,8700,100.0
+linha_reta,UBS,Sem dado,8800,100.0
+linha_reta,UBS,Sem dado,8900,100.0
+linha_reta,UBS,Sem dado,9000,100.0
+linha_reta,UBS,Sem dado,9100,100.0
+linha_reta,UBS,Sem dado,9200,100.0
+linha_reta,UBS,Sem dado,9300,100.0
+linha_reta,UBS,Sem dado,9400,100.0
+linha_reta,UBS,Sem dado,9500,100.0
+linha_reta,UBS,Sem dado,9600,100.0
+linha_reta,UBS,Sem dado,9700,100.0
+linha_reta,UBS,Sem dado,9800,100.0
+linha_reta,UBS,Sem dado,9900,100.0
+linha_reta,UBS,Sem dado,10000,100.0
+linha_reta,UBS,Sem dado,10100,100.0
+linha_reta,UBS,Sem dado,10200,100.0
+linha_reta,UBS,Sem dado,10300,100.0
+linha_reta,UBS,Sem dado,10400,100.0
+linha_reta,UBS,Sem dado,10500,100.0
+linha_reta,UBS,Sem dado,10600,100.0
+linha_reta,UBS,Sem dado,10700,100.0
+linha_reta,UBS,Sem dado,10800,100.0
+linha_reta,UBS,Sem dado,10900,100.0
+linha_reta,UBS,Sem dado,11000,100.0
+linha_reta,UBS,Sem dado,11100,100.0
+linha_reta,UBS,Sem dado,11200,100.0
+linha_reta,UBS,Sem dado,11300,100.0
+linha_reta,UBS,Sem dado,11400,100.0
+linha_reta,UBS,Sem dado,11500,100.0
+linha_reta,UBS,Sem dado,11600,100.0
+linha_reta,UPA,Todas,0,0.0
+linha_reta,UPA,Todas,100,0.14
+linha_reta,UPA,Todas,200,0.59
+linha_reta,UPA,Todas,300,1.62
+linha_reta,UPA,Todas,400,2.63
+linha_reta,UPA,Todas,500,4.11
+linha_reta,UPA,Todas,600,5.17
+linha_reta,UPA,Todas,700,6.84
+linha_reta,UPA,Todas,800,8.53
+linha_reta,UPA,Todas,900,10.41
+linha_reta,UPA,Todas,1000,12.68
+linha_reta,UPA,Todas,1100,15.12
+linha_reta,UPA,Todas,1200,17.44
+linha_reta,UPA,Todas,1300,20.09
+linha_reta,UPA,Todas,1400,22.64
+linha_reta,UPA,Todas,1500,25.22
+linha_reta,UPA,Todas,1600,28.27
+linha_reta,UPA,Todas,1700,31.69
+linha_reta,UPA,Todas,1800,34.44
+linha_reta,UPA,Todas,1900,37.58
+linha_reta,UPA,Todas,2000,40.25
+linha_reta,UPA,Todas,2100,42.93
+linha_reta,UPA,Todas,2200,45.88
+linha_reta,UPA,Todas,2300,48.17
+linha_reta,UPA,Todas,2400,50.89
+linha_reta,UPA,Todas,2500,53.72
+linha_reta,UPA,Todas,2600,56.1
+linha_reta,UPA,Todas,2700,58.34
+linha_reta,UPA,Todas,2800,60.4
+linha_reta,UPA,Todas,2900,62.79
+linha_reta,UPA,Todas,3000,64.8
+linha_reta,UPA,Todas,3100,66.75
+linha_reta,UPA,Todas,3200,68.99
+linha_reta,UPA,Todas,3300,70.73
+linha_reta,UPA,Todas,3400,72.46
+linha_reta,UPA,Todas,3500,74.41
+linha_reta,UPA,Todas,3600,76.46
+linha_reta,UPA,Todas,3700,78.3
+linha_reta,UPA,Todas,3800,79.98
+linha_reta,UPA,Todas,3900,81.85
+linha_reta,UPA,Todas,4000,83.73
+linha_reta,UPA,Todas,4100,85.36
+linha_reta,UPA,Todas,4200,86.6
+linha_reta,UPA,Todas,4300,87.93
+linha_reta,UPA,Todas,4400,89.28
+linha_reta,UPA,Todas,4500,90.32
+linha_reta,UPA,Todas,4600,91.18
+linha_reta,UPA,Todas,4700,91.95
+linha_reta,UPA,Todas,4800,92.69
+linha_reta,UPA,Todas,4900,93.22
+linha_reta,UPA,Todas,5000,93.96
+linha_reta,UPA,Todas,5100,94.62
+linha_reta,UPA,Todas,5200,95.16
+linha_reta,UPA,Todas,5300,95.68
+linha_reta,UPA,Todas,5400,96.29
+linha_reta,UPA,Todas,5500,96.56
+linha_reta,UPA,Todas,5600,97.18
+linha_reta,UPA,Todas,5700,97.55
+linha_reta,UPA,Todas,5800,97.8
+linha_reta,UPA,Todas,5900,98.22
+linha_reta,UPA,Todas,6000,98.62
+linha_reta,UPA,Todas,6100,98.98
+linha_reta,UPA,Todas,6200,99.27
+linha_reta,UPA,Todas,6300,99.57
+linha_reta,UPA,Todas,6400,99.78
+linha_reta,UPA,Todas,6500,99.85
+linha_reta,UPA,Todas,6600,99.97
+linha_reta,UPA,Todas,6700,99.99
+linha_reta,UPA,Todas,6800,99.99
+linha_reta,UPA,Todas,6900,99.99
+linha_reta,UPA,Todas,7000,99.99
+linha_reta,UPA,Todas,7100,99.99
+linha_reta,UPA,Todas,7200,99.99
+linha_reta,UPA,Todas,7300,99.99
+linha_reta,UPA,Todas,7400,99.99
+linha_reta,UPA,Todas,7500,99.99
+linha_reta,UPA,Todas,7600,99.99
+linha_reta,UPA,Todas,7700,99.99
+linha_reta,UPA,Todas,7800,100.0
+linha_reta,UPA,Todas,7900,100.0
+linha_reta,UPA,Todas,8000,100.0
+linha_reta,UPA,Todas,8100,100.0
+linha_reta,UPA,Todas,8200,100.0
+linha_reta,UPA,Todas,8300,100.0
+linha_reta,UPA,Todas,8400,100.0
+linha_reta,UPA,Todas,8500,100.0
+linha_reta,UPA,Todas,8600,100.0
+linha_reta,UPA,Todas,8700,100.0
+linha_reta,UPA,Todas,8800,100.0
+linha_reta,UPA,Todas,8900,100.0
+linha_reta,UPA,Todas,9000,100.0
+linha_reta,UPA,Todas,9100,100.0
+linha_reta,UPA,Todas,9200,100.0
+linha_reta,UPA,Todas,9300,100.0
+linha_reta,UPA,Todas,9400,100.0
+linha_reta,UPA,Todas,9500,100.0
+linha_reta,UPA,Todas,9600,100.0
+linha_reta,UPA,Todas,9700,100.0
+linha_reta,UPA,Todas,9800,100.0
+linha_reta,UPA,Todas,9900,100.0
+linha_reta,UPA,Todas,10000,100.0
+linha_reta,UPA,Todas,10100,100.0
+linha_reta,UPA,Todas,10200,100.0
+linha_reta,UPA,Todas,10300,100.0
+linha_reta,UPA,Todas,10400,100.0
+linha_reta,UPA,Todas,10500,100.0
+linha_reta,UPA,Todas,10600,100.0
+linha_reta,UPA,Todas,10700,100.0
+linha_reta,UPA,Todas,10800,100.0
+linha_reta,UPA,Todas,10900,100.0
+linha_reta,UPA,Todas,11000,100.0
+linha_reta,UPA,Todas,11100,100.0
+linha_reta,UPA,Todas,11200,100.0
+linha_reta,UPA,Todas,11300,100.0
+linha_reta,UPA,Todas,11400,100.0
+linha_reta,UPA,Todas,11500,100.0
+linha_reta,UPA,Todas,11600,100.0
+linha_reta,UPA,Até 2 SM,0,0.0
+linha_reta,UPA,Até 2 SM,100,0.22
+linha_reta,UPA,Até 2 SM,200,0.83
+linha_reta,UPA,Até 2 SM,300,2.39
+linha_reta,UPA,Até 2 SM,400,3.64
+linha_reta,UPA,Até 2 SM,500,5.04
+linha_reta,UPA,Até 2 SM,600,6.46
+linha_reta,UPA,Até 2 SM,700,8.25
+linha_reta,UPA,Até 2 SM,800,10.23
+linha_reta,UPA,Até 2 SM,900,12.56
+linha_reta,UPA,Até 2 SM,1000,15.45
+linha_reta,UPA,Até 2 SM,1100,18.71
+linha_reta,UPA,Até 2 SM,1200,21.56
+linha_reta,UPA,Até 2 SM,1300,24.57
+linha_reta,UPA,Até 2 SM,1400,27.39
+linha_reta,UPA,Até 2 SM,1500,30.48
+linha_reta,UPA,Até 2 SM,1600,33.87
+linha_reta,UPA,Até 2 SM,1700,37.37
+linha_reta,UPA,Até 2 SM,1800,40.42
+linha_reta,UPA,Até 2 SM,1900,43.79
+linha_reta,UPA,Até 2 SM,2000,46.53
+linha_reta,UPA,Até 2 SM,2100,49.54
+linha_reta,UPA,Até 2 SM,2200,52.83
+linha_reta,UPA,Até 2 SM,2300,55.29
+linha_reta,UPA,Até 2 SM,2400,58.02
+linha_reta,UPA,Até 2 SM,2500,61.21
+linha_reta,UPA,Até 2 SM,2600,63.48
+linha_reta,UPA,Até 2 SM,2700,65.85
+linha_reta,UPA,Até 2 SM,2800,68.04
+linha_reta,UPA,Até 2 SM,2900,70.47
+linha_reta,UPA,Até 2 SM,3000,72.33
+linha_reta,UPA,Até 2 SM,3100,74.32
+linha_reta,UPA,Até 2 SM,3200,76.59
+linha_reta,UPA,Até 2 SM,3300,78.41
+linha_reta,UPA,Até 2 SM,3400,80.29
+linha_reta,UPA,Até 2 SM,3500,82.2
+linha_reta,UPA,Até 2 SM,3600,84.33
+linha_reta,UPA,Até 2 SM,3700,85.95
+linha_reta,UPA,Até 2 SM,3800,87.71
+linha_reta,UPA,Até 2 SM,3900,89.29
+linha_reta,UPA,Até 2 SM,4000,91.04
+linha_reta,UPA,Até 2 SM,4100,92.35
+linha_reta,UPA,Até 2 SM,4200,93.39
+linha_reta,UPA,Até 2 SM,4300,94.68
+linha_reta,UPA,Até 2 SM,4400,95.54
+linha_reta,UPA,Até 2 SM,4500,96.27
+linha_reta,UPA,Até 2 SM,4600,96.72
+linha_reta,UPA,Até 2 SM,4700,97.27
+linha_reta,UPA,Até 2 SM,4800,97.73
+linha_reta,UPA,Até 2 SM,4900,98.04
+linha_reta,UPA,Até 2 SM,5000,98.44
+linha_reta,UPA,Até 2 SM,5100,98.75
+linha_reta,UPA,Até 2 SM,5200,98.93
+linha_reta,UPA,Até 2 SM,5300,99.22
+linha_reta,UPA,Até 2 SM,5400,99.55
+linha_reta,UPA,Até 2 SM,5500,99.64
+linha_reta,UPA,Até 2 SM,5600,99.76
+linha_reta,UPA,Até 2 SM,5700,99.79
+linha_reta,UPA,Até 2 SM,5800,99.86
+linha_reta,UPA,Até 2 SM,5900,99.87
+linha_reta,UPA,Até 2 SM,6000,99.91
+linha_reta,UPA,Até 2 SM,6100,99.92
+linha_reta,UPA,Até 2 SM,6200,99.92
+linha_reta,UPA,Até 2 SM,6300,99.96
+linha_reta,UPA,Até 2 SM,6400,99.98
+linha_reta,UPA,Até 2 SM,6500,99.98
+linha_reta,UPA,Até 2 SM,6600,99.98
+linha_reta,UPA,Até 2 SM,6700,99.98
+linha_reta,UPA,Até 2 SM,6800,99.98
+linha_reta,UPA,Até 2 SM,6900,99.98
+linha_reta,UPA,Até 2 SM,7000,99.98
+linha_reta,UPA,Até 2 SM,7100,99.99
+linha_reta,UPA,Até 2 SM,7200,99.99
+linha_reta,UPA,Até 2 SM,7300,99.99
+linha_reta,UPA,Até 2 SM,7400,99.99
+linha_reta,UPA,Até 2 SM,7500,99.99
+linha_reta,UPA,Até 2 SM,7600,99.99
+linha_reta,UPA,Até 2 SM,7700,99.99
+linha_reta,UPA,Até 2 SM,7800,100.0
+linha_reta,UPA,Até 2 SM,7900,100.0
+linha_reta,UPA,Até 2 SM,8000,100.0
+linha_reta,UPA,Até 2 SM,8100,100.0
+linha_reta,UPA,Até 2 SM,8200,100.0
+linha_reta,UPA,Até 2 SM,8300,100.0
+linha_reta,UPA,Até 2 SM,8400,100.0
+linha_reta,UPA,Até 2 SM,8500,100.0
+linha_reta,UPA,Até 2 SM,8600,100.0
+linha_reta,UPA,Até 2 SM,8700,100.0
+linha_reta,UPA,Até 2 SM,8800,100.0
+linha_reta,UPA,Até 2 SM,8900,100.0
+linha_reta,UPA,Até 2 SM,9000,100.0
+linha_reta,UPA,Até 2 SM,9100,100.0
+linha_reta,UPA,Até 2 SM,9200,100.0
+linha_reta,UPA,Até 2 SM,9300,100.0
+linha_reta,UPA,Até 2 SM,9400,100.0
+linha_reta,UPA,Até 2 SM,9500,100.0
+linha_reta,UPA,Até 2 SM,9600,100.0
+linha_reta,UPA,Até 2 SM,9700,100.0
+linha_reta,UPA,Até 2 SM,9800,100.0
+linha_reta,UPA,Até 2 SM,9900,100.0
+linha_reta,UPA,Até 2 SM,10000,100.0
+linha_reta,UPA,Até 2 SM,10100,100.0
+linha_reta,UPA,Até 2 SM,10200,100.0
+linha_reta,UPA,Até 2 SM,10300,100.0
+linha_reta,UPA,Até 2 SM,10400,100.0
+linha_reta,UPA,Até 2 SM,10500,100.0
+linha_reta,UPA,Até 2 SM,10600,100.0
+linha_reta,UPA,Até 2 SM,10700,100.0
+linha_reta,UPA,Até 2 SM,10800,100.0
+linha_reta,UPA,Até 2 SM,10900,100.0
+linha_reta,UPA,Até 2 SM,11000,100.0
+linha_reta,UPA,Até 2 SM,11100,100.0
+linha_reta,UPA,Até 2 SM,11200,100.0
+linha_reta,UPA,Até 2 SM,11300,100.0
+linha_reta,UPA,Até 2 SM,11400,100.0
+linha_reta,UPA,Até 2 SM,11500,100.0
+linha_reta,UPA,Até 2 SM,11600,100.0
+linha_reta,UPA,De 2 a 5 SM,0,0.0
+linha_reta,UPA,De 2 a 5 SM,100,0.0
+linha_reta,UPA,De 2 a 5 SM,200,0.18
+linha_reta,UPA,De 2 a 5 SM,300,0.19
+linha_reta,UPA,De 2 a 5 SM,400,1.01
+linha_reta,UPA,De 2 a 5 SM,500,3.47
+linha_reta,UPA,De 2 a 5 SM,600,3.99
+linha_reta,UPA,De 2 a 5 SM,700,5.96
+linha_reta,UPA,De 2 a 5 SM,800,7.44
+linha_reta,UPA,De 2 a 5 SM,900,8.97
+linha_reta,UPA,De 2 a 5 SM,1000,10.43
+linha_reta,UPA,De 2 a 5 SM,1100,11.35
+linha_reta,UPA,De 2 a 5 SM,1200,13.07
+linha_reta,UPA,De 2 a 5 SM,1300,15.65
+linha_reta,UPA,De 2 a 5 SM,1400,18.04
+linha_reta,UPA,De 2 a 5 SM,1500,20.03
+linha_reta,UPA,De 2 a 5 SM,1600,22.94
+linha_reta,UPA,De 2 a 5 SM,1700,26.25
+linha_reta,UPA,De 2 a 5 SM,1800,28.67
+linha_reta,UPA,De 2 a 5 SM,1900,31.75
+linha_reta,UPA,De 2 a 5 SM,2000,34.41
+linha_reta,UPA,De 2 a 5 SM,2100,36.63
+linha_reta,UPA,De 2 a 5 SM,2200,39.5
+linha_reta,UPA,De 2 a 5 SM,2300,41.6
+linha_reta,UPA,De 2 a 5 SM,2400,45.08
+linha_reta,UPA,De 2 a 5 SM,2500,47.0
+linha_reta,UPA,De 2 a 5 SM,2600,49.84
+linha_reta,UPA,De 2 a 5 SM,2700,52.15
+linha_reta,UPA,De 2 a 5 SM,2800,53.89
+linha_reta,UPA,De 2 a 5 SM,2900,56.99
+linha_reta,UPA,De 2 a 5 SM,3000,59.75
+linha_reta,UPA,De 2 a 5 SM,3100,61.55
+linha_reta,UPA,De 2 a 5 SM,3200,64.22
+linha_reta,UPA,De 2 a 5 SM,3300,65.79
+linha_reta,UPA,De 2 a 5 SM,3400,67.1
+linha_reta,UPA,De 2 a 5 SM,3500,69.0
+linha_reta,UPA,De 2 a 5 SM,3600,70.95
+linha_reta,UPA,De 2 a 5 SM,3700,72.34
+linha_reta,UPA,De 2 a 5 SM,3800,73.87
+linha_reta,UPA,De 2 a 5 SM,3900,76.17
+linha_reta,UPA,De 2 a 5 SM,4000,78.11
+linha_reta,UPA,De 2 a 5 SM,4100,80.18
+linha_reta,UPA,De 2 a 5 SM,4200,81.56
+linha_reta,UPA,De 2 a 5 SM,4300,82.96
+linha_reta,UPA,De 2 a 5 SM,4400,84.73
+linha_reta,UPA,De 2 a 5 SM,4500,86.51
+linha_reta,UPA,De 2 a 5 SM,4600,87.88
+linha_reta,UPA,De 2 a 5 SM,4700,88.83
+linha_reta,UPA,De 2 a 5 SM,4800,89.62
+linha_reta,UPA,De 2 a 5 SM,4900,90.25
+linha_reta,UPA,De 2 a 5 SM,5000,91.57
+linha_reta,UPA,De 2 a 5 SM,5100,92.5
+linha_reta,UPA,De 2 a 5 SM,5200,93.26
+linha_reta,UPA,De 2 a 5 SM,5300,93.72
+linha_reta,UPA,De 2 a 5 SM,5400,94.72
+linha_reta,UPA,De 2 a 5 SM,5500,94.95
+linha_reta,UPA,De 2 a 5 SM,5600,95.86
+linha_reta,UPA,De 2 a 5 SM,5700,96.65
+linha_reta,UPA,De 2 a 5 SM,5800,97.15
+linha_reta,UPA,De 2 a 5 SM,5900,97.45
+linha_reta,UPA,De 2 a 5 SM,6000,98.16
+linha_reta,UPA,De 2 a 5 SM,6100,98.61
+linha_reta,UPA,De 2 a 5 SM,6200,99.16
+linha_reta,UPA,De 2 a 5 SM,6300,99.57
+linha_reta,UPA,De 2 a 5 SM,6400,99.74
+linha_reta,UPA,De 2 a 5 SM,6500,99.85
+linha_reta,UPA,De 2 a 5 SM,6600,100.0
+linha_reta,UPA,De 2 a 5 SM,6700,100.0
+linha_reta,UPA,De 2 a 5 SM,6800,100.0
+linha_reta,UPA,De 2 a 5 SM,6900,100.0
+linha_reta,UPA,De 2 a 5 SM,7000,100.0
+linha_reta,UPA,De 2 a 5 SM,7100,100.0
+linha_reta,UPA,De 2 a 5 SM,7200,100.0
+linha_reta,UPA,De 2 a 5 SM,7300,100.0
+linha_reta,UPA,De 2 a 5 SM,7400,100.0
+linha_reta,UPA,De 2 a 5 SM,7500,100.0
+linha_reta,UPA,De 2 a 5 SM,7600,100.0
+linha_reta,UPA,De 2 a 5 SM,7700,100.0
+linha_reta,UPA,De 2 a 5 SM,7800,100.0
+linha_reta,UPA,De 2 a 5 SM,7900,100.0
+linha_reta,UPA,De 2 a 5 SM,8000,100.0
+linha_reta,UPA,De 2 a 5 SM,8100,100.0
+linha_reta,UPA,De 2 a 5 SM,8200,100.0
+linha_reta,UPA,De 2 a 5 SM,8300,100.0
+linha_reta,UPA,De 2 a 5 SM,8400,100.0
+linha_reta,UPA,De 2 a 5 SM,8500,100.0
+linha_reta,UPA,De 2 a 5 SM,8600,100.0
+linha_reta,UPA,De 2 a 5 SM,8700,100.0
+linha_reta,UPA,De 2 a 5 SM,8800,100.0
+linha_reta,UPA,De 2 a 5 SM,8900,100.0
+linha_reta,UPA,De 2 a 5 SM,9000,100.0
+linha_reta,UPA,De 2 a 5 SM,9100,100.0
+linha_reta,UPA,De 2 a 5 SM,9200,100.0
+linha_reta,UPA,De 2 a 5 SM,9300,100.0
+linha_reta,UPA,De 2 a 5 SM,9400,100.0
+linha_reta,UPA,De 2 a 5 SM,9500,100.0
+linha_reta,UPA,De 2 a 5 SM,9600,100.0
+linha_reta,UPA,De 2 a 5 SM,9700,100.0
+linha_reta,UPA,De 2 a 5 SM,9800,100.0
+linha_reta,UPA,De 2 a 5 SM,9900,100.0
+linha_reta,UPA,De 2 a 5 SM,10000,100.0
+linha_reta,UPA,De 2 a 5 SM,10100,100.0
+linha_reta,UPA,De 2 a 5 SM,10200,100.0
+linha_reta,UPA,De 2 a 5 SM,10300,100.0
+linha_reta,UPA,De 2 a 5 SM,10400,100.0
+linha_reta,UPA,De 2 a 5 SM,10500,100.0
+linha_reta,UPA,De 2 a 5 SM,10600,100.0
+linha_reta,UPA,De 2 a 5 SM,10700,100.0
+linha_reta,UPA,De 2 a 5 SM,10800,100.0
+linha_reta,UPA,De 2 a 5 SM,10900,100.0
+linha_reta,UPA,De 2 a 5 SM,11000,100.0
+linha_reta,UPA,De 2 a 5 SM,11100,100.0
+linha_reta,UPA,De 2 a 5 SM,11200,100.0
+linha_reta,UPA,De 2 a 5 SM,11300,100.0
+linha_reta,UPA,De 2 a 5 SM,11400,100.0
+linha_reta,UPA,De 2 a 5 SM,11500,100.0
+linha_reta,UPA,De 2 a 5 SM,11600,100.0
+linha_reta,UPA,Mais de 5 SM,0,0.0
+linha_reta,UPA,Mais de 5 SM,100,0.0
+linha_reta,UPA,Mais de 5 SM,200,0.0
+linha_reta,UPA,Mais de 5 SM,300,0.0
+linha_reta,UPA,Mais de 5 SM,400,0.0
+linha_reta,UPA,Mais de 5 SM,500,0.0
+linha_reta,UPA,Mais de 5 SM,600,0.0
+linha_reta,UPA,Mais de 5 SM,700,0.39
+linha_reta,UPA,Mais de 5 SM,800,0.85
+linha_reta,UPA,Mais de 5 SM,900,0.85
+linha_reta,UPA,Mais de 5 SM,1000,1.1
+linha_reta,UPA,Mais de 5 SM,1100,1.76
+linha_reta,UPA,Mais de 5 SM,1200,2.25
+linha_reta,UPA,Mais de 5 SM,1300,2.95
+linha_reta,UPA,Mais de 5 SM,1400,4.24
+linha_reta,UPA,Mais de 5 SM,1500,5.01
+linha_reta,UPA,Mais de 5 SM,1600,6.35
+linha_reta,UPA,Mais de 5 SM,1700,9.56
+linha_reta,UPA,Mais de 5 SM,1800,11.25
+linha_reta,UPA,Mais de 5 SM,1900,13.15
+linha_reta,UPA,Mais de 5 SM,2000,15.42
+linha_reta,UPA,Mais de 5 SM,2100,17.16
+linha_reta,UPA,Mais de 5 SM,2200,18.22
+linha_reta,UPA,Mais de 5 SM,2300,19.98
+linha_reta,UPA,Mais de 5 SM,2400,21.09
+linha_reta,UPA,Mais de 5 SM,2500,23.61
+linha_reta,UPA,Mais de 5 SM,2600,25.72
+linha_reta,UPA,Mais de 5 SM,2700,27.04
+linha_reta,UPA,Mais de 5 SM,2800,29.05
+linha_reta,UPA,Mais de 5 SM,2900,29.8
+linha_reta,UPA,Mais de 5 SM,3000,31.2
+linha_reta,UPA,Mais de 5 SM,3100,33.23
+linha_reta,UPA,Mais de 5 SM,3200,34.43
+linha_reta,UPA,Mais de 5 SM,3300,36.01
+linha_reta,UPA,Mais de 5 SM,3400,37.66
+linha_reta,UPA,Mais de 5 SM,3500,39.98
+linha_reta,UPA,Mais de 5 SM,3600,41.8
+linha_reta,UPA,Mais de 5 SM,3700,45.74
+linha_reta,UPA,Mais de 5 SM,3800,47.25
+linha_reta,UPA,Mais de 5 SM,3900,49.97
+linha_reta,UPA,Mais de 5 SM,4000,52.47
+linha_reta,UPA,Mais de 5 SM,4100,55.1
+linha_reta,UPA,Mais de 5 SM,4200,57.22
+linha_reta,UPA,Mais de 5 SM,4300,58.68
+linha_reta,UPA,Mais de 5 SM,4400,62.01
+linha_reta,UPA,Mais de 5 SM,4500,63.33
+linha_reta,UPA,Mais de 5 SM,4600,65.56
+linha_reta,UPA,Mais de 5 SM,4700,67.27
+linha_reta,UPA,Mais de 5 SM,4800,69.54
+linha_reta,UPA,Mais de 5 SM,4900,71.19
+linha_reta,UPA,Mais de 5 SM,5000,72.73
+linha_reta,UPA,Mais de 5 SM,5100,74.85
+linha_reta,UPA,Mais de 5 SM,5200,77.06
+linha_reta,UPA,Mais de 5 SM,5300,79.02
+linha_reta,UPA,Mais de 5 SM,5400,80.54
+linha_reta,UPA,Mais de 5 SM,5500,81.88
+linha_reta,UPA,Mais de 5 SM,5600,84.87
+linha_reta,UPA,Mais de 5 SM,5700,86.33
+linha_reta,UPA,Mais de 5 SM,5800,87.18
+linha_reta,UPA,Mais de 5 SM,5900,90.22
+linha_reta,UPA,Mais de 5 SM,6000,92.02
+linha_reta,UPA,Mais de 5 SM,6100,94.25
+linha_reta,UPA,Mais de 5 SM,6200,95.73
+linha_reta,UPA,Mais de 5 SM,6300,97.35
+linha_reta,UPA,Mais de 5 SM,6400,98.66
+linha_reta,UPA,Mais de 5 SM,6500,99.09
+linha_reta,UPA,Mais de 5 SM,6600,99.9
+linha_reta,UPA,Mais de 5 SM,6700,100.0
+linha_reta,UPA,Mais de 5 SM,6800,100.0
+linha_reta,UPA,Mais de 5 SM,6900,100.0
+linha_reta,UPA,Mais de 5 SM,7000,100.0
+linha_reta,UPA,Mais de 5 SM,7100,100.0
+linha_reta,UPA,Mais de 5 SM,7200,100.0
+linha_reta,UPA,Mais de 5 SM,7300,100.0
+linha_reta,UPA,Mais de 5 SM,7400,100.0
+linha_reta,UPA,Mais de 5 SM,7500,100.0
+linha_reta,UPA,Mais de 5 SM,7600,100.0
+linha_reta,UPA,Mais de 5 SM,7700,100.0
+linha_reta,UPA,Mais de 5 SM,7800,100.0
+linha_reta,UPA,Mais de 5 SM,7900,100.0
+linha_reta,UPA,Mais de 5 SM,8000,100.0
+linha_reta,UPA,Mais de 5 SM,8100,100.0
+linha_reta,UPA,Mais de 5 SM,8200,100.0
+linha_reta,UPA,Mais de 5 SM,8300,100.0
+linha_reta,UPA,Mais de 5 SM,8400,100.0
+linha_reta,UPA,Mais de 5 SM,8500,100.0
+linha_reta,UPA,Mais de 5 SM,8600,100.0
+linha_reta,UPA,Mais de 5 SM,8700,100.0
+linha_reta,UPA,Mais de 5 SM,8800,100.0
+linha_reta,UPA,Mais de 5 SM,8900,100.0
+linha_reta,UPA,Mais de 5 SM,9000,100.0
+linha_reta,UPA,Mais de 5 SM,9100,100.0
+linha_reta,UPA,Mais de 5 SM,9200,100.0
+linha_reta,UPA,Mais de 5 SM,9300,100.0
+linha_reta,UPA,Mais de 5 SM,9400,100.0
+linha_reta,UPA,Mais de 5 SM,9500,100.0
+linha_reta,UPA,Mais de 5 SM,9600,100.0
+linha_reta,UPA,Mais de 5 SM,9700,100.0
+linha_reta,UPA,Mais de 5 SM,9800,100.0
+linha_reta,UPA,Mais de 5 SM,9900,100.0
+linha_reta,UPA,Mais de 5 SM,10000,100.0
+linha_reta,UPA,Mais de 5 SM,10100,100.0
+linha_reta,UPA,Mais de 5 SM,10200,100.0
+linha_reta,UPA,Mais de 5 SM,10300,100.0
+linha_reta,UPA,Mais de 5 SM,10400,100.0
+linha_reta,UPA,Mais de 5 SM,10500,100.0
+linha_reta,UPA,Mais de 5 SM,10600,100.0
+linha_reta,UPA,Mais de 5 SM,10700,100.0
+linha_reta,UPA,Mais de 5 SM,10800,100.0
+linha_reta,UPA,Mais de 5 SM,10900,100.0
+linha_reta,UPA,Mais de 5 SM,11000,100.0
+linha_reta,UPA,Mais de 5 SM,11100,100.0
+linha_reta,UPA,Mais de 5 SM,11200,100.0
+linha_reta,UPA,Mais de 5 SM,11300,100.0
+linha_reta,UPA,Mais de 5 SM,11400,100.0
+linha_reta,UPA,Mais de 5 SM,11500,100.0
+linha_reta,UPA,Mais de 5 SM,11600,100.0
+linha_reta,UPA,Sem dado,0,0.0
+linha_reta,UPA,Sem dado,100,0.0
+linha_reta,UPA,Sem dado,200,0.0
+linha_reta,UPA,Sem dado,300,0.0
+linha_reta,UPA,Sem dado,400,0.0
+linha_reta,UPA,Sem dado,500,0.0
+linha_reta,UPA,Sem dado,600,9.29
+linha_reta,UPA,Sem dado,700,9.29
+linha_reta,UPA,Sem dado,800,13.11
+linha_reta,UPA,Sem dado,900,13.11
+linha_reta,UPA,Sem dado,1000,13.11
+linha_reta,UPA,Sem dado,1100,13.11
+linha_reta,UPA,Sem dado,1200,13.11
+linha_reta,UPA,Sem dado,1300,13.11
+linha_reta,UPA,Sem dado,1400,15.85
+linha_reta,UPA,Sem dado,1500,17.49
+linha_reta,UPA,Sem dado,1600,25.14
+linha_reta,UPA,Sem dado,1700,29.51
+linha_reta,UPA,Sem dado,1800,40.44
+linha_reta,UPA,Sem dado,1900,40.44
+linha_reta,UPA,Sem dado,2000,46.45
+linha_reta,UPA,Sem dado,2100,62.84
+linha_reta,UPA,Sem dado,2200,62.84
+linha_reta,UPA,Sem dado,2300,62.84
+linha_reta,UPA,Sem dado,2400,62.84
+linha_reta,UPA,Sem dado,2500,62.84
+linha_reta,UPA,Sem dado,2600,62.84
+linha_reta,UPA,Sem dado,2700,65.03
+linha_reta,UPA,Sem dado,2800,65.03
+linha_reta,UPA,Sem dado,2900,65.03
+linha_reta,UPA,Sem dado,3000,68.85
+linha_reta,UPA,Sem dado,3100,74.32
+linha_reta,UPA,Sem dado,3200,74.32
+linha_reta,UPA,Sem dado,3300,74.86
+linha_reta,UPA,Sem dado,3400,79.78
+linha_reta,UPA,Sem dado,3500,79.78
+linha_reta,UPA,Sem dado,3600,79.78
+linha_reta,UPA,Sem dado,3700,79.78
+linha_reta,UPA,Sem dado,3800,79.78
+linha_reta,UPA,Sem dado,3900,83.61
+linha_reta,UPA,Sem dado,4000,90.16
+linha_reta,UPA,Sem dado,4100,90.16
+linha_reta,UPA,Sem dado,4200,90.16
+linha_reta,UPA,Sem dado,4300,95.08
+linha_reta,UPA,Sem dado,4400,95.08
+linha_reta,UPA,Sem dado,4500,97.27
+linha_reta,UPA,Sem dado,4600,97.27
+linha_reta,UPA,Sem dado,4700,97.27
+linha_reta,UPA,Sem dado,4800,97.27
+linha_reta,UPA,Sem dado,4900,98.36
+linha_reta,UPA,Sem dado,5000,98.36
+linha_reta,UPA,Sem dado,5100,98.36
+linha_reta,UPA,Sem dado,5200,98.36
+linha_reta,UPA,Sem dado,5300,98.36
+linha_reta,UPA,Sem dado,5400,100.0
+linha_reta,UPA,Sem dado,5500,100.0
+linha_reta,UPA,Sem dado,5600,100.0
+linha_reta,UPA,Sem dado,5700,100.0
+linha_reta,UPA,Sem dado,5800,100.0
+linha_reta,UPA,Sem dado,5900,100.0
+linha_reta,UPA,Sem dado,6000,100.0
+linha_reta,UPA,Sem dado,6100,100.0
+linha_reta,UPA,Sem dado,6200,100.0
+linha_reta,UPA,Sem dado,6300,100.0
+linha_reta,UPA,Sem dado,6400,100.0
+linha_reta,UPA,Sem dado,6500,100.0
+linha_reta,UPA,Sem dado,6600,100.0
+linha_reta,UPA,Sem dado,6700,100.0
+linha_reta,UPA,Sem dado,6800,100.0
+linha_reta,UPA,Sem dado,6900,100.0
+linha_reta,UPA,Sem dado,7000,100.0
+linha_reta,UPA,Sem dado,7100,100.0
+linha_reta,UPA,Sem dado,7200,100.0
+linha_reta,UPA,Sem dado,7300,100.0
+linha_reta,UPA,Sem dado,7400,100.0
+linha_reta,UPA,Sem dado,7500,100.0
+linha_reta,UPA,Sem dado,7600,100.0
+linha_reta,UPA,Sem dado,7700,100.0
+linha_reta,UPA,Sem dado,7800,100.0
+linha_reta,UPA,Sem dado,7900,100.0
+linha_reta,UPA,Sem dado,8000,100.0
+linha_reta,UPA,Sem dado,8100,100.0
+linha_reta,UPA,Sem dado,8200,100.0
+linha_reta,UPA,Sem dado,8300,100.0
+linha_reta,UPA,Sem dado,8400,100.0
+linha_reta,UPA,Sem dado,8500,100.0
+linha_reta,UPA,Sem dado,8600,100.0
+linha_reta,UPA,Sem dado,8700,100.0
+linha_reta,UPA,Sem dado,8800,100.0
+linha_reta,UPA,Sem dado,8900,100.0
+linha_reta,UPA,Sem dado,9000,100.0
+linha_reta,UPA,Sem dado,9100,100.0
+linha_reta,UPA,Sem dado,9200,100.0
+linha_reta,UPA,Sem dado,9300,100.0
+linha_reta,UPA,Sem dado,9400,100.0
+linha_reta,UPA,Sem dado,9500,100.0
+linha_reta,UPA,Sem dado,9600,100.0
+linha_reta,UPA,Sem dado,9700,100.0
+linha_reta,UPA,Sem dado,9800,100.0
+linha_reta,UPA,Sem dado,9900,100.0
+linha_reta,UPA,Sem dado,10000,100.0
+linha_reta,UPA,Sem dado,10100,100.0
+linha_reta,UPA,Sem dado,10200,100.0
+linha_reta,UPA,Sem dado,10300,100.0
+linha_reta,UPA,Sem dado,10400,100.0
+linha_reta,UPA,Sem dado,10500,100.0
+linha_reta,UPA,Sem dado,10600,100.0
+linha_reta,UPA,Sem dado,10700,100.0
+linha_reta,UPA,Sem dado,10800,100.0
+linha_reta,UPA,Sem dado,10900,100.0
+linha_reta,UPA,Sem dado,11000,100.0
+linha_reta,UPA,Sem dado,11100,100.0
+linha_reta,UPA,Sem dado,11200,100.0
+linha_reta,UPA,Sem dado,11300,100.0
+linha_reta,UPA,Sem dado,11400,100.0
+linha_reta,UPA,Sem dado,11500,100.0
+linha_reta,UPA,Sem dado,11600,100.0
+linha_reta,Hospital,Todas,0,0.0
+linha_reta,Hospital,Todas,100,0.28
+linha_reta,Hospital,Todas,200,1.05
+linha_reta,Hospital,Todas,300,2.79
+linha_reta,Hospital,Todas,400,4.73
+linha_reta,Hospital,Todas,500,8.07
+linha_reta,Hospital,Todas,600,11.45
+linha_reta,Hospital,Todas,700,16.2
+linha_reta,Hospital,Todas,800,20.43
+linha_reta,Hospital,Todas,900,24.79
+linha_reta,Hospital,Todas,1000,30.22
+linha_reta,Hospital,Todas,1100,34.53
+linha_reta,Hospital,Todas,1200,39.66
+linha_reta,Hospital,Todas,1300,43.96
+linha_reta,Hospital,Todas,1400,48.68
+linha_reta,Hospital,Todas,1500,53.23
+linha_reta,Hospital,Todas,1600,57.42
+linha_reta,Hospital,Todas,1700,61.2
+linha_reta,Hospital,Todas,1800,64.46
+linha_reta,Hospital,Todas,1900,67.9
+linha_reta,Hospital,Todas,2000,71.53
+linha_reta,Hospital,Todas,2100,74.45
+linha_reta,Hospital,Todas,2200,76.71
+linha_reta,Hospital,Todas,2300,78.51
+linha_reta,Hospital,Todas,2400,80.4
+linha_reta,Hospital,Todas,2500,82.2
+linha_reta,Hospital,Todas,2600,83.64
+linha_reta,Hospital,Todas,2700,84.77
+linha_reta,Hospital,Todas,2800,86.23
+linha_reta,Hospital,Todas,2900,87.52
+linha_reta,Hospital,Todas,3000,88.85
+linha_reta,Hospital,Todas,3100,90.16
+linha_reta,Hospital,Todas,3200,91.03
+linha_reta,Hospital,Todas,3300,91.73
+linha_reta,Hospital,Todas,3400,92.53
+linha_reta,Hospital,Todas,3500,93.29
+linha_reta,Hospital,Todas,3600,93.99
+linha_reta,Hospital,Todas,3700,94.37
+linha_reta,Hospital,Todas,3800,94.8
+linha_reta,Hospital,Todas,3900,95.28
+linha_reta,Hospital,Todas,4000,95.59
+linha_reta,Hospital,Todas,4100,96.04
+linha_reta,Hospital,Todas,4200,96.34
+linha_reta,Hospital,Todas,4300,96.75
+linha_reta,Hospital,Todas,4400,97.01
+linha_reta,Hospital,Todas,4500,97.32
+linha_reta,Hospital,Todas,4600,97.59
+linha_reta,Hospital,Todas,4700,97.81
+linha_reta,Hospital,Todas,4800,98.12
+linha_reta,Hospital,Todas,4900,98.41
+linha_reta,Hospital,Todas,5000,98.73
+linha_reta,Hospital,Todas,5100,98.9
+linha_reta,Hospital,Todas,5200,99.22
+linha_reta,Hospital,Todas,5300,99.43
+linha_reta,Hospital,Todas,5400,99.55
+linha_reta,Hospital,Todas,5500,99.7
+linha_reta,Hospital,Todas,5600,99.78
+linha_reta,Hospital,Todas,5700,99.78
+linha_reta,Hospital,Todas,5800,99.78
+linha_reta,Hospital,Todas,5900,99.78
+linha_reta,Hospital,Todas,6000,99.82
+linha_reta,Hospital,Todas,6100,99.88
+linha_reta,Hospital,Todas,6200,99.88
+linha_reta,Hospital,Todas,6300,99.89
+linha_reta,Hospital,Todas,6400,99.9
+linha_reta,Hospital,Todas,6500,99.93
+linha_reta,Hospital,Todas,6600,99.97
+linha_reta,Hospital,Todas,6700,99.97
+linha_reta,Hospital,Todas,6800,99.98
+linha_reta,Hospital,Todas,6900,99.98
+linha_reta,Hospital,Todas,7000,99.99
+linha_reta,Hospital,Todas,7100,100.0
+linha_reta,Hospital,Todas,7200,100.0
+linha_reta,Hospital,Todas,7300,100.0
+linha_reta,Hospital,Todas,7400,100.0
+linha_reta,Hospital,Todas,7500,100.0
+linha_reta,Hospital,Todas,7600,100.0
+linha_reta,Hospital,Todas,7700,100.0
+linha_reta,Hospital,Todas,7800,100.0
+linha_reta,Hospital,Todas,7900,100.0
+linha_reta,Hospital,Todas,8000,100.0
+linha_reta,Hospital,Todas,8100,100.0
+linha_reta,Hospital,Todas,8200,100.0
+linha_reta,Hospital,Todas,8300,100.0
+linha_reta,Hospital,Todas,8400,100.0
+linha_reta,Hospital,Todas,8500,100.0
+linha_reta,Hospital,Todas,8600,100.0
+linha_reta,Hospital,Todas,8700,100.0
+linha_reta,Hospital,Todas,8800,100.0
+linha_reta,Hospital,Todas,8900,100.0
+linha_reta,Hospital,Todas,9000,100.0
+linha_reta,Hospital,Todas,9100,100.0
+linha_reta,Hospital,Todas,9200,100.0
+linha_reta,Hospital,Todas,9300,100.0
+linha_reta,Hospital,Todas,9400,100.0
+linha_reta,Hospital,Todas,9500,100.0
+linha_reta,Hospital,Todas,9600,100.0
+linha_reta,Hospital,Todas,9700,100.0
+linha_reta,Hospital,Todas,9800,100.0
+linha_reta,Hospital,Todas,9900,100.0
+linha_reta,Hospital,Todas,10000,100.0
+linha_reta,Hospital,Todas,10100,100.0
+linha_reta,Hospital,Todas,10200,100.0
+linha_reta,Hospital,Todas,10300,100.0
+linha_reta,Hospital,Todas,10400,100.0
+linha_reta,Hospital,Todas,10500,100.0
+linha_reta,Hospital,Todas,10600,100.0
+linha_reta,Hospital,Todas,10700,100.0
+linha_reta,Hospital,Todas,10800,100.0
+linha_reta,Hospital,Todas,10900,100.0
+linha_reta,Hospital,Todas,11000,100.0
+linha_reta,Hospital,Todas,11100,100.0
+linha_reta,Hospital,Todas,11200,100.0
+linha_reta,Hospital,Todas,11300,100.0
+linha_reta,Hospital,Todas,11400,100.0
+linha_reta,Hospital,Todas,11500,100.0
+linha_reta,Hospital,Todas,11600,100.0
+linha_reta,Hospital,Até 2 SM,0,0.0
+linha_reta,Hospital,Até 2 SM,100,0.23
+linha_reta,Hospital,Até 2 SM,200,0.5
+linha_reta,Hospital,Até 2 SM,300,1.35
+linha_reta,Hospital,Até 2 SM,400,2.45
+linha_reta,Hospital,Até 2 SM,500,5.26
+linha_reta,Hospital,Até 2 SM,600,7.67
+linha_reta,Hospital,Até 2 SM,700,11.51
+linha_reta,Hospital,Até 2 SM,800,14.86
+linha_reta,Hospital,Até 2 SM,900,18.44
+linha_reta,Hospital,Até 2 SM,1000,23.24
+linha_reta,Hospital,Até 2 SM,1100,27.03
+linha_reta,Hospital,Até 2 SM,1200,30.94
+linha_reta,Hospital,Até 2 SM,1300,35.14
+linha_reta,Hospital,Até 2 SM,1400,39.76
+linha_reta,Hospital,Até 2 SM,1500,43.94
+linha_reta,Hospital,Até 2 SM,1600,48.42
+linha_reta,Hospital,Até 2 SM,1700,52.43
+linha_reta,Hospital,Até 2 SM,1800,55.81
+linha_reta,Hospital,Até 2 SM,1900,59.38
+linha_reta,Hospital,Até 2 SM,2000,63.11
+linha_reta,Hospital,Até 2 SM,2100,66.11
+linha_reta,Hospital,Até 2 SM,2200,68.43
+linha_reta,Hospital,Até 2 SM,2300,70.71
+linha_reta,Hospital,Até 2 SM,2400,73.19
+linha_reta,Hospital,Até 2 SM,2500,75.44
+linha_reta,Hospital,Até 2 SM,2600,77.15
+linha_reta,Hospital,Até 2 SM,2700,78.61
+linha_reta,Hospital,Até 2 SM,2800,80.61
+linha_reta,Hospital,Até 2 SM,2900,82.19
+linha_reta,Hospital,Até 2 SM,3000,84.12
+linha_reta,Hospital,Até 2 SM,3100,85.98
+linha_reta,Hospital,Até 2 SM,3200,87.26
+linha_reta,Hospital,Até 2 SM,3300,88.29
+linha_reta,Hospital,Até 2 SM,3400,89.39
+linha_reta,Hospital,Até 2 SM,3500,90.31
+linha_reta,Hospital,Até 2 SM,3600,91.33
+linha_reta,Hospital,Até 2 SM,3700,91.87
+linha_reta,Hospital,Até 2 SM,3800,92.52
+linha_reta,Hospital,Até 2 SM,3900,93.18
+linha_reta,Hospital,Até 2 SM,4000,93.6
+linha_reta,Hospital,Até 2 SM,4100,94.28
+linha_reta,Hospital,Até 2 SM,4200,94.73
+linha_reta,Hospital,Até 2 SM,4300,95.34
+linha_reta,Hospital,Até 2 SM,4400,95.74
+linha_reta,Hospital,Até 2 SM,4500,96.2
+linha_reta,Hospital,Até 2 SM,4600,96.58
+linha_reta,Hospital,Até 2 SM,4700,96.92
+linha_reta,Hospital,Até 2 SM,4800,97.27
+linha_reta,Hospital,Até 2 SM,4900,97.71
+linha_reta,Hospital,Até 2 SM,5000,98.15
+linha_reta,Hospital,Até 2 SM,5100,98.41
+linha_reta,Hospital,Até 2 SM,5200,98.9
+linha_reta,Hospital,Até 2 SM,5300,99.22
+linha_reta,Hospital,Até 2 SM,5400,99.4
+linha_reta,Hospital,Até 2 SM,5500,99.63
+linha_reta,Hospital,Até 2 SM,5600,99.74
+linha_reta,Hospital,Até 2 SM,5700,99.75
+linha_reta,Hospital,Até 2 SM,5800,99.75
+linha_reta,Hospital,Até 2 SM,5900,99.75
+linha_reta,Hospital,Até 2 SM,6000,99.8
+linha_reta,Hospital,Até 2 SM,6100,99.89
+linha_reta,Hospital,Até 2 SM,6200,99.89
+linha_reta,Hospital,Até 2 SM,6300,99.91
+linha_reta,Hospital,Até 2 SM,6400,99.92
+linha_reta,Hospital,Até 2 SM,6500,99.96
+linha_reta,Hospital,Até 2 SM,6600,99.98
+linha_reta,Hospital,Até 2 SM,6700,99.98
+linha_reta,Hospital,Até 2 SM,6800,99.98
+linha_reta,Hospital,Até 2 SM,6900,99.98
+linha_reta,Hospital,Até 2 SM,7000,99.99
+linha_reta,Hospital,Até 2 SM,7100,100.0
+linha_reta,Hospital,Até 2 SM,7200,100.0
+linha_reta,Hospital,Até 2 SM,7300,100.0
+linha_reta,Hospital,Até 2 SM,7400,100.0
+linha_reta,Hospital,Até 2 SM,7500,100.0
+linha_reta,Hospital,Até 2 SM,7600,100.0
+linha_reta,Hospital,Até 2 SM,7700,100.0
+linha_reta,Hospital,Até 2 SM,7800,100.0
+linha_reta,Hospital,Até 2 SM,7900,100.0
+linha_reta,Hospital,Até 2 SM,8000,100.0
+linha_reta,Hospital,Até 2 SM,8100,100.0
+linha_reta,Hospital,Até 2 SM,8200,100.0
+linha_reta,Hospital,Até 2 SM,8300,100.0
+linha_reta,Hospital,Até 2 SM,8400,100.0
+linha_reta,Hospital,Até 2 SM,8500,100.0
+linha_reta,Hospital,Até 2 SM,8600,100.0
+linha_reta,Hospital,Até 2 SM,8700,100.0
+linha_reta,Hospital,Até 2 SM,8800,100.0
+linha_reta,Hospital,Até 2 SM,8900,100.0
+linha_reta,Hospital,Até 2 SM,9000,100.0
+linha_reta,Hospital,Até 2 SM,9100,100.0
+linha_reta,Hospital,Até 2 SM,9200,100.0
+linha_reta,Hospital,Até 2 SM,9300,100.0
+linha_reta,Hospital,Até 2 SM,9400,100.0
+linha_reta,Hospital,Até 2 SM,9500,100.0
+linha_reta,Hospital,Até 2 SM,9600,100.0
+linha_reta,Hospital,Até 2 SM,9700,100.0
+linha_reta,Hospital,Até 2 SM,9800,100.0
+linha_reta,Hospital,Até 2 SM,9900,100.0
+linha_reta,Hospital,Até 2 SM,10000,100.0
+linha_reta,Hospital,Até 2 SM,10100,100.0
+linha_reta,Hospital,Até 2 SM,10200,100.0
+linha_reta,Hospital,Até 2 SM,10300,100.0
+linha_reta,Hospital,Até 2 SM,10400,100.0
+linha_reta,Hospital,Até 2 SM,10500,100.0
+linha_reta,Hospital,Até 2 SM,10600,100.0
+linha_reta,Hospital,Até 2 SM,10700,100.0
+linha_reta,Hospital,Até 2 SM,10800,100.0
+linha_reta,Hospital,Até 2 SM,10900,100.0
+linha_reta,Hospital,Até 2 SM,11000,100.0
+linha_reta,Hospital,Até 2 SM,11100,100.0
+linha_reta,Hospital,Até 2 SM,11200,100.0
+linha_reta,Hospital,Até 2 SM,11300,100.0
+linha_reta,Hospital,Até 2 SM,11400,100.0
+linha_reta,Hospital,Até 2 SM,11500,100.0
+linha_reta,Hospital,Até 2 SM,11600,100.0
+linha_reta,Hospital,De 2 a 5 SM,0,0.0
+linha_reta,Hospital,De 2 a 5 SM,100,0.55
+linha_reta,Hospital,De 2 a 5 SM,200,2.19
+linha_reta,Hospital,De 2 a 5 SM,300,5.88
+linha_reta,Hospital,De 2 a 5 SM,400,9.33
+linha_reta,Hospital,De 2 a 5 SM,500,13.46
+linha_reta,Hospital,De 2 a 5 SM,600,18.39
+linha_reta,Hospital,De 2 a 5 SM,700,24.44
+linha_reta,Hospital,De 2 a 5 SM,800,29.8
+linha_reta,Hospital,De 2 a 5 SM,900,35.29
+linha_reta,Hospital,De 2 a 5 SM,1000,41.5
+linha_reta,Hospital,De 2 a 5 SM,1100,46.87
+linha_reta,Hospital,De 2 a 5 SM,1200,54.69
+linha_reta,Hospital,De 2 a 5 SM,1300,59.18
+linha_reta,Hospital,De 2 a 5 SM,1400,63.9
+linha_reta,Hospital,De 2 a 5 SM,1500,69.21
+linha_reta,Hospital,De 2 a 5 SM,1600,72.74
+linha_reta,Hospital,De 2 a 5 SM,1700,75.88
+linha_reta,Hospital,De 2 a 5 SM,1800,79.28
+linha_reta,Hospital,De 2 a 5 SM,1900,82.43
+linha_reta,Hospital,De 2 a 5 SM,2000,85.89
+linha_reta,Hospital,De 2 a 5 SM,2100,88.32
+linha_reta,Hospital,De 2 a 5 SM,2200,90.49
+linha_reta,Hospital,De 2 a 5 SM,2300,91.63
+linha_reta,Hospital,De 2 a 5 SM,2400,92.23
+linha_reta,Hospital,De 2 a 5 SM,2500,93.35
+linha_reta,Hospital,De 2 a 5 SM,2600,94.74
+linha_reta,Hospital,De 2 a 5 SM,2700,95.13
+linha_reta,Hospital,De 2 a 5 SM,2800,95.76
+linha_reta,Hospital,De 2 a 5 SM,2900,96.84
+linha_reta,Hospital,De 2 a 5 SM,3000,97.05
+linha_reta,Hospital,De 2 a 5 SM,3100,97.47
+linha_reta,Hospital,De 2 a 5 SM,3200,97.58
+linha_reta,Hospital,De 2 a 5 SM,3300,97.64
+linha_reta,Hospital,De 2 a 5 SM,3400,98.0
+linha_reta,Hospital,De 2 a 5 SM,3500,98.65
+linha_reta,Hospital,De 2 a 5 SM,3600,98.75
+linha_reta,Hospital,De 2 a 5 SM,3700,98.88
+linha_reta,Hospital,De 2 a 5 SM,3800,98.88
+linha_reta,Hospital,De 2 a 5 SM,3900,99.06
+linha_reta,Hospital,De 2 a 5 SM,4000,99.24
+linha_reta,Hospital,De 2 a 5 SM,4100,99.24
+linha_reta,Hospital,De 2 a 5 SM,4200,99.24
+linha_reta,Hospital,De 2 a 5 SM,4300,99.24
+linha_reta,Hospital,De 2 a 5 SM,4400,99.24
+linha_reta,Hospital,De 2 a 5 SM,4500,99.24
+linha_reta,Hospital,De 2 a 5 SM,4600,99.31
+linha_reta,Hospital,De 2 a 5 SM,4700,99.31
+linha_reta,Hospital,De 2 a 5 SM,4800,99.63
+linha_reta,Hospital,De 2 a 5 SM,4900,99.63
+linha_reta,Hospital,De 2 a 5 SM,5000,99.77
+linha_reta,Hospital,De 2 a 5 SM,5100,99.77
+linha_reta,Hospital,De 2 a 5 SM,5200,99.77
+linha_reta,Hospital,De 2 a 5 SM,5300,99.77
+linha_reta,Hospital,De 2 a 5 SM,5400,99.77
+linha_reta,Hospital,De 2 a 5 SM,5500,99.77
+linha_reta,Hospital,De 2 a 5 SM,5600,99.78
+linha_reta,Hospital,De 2 a 5 SM,5700,99.78
+linha_reta,Hospital,De 2 a 5 SM,5800,99.78
+linha_reta,Hospital,De 2 a 5 SM,5900,99.78
+linha_reta,Hospital,De 2 a 5 SM,6000,99.78
+linha_reta,Hospital,De 2 a 5 SM,6100,99.78
+linha_reta,Hospital,De 2 a 5 SM,6200,99.78
+linha_reta,Hospital,De 2 a 5 SM,6300,99.78
+linha_reta,Hospital,De 2 a 5 SM,6400,99.78
+linha_reta,Hospital,De 2 a 5 SM,6500,99.78
+linha_reta,Hospital,De 2 a 5 SM,6600,99.94
+linha_reta,Hospital,De 2 a 5 SM,6700,99.94
+linha_reta,Hospital,De 2 a 5 SM,6800,100.0
+linha_reta,Hospital,De 2 a 5 SM,6900,100.0
+linha_reta,Hospital,De 2 a 5 SM,7000,100.0
+linha_reta,Hospital,De 2 a 5 SM,7100,100.0
+linha_reta,Hospital,De 2 a 5 SM,7200,100.0
+linha_reta,Hospital,De 2 a 5 SM,7300,100.0
+linha_reta,Hospital,De 2 a 5 SM,7400,100.0
+linha_reta,Hospital,De 2 a 5 SM,7500,100.0
+linha_reta,Hospital,De 2 a 5 SM,7600,100.0
+linha_reta,Hospital,De 2 a 5 SM,7700,100.0
+linha_reta,Hospital,De 2 a 5 SM,7800,100.0
+linha_reta,Hospital,De 2 a 5 SM,7900,100.0
+linha_reta,Hospital,De 2 a 5 SM,8000,100.0
+linha_reta,Hospital,De 2 a 5 SM,8100,100.0
+linha_reta,Hospital,De 2 a 5 SM,8200,100.0
+linha_reta,Hospital,De 2 a 5 SM,8300,100.0
+linha_reta,Hospital,De 2 a 5 SM,8400,100.0
+linha_reta,Hospital,De 2 a 5 SM,8500,100.0
+linha_reta,Hospital,De 2 a 5 SM,8600,100.0
+linha_reta,Hospital,De 2 a 5 SM,8700,100.0
+linha_reta,Hospital,De 2 a 5 SM,8800,100.0
+linha_reta,Hospital,De 2 a 5 SM,8900,100.0
+linha_reta,Hospital,De 2 a 5 SM,9000,100.0
+linha_reta,Hospital,De 2 a 5 SM,9100,100.0
+linha_reta,Hospital,De 2 a 5 SM,9200,100.0
+linha_reta,Hospital,De 2 a 5 SM,9300,100.0
+linha_reta,Hospital,De 2 a 5 SM,9400,100.0
+linha_reta,Hospital,De 2 a 5 SM,9500,100.0
+linha_reta,Hospital,De 2 a 5 SM,9600,100.0
+linha_reta,Hospital,De 2 a 5 SM,9700,100.0
+linha_reta,Hospital,De 2 a 5 SM,9800,100.0
+linha_reta,Hospital,De 2 a 5 SM,9900,100.0
+linha_reta,Hospital,De 2 a 5 SM,10000,100.0
+linha_reta,Hospital,De 2 a 5 SM,10100,100.0
+linha_reta,Hospital,De 2 a 5 SM,10200,100.0
+linha_reta,Hospital,De 2 a 5 SM,10300,100.0
+linha_reta,Hospital,De 2 a 5 SM,10400,100.0
+linha_reta,Hospital,De 2 a 5 SM,10500,100.0
+linha_reta,Hospital,De 2 a 5 SM,10600,100.0
+linha_reta,Hospital,De 2 a 5 SM,10700,100.0
+linha_reta,Hospital,De 2 a 5 SM,10800,100.0
+linha_reta,Hospital,De 2 a 5 SM,10900,100.0
+linha_reta,Hospital,De 2 a 5 SM,11000,100.0
+linha_reta,Hospital,De 2 a 5 SM,11100,100.0
+linha_reta,Hospital,De 2 a 5 SM,11200,100.0
+linha_reta,Hospital,De 2 a 5 SM,11300,100.0
+linha_reta,Hospital,De 2 a 5 SM,11400,100.0
+linha_reta,Hospital,De 2 a 5 SM,11500,100.0
+linha_reta,Hospital,De 2 a 5 SM,11600,100.0
+linha_reta,Hospital,Mais de 5 SM,0,0.0
+linha_reta,Hospital,Mais de 5 SM,100,0.0
+linha_reta,Hospital,Mais de 5 SM,200,1.91
+linha_reta,Hospital,Mais de 5 SM,300,5.06
+linha_reta,Hospital,Mais de 5 SM,400,8.77
+linha_reta,Hospital,Mais de 5 SM,500,13.67
+linha_reta,Hospital,Mais de 5 SM,600,19.63
+linha_reta,Hospital,Mais de 5 SM,700,26.97
+linha_reta,Hospital,Mais de 5 SM,800,34.06
+linha_reta,Hospital,Mais de 5 SM,900,40.69
+linha_reta,Hospital,Mais de 5 SM,1000,48.24
+linha_reta,Hospital,Mais de 5 SM,1100,53.47
+linha_reta,Hospital,Mais de 5 SM,1200,60.34
+linha_reta,Hospital,Mais de 5 SM,1300,64.8
+linha_reta,Hospital,Mais de 5 SM,1400,70.17
+linha_reta,Hospital,Mais de 5 SM,1500,75.4
+linha_reta,Hospital,Mais de 5 SM,1600,79.16
+linha_reta,Hospital,Mais de 5 SM,1700,82.92
+linha_reta,Hospital,Mais de 5 SM,1800,85.15
+linha_reta,Hospital,Mais de 5 SM,1900,88.41
+linha_reta,Hospital,Mais de 5 SM,2000,91.86
+linha_reta,Hospital,Mais de 5 SM,2100,95.24
+linha_reta,Hospital,Mais de 5 SM,2200,97.35
+linha_reta,Hospital,Mais de 5 SM,2300,97.72
+linha_reta,Hospital,Mais de 5 SM,2400,98.7
+linha_reta,Hospital,Mais de 5 SM,2500,99.2
+linha_reta,Hospital,Mais de 5 SM,2600,99.2
+linha_reta,Hospital,Mais de 5 SM,2700,99.93
+linha_reta,Hospital,Mais de 5 SM,2800,99.93
+linha_reta,Hospital,Mais de 5 SM,2900,99.93
+linha_reta,Hospital,Mais de 5 SM,3000,99.93
+linha_reta,Hospital,Mais de 5 SM,3100,99.93
+linha_reta,Hospital,Mais de 5 SM,3200,99.93
+linha_reta,Hospital,Mais de 5 SM,3300,99.93
+linha_reta,Hospital,Mais de 5 SM,3400,99.93
+linha_reta,Hospital,Mais de 5 SM,3500,99.93
+linha_reta,Hospital,Mais de 5 SM,3600,99.93
+linha_reta,Hospital,Mais de 5 SM,3700,99.93
+linha_reta,Hospital,Mais de 5 SM,3800,99.93
+linha_reta,Hospital,Mais de 5 SM,3900,99.93
+linha_reta,Hospital,Mais de 5 SM,4000,99.93
+linha_reta,Hospital,Mais de 5 SM,4100,99.93
+linha_reta,Hospital,Mais de 5 SM,4200,99.93
+linha_reta,Hospital,Mais de 5 SM,4300,100.0
+linha_reta,Hospital,Mais de 5 SM,4400,100.0
+linha_reta,Hospital,Mais de 5 SM,4500,100.0
+linha_reta,Hospital,Mais de 5 SM,4600,100.0
+linha_reta,Hospital,Mais de 5 SM,4700,100.0
+linha_reta,Hospital,Mais de 5 SM,4800,100.0
+linha_reta,Hospital,Mais de 5 SM,4900,100.0
+linha_reta,Hospital,Mais de 5 SM,5000,100.0
+linha_reta,Hospital,Mais de 5 SM,5100,100.0
+linha_reta,Hospital,Mais de 5 SM,5200,100.0
+linha_reta,Hospital,Mais de 5 SM,5300,100.0
+linha_reta,Hospital,Mais de 5 SM,5400,100.0
+linha_reta,Hospital,Mais de 5 SM,5500,100.0
+linha_reta,Hospital,Mais de 5 SM,5600,100.0
+linha_reta,Hospital,Mais de 5 SM,5700,100.0
+linha_reta,Hospital,Mais de 5 SM,5800,100.0
+linha_reta,Hospital,Mais de 5 SM,5900,100.0
+linha_reta,Hospital,Mais de 5 SM,6000,100.0
+linha_reta,Hospital,Mais de 5 SM,6100,100.0
+linha_reta,Hospital,Mais de 5 SM,6200,100.0
+linha_reta,Hospital,Mais de 5 SM,6300,100.0
+linha_reta,Hospital,Mais de 5 SM,6400,100.0
+linha_reta,Hospital,Mais de 5 SM,6500,100.0
+linha_reta,Hospital,Mais de 5 SM,6600,100.0
+linha_reta,Hospital,Mais de 5 SM,6700,100.0
+linha_reta,Hospital,Mais de 5 SM,6800,100.0
+linha_reta,Hospital,Mais de 5 SM,6900,100.0
+linha_reta,Hospital,Mais de 5 SM,7000,100.0
+linha_reta,Hospital,Mais de 5 SM,7100,100.0
+linha_reta,Hospital,Mais de 5 SM,7200,100.0
+linha_reta,Hospital,Mais de 5 SM,7300,100.0
+linha_reta,Hospital,Mais de 5 SM,7400,100.0
+linha_reta,Hospital,Mais de 5 SM,7500,100.0
+linha_reta,Hospital,Mais de 5 SM,7600,100.0
+linha_reta,Hospital,Mais de 5 SM,7700,100.0
+linha_reta,Hospital,Mais de 5 SM,7800,100.0
+linha_reta,Hospital,Mais de 5 SM,7900,100.0
+linha_reta,Hospital,Mais de 5 SM,8000,100.0
+linha_reta,Hospital,Mais de 5 SM,8100,100.0
+linha_reta,Hospital,Mais de 5 SM,8200,100.0
+linha_reta,Hospital,Mais de 5 SM,8300,100.0
+linha_reta,Hospital,Mais de 5 SM,8400,100.0
+linha_reta,Hospital,Mais de 5 SM,8500,100.0
+linha_reta,Hospital,Mais de 5 SM,8600,100.0
+linha_reta,Hospital,Mais de 5 SM,8700,100.0
+linha_reta,Hospital,Mais de 5 SM,8800,100.0
+linha_reta,Hospital,Mais de 5 SM,8900,100.0
+linha_reta,Hospital,Mais de 5 SM,9000,100.0
+linha_reta,Hospital,Mais de 5 SM,9100,100.0
+linha_reta,Hospital,Mais de 5 SM,9200,100.0
+linha_reta,Hospital,Mais de 5 SM,9300,100.0
+linha_reta,Hospital,Mais de 5 SM,9400,100.0
+linha_reta,Hospital,Mais de 5 SM,9500,100.0
+linha_reta,Hospital,Mais de 5 SM,9600,100.0
+linha_reta,Hospital,Mais de 5 SM,9700,100.0
+linha_reta,Hospital,Mais de 5 SM,9800,100.0
+linha_reta,Hospital,Mais de 5 SM,9900,100.0
+linha_reta,Hospital,Mais de 5 SM,10000,100.0
+linha_reta,Hospital,Mais de 5 SM,10100,100.0
+linha_reta,Hospital,Mais de 5 SM,10200,100.0
+linha_reta,Hospital,Mais de 5 SM,10300,100.0
+linha_reta,Hospital,Mais de 5 SM,10400,100.0
+linha_reta,Hospital,Mais de 5 SM,10500,100.0
+linha_reta,Hospital,Mais de 5 SM,10600,100.0
+linha_reta,Hospital,Mais de 5 SM,10700,100.0
+linha_reta,Hospital,Mais de 5 SM,10800,100.0
+linha_reta,Hospital,Mais de 5 SM,10900,100.0
+linha_reta,Hospital,Mais de 5 SM,11000,100.0
+linha_reta,Hospital,Mais de 5 SM,11100,100.0
+linha_reta,Hospital,Mais de 5 SM,11200,100.0
+linha_reta,Hospital,Mais de 5 SM,11300,100.0
+linha_reta,Hospital,Mais de 5 SM,11400,100.0
+linha_reta,Hospital,Mais de 5 SM,11500,100.0
+linha_reta,Hospital,Mais de 5 SM,11600,100.0
+linha_reta,Hospital,Sem dado,0,0.0
+linha_reta,Hospital,Sem dado,100,8.2
+linha_reta,Hospital,Sem dado,200,8.2
+linha_reta,Hospital,Sem dado,300,11.48
+linha_reta,Hospital,Sem dado,400,11.48
+linha_reta,Hospital,Sem dado,500,11.48
+linha_reta,Hospital,Sem dado,600,12.57
+linha_reta,Hospital,Sem dado,700,12.57
+linha_reta,Hospital,Sem dado,800,23.5
+linha_reta,Hospital,Sem dado,900,23.5
+linha_reta,Hospital,Sem dado,1000,25.14
+linha_reta,Hospital,Sem dado,1100,43.72
+linha_reta,Hospital,Sem dado,1200,51.37
+linha_reta,Hospital,Sem dado,1300,51.37
+linha_reta,Hospital,Sem dado,1400,51.37
+linha_reta,Hospital,Sem dado,1500,57.38
+linha_reta,Hospital,Sem dado,1600,63.93
+linha_reta,Hospital,Sem dado,1700,63.93
+linha_reta,Hospital,Sem dado,1800,63.93
+linha_reta,Hospital,Sem dado,1900,63.93
+linha_reta,Hospital,Sem dado,2000,63.93
+linha_reta,Hospital,Sem dado,2100,63.93
+linha_reta,Hospital,Sem dado,2200,66.67
+linha_reta,Hospital,Sem dado,2300,66.67
+linha_reta,Hospital,Sem dado,2400,67.76
+linha_reta,Hospital,Sem dado,2500,67.76
+linha_reta,Hospital,Sem dado,2600,80.87
+linha_reta,Hospital,Sem dado,2700,80.87
+linha_reta,Hospital,Sem dado,2800,87.43
+linha_reta,Hospital,Sem dado,2900,87.43
+linha_reta,Hospital,Sem dado,3000,87.43
+linha_reta,Hospital,Sem dado,3100,87.43
+linha_reta,Hospital,Sem dado,3200,87.43
+linha_reta,Hospital,Sem dado,3300,87.43
+linha_reta,Hospital,Sem dado,3400,92.35
+linha_reta,Hospital,Sem dado,3500,92.35
+linha_reta,Hospital,Sem dado,3600,92.35
+linha_reta,Hospital,Sem dado,3700,92.35
+linha_reta,Hospital,Sem dado,3800,95.63
+linha_reta,Hospital,Sem dado,3900,95.63
+linha_reta,Hospital,Sem dado,4000,95.63
+linha_reta,Hospital,Sem dado,4100,95.63
+linha_reta,Hospital,Sem dado,4200,95.63
+linha_reta,Hospital,Sem dado,4300,95.63
+linha_reta,Hospital,Sem dado,4400,99.45
+linha_reta,Hospital,Sem dado,4500,99.45
+linha_reta,Hospital,Sem dado,4600,99.45
+linha_reta,Hospital,Sem dado,4700,99.45
+linha_reta,Hospital,Sem dado,4800,99.45
+linha_reta,Hospital,Sem dado,4900,99.45
+linha_reta,Hospital,Sem dado,5000,99.45
+linha_reta,Hospital,Sem dado,5100,99.45
+linha_reta,Hospital,Sem dado,5200,99.45
+linha_reta,Hospital,Sem dado,5300,99.45
+linha_reta,Hospital,Sem dado,5400,100.0
+linha_reta,Hospital,Sem dado,5500,100.0
+linha_reta,Hospital,Sem dado,5600,100.0
+linha_reta,Hospital,Sem dado,5700,100.0
+linha_reta,Hospital,Sem dado,5800,100.0
+linha_reta,Hospital,Sem dado,5900,100.0
+linha_reta,Hospital,Sem dado,6000,100.0
+linha_reta,Hospital,Sem dado,6100,100.0
+linha_reta,Hospital,Sem dado,6200,100.0
+linha_reta,Hospital,Sem dado,6300,100.0
+linha_reta,Hospital,Sem dado,6400,100.0
+linha_reta,Hospital,Sem dado,6500,100.0
+linha_reta,Hospital,Sem dado,6600,100.0
+linha_reta,Hospital,Sem dado,6700,100.0
+linha_reta,Hospital,Sem dado,6800,100.0
+linha_reta,Hospital,Sem dado,6900,100.0
+linha_reta,Hospital,Sem dado,7000,100.0
+linha_reta,Hospital,Sem dado,7100,100.0
+linha_reta,Hospital,Sem dado,7200,100.0
+linha_reta,Hospital,Sem dado,7300,100.0
+linha_reta,Hospital,Sem dado,7400,100.0
+linha_reta,Hospital,Sem dado,7500,100.0
+linha_reta,Hospital,Sem dado,7600,100.0
+linha_reta,Hospital,Sem dado,7700,100.0
+linha_reta,Hospital,Sem dado,7800,100.0
+linha_reta,Hospital,Sem dado,7900,100.0
+linha_reta,Hospital,Sem dado,8000,100.0
+linha_reta,Hospital,Sem dado,8100,100.0
+linha_reta,Hospital,Sem dado,8200,100.0
+linha_reta,Hospital,Sem dado,8300,100.0
+linha_reta,Hospital,Sem dado,8400,100.0
+linha_reta,Hospital,Sem dado,8500,100.0
+linha_reta,Hospital,Sem dado,8600,100.0
+linha_reta,Hospital,Sem dado,8700,100.0
+linha_reta,Hospital,Sem dado,8800,100.0
+linha_reta,Hospital,Sem dado,8900,100.0
+linha_reta,Hospital,Sem dado,9000,100.0
+linha_reta,Hospital,Sem dado,9100,100.0
+linha_reta,Hospital,Sem dado,9200,100.0
+linha_reta,Hospital,Sem dado,9300,100.0
+linha_reta,Hospital,Sem dado,9400,100.0
+linha_reta,Hospital,Sem dado,9500,100.0
+linha_reta,Hospital,Sem dado,9600,100.0
+linha_reta,Hospital,Sem dado,9700,100.0
+linha_reta,Hospital,Sem dado,9800,100.0
+linha_reta,Hospital,Sem dado,9900,100.0
+linha_reta,Hospital,Sem dado,10000,100.0
+linha_reta,Hospital,Sem dado,10100,100.0
+linha_reta,Hospital,Sem dado,10200,100.0
+linha_reta,Hospital,Sem dado,10300,100.0
+linha_reta,Hospital,Sem dado,10400,100.0
+linha_reta,Hospital,Sem dado,10500,100.0
+linha_reta,Hospital,Sem dado,10600,100.0
+linha_reta,Hospital,Sem dado,10700,100.0
+linha_reta,Hospital,Sem dado,10800,100.0
+linha_reta,Hospital,Sem dado,10900,100.0
+linha_reta,Hospital,Sem dado,11000,100.0
+linha_reta,Hospital,Sem dado,11100,100.0
+linha_reta,Hospital,Sem dado,11200,100.0
+linha_reta,Hospital,Sem dado,11300,100.0
+linha_reta,Hospital,Sem dado,11400,100.0
+linha_reta,Hospital,Sem dado,11500,100.0
+linha_reta,Hospital,Sem dado,11600,100.0
+via,UBS,Todas,0,0.0
+via,UBS,Todas,100,0.39
+via,UBS,Todas,200,1.8
+via,UBS,Todas,300,5.97
+via,UBS,Todas,400,11.82
+via,UBS,Todas,500,20.3
+via,UBS,Todas,600,29.34
+via,UBS,Todas,700,39.25
+via,UBS,Todas,800,48.78
+via,UBS,Todas,900,58.06
+via,UBS,Todas,1000,65.78
+via,UBS,Todas,1100,72.08
+via,UBS,Todas,1200,78.72
+via,UBS,Todas,1300,83.09
+via,UBS,Todas,1400,86.72
+via,UBS,Todas,1500,89.59
+via,UBS,Todas,1600,91.56
+via,UBS,Todas,1700,93.44
+via,UBS,Todas,1800,94.73
+via,UBS,Todas,1900,95.89
+via,UBS,Todas,2000,96.88
+via,UBS,Todas,2100,97.64
+via,UBS,Todas,2200,98.2
+via,UBS,Todas,2300,98.49
+via,UBS,Todas,2400,98.91
+via,UBS,Todas,2500,99.23
+via,UBS,Todas,2600,99.42
+via,UBS,Todas,2700,99.65
+via,UBS,Todas,2800,99.75
+via,UBS,Todas,2900,99.85
+via,UBS,Todas,3000,99.91
+via,UBS,Todas,3100,99.91
+via,UBS,Todas,3200,99.91
+via,UBS,Todas,3300,99.91
+via,UBS,Todas,3400,99.95
+via,UBS,Todas,3500,99.95
+via,UBS,Todas,3600,99.98
+via,UBS,Todas,3700,100.0
+via,UBS,Todas,3800,100.0
+via,UBS,Todas,3900,100.0
+via,UBS,Todas,4000,100.0
+via,UBS,Todas,4100,100.0
+via,UBS,Todas,4200,100.0
+via,UBS,Todas,4300,100.0
+via,UBS,Todas,4400,100.0
+via,UBS,Todas,4500,100.0
+via,UBS,Todas,4600,100.0
+via,UBS,Todas,4700,100.0
+via,UBS,Todas,4800,100.0
+via,UBS,Todas,4900,100.0
+via,UBS,Todas,5000,100.0
+via,UBS,Todas,5100,100.0
+via,UBS,Todas,5200,100.0
+via,UBS,Todas,5300,100.0
+via,UBS,Todas,5400,100.0
+via,UBS,Todas,5500,100.0
+via,UBS,Todas,5600,100.0
+via,UBS,Todas,5700,100.0
+via,UBS,Todas,5800,100.0
+via,UBS,Todas,5900,100.0
+via,UBS,Todas,6000,100.0
+via,UBS,Todas,6100,100.0
+via,UBS,Todas,6200,100.0
+via,UBS,Todas,6300,100.0
+via,UBS,Todas,6400,100.0
+via,UBS,Todas,6500,100.0
+via,UBS,Todas,6600,100.0
+via,UBS,Todas,6700,100.0
+via,UBS,Todas,6800,100.0
+via,UBS,Todas,6900,100.0
+via,UBS,Todas,7000,100.0
+via,UBS,Todas,7100,100.0
+via,UBS,Todas,7200,100.0
+via,UBS,Todas,7300,100.0
+via,UBS,Todas,7400,100.0
+via,UBS,Todas,7500,100.0
+via,UBS,Todas,7600,100.0
+via,UBS,Todas,7700,100.0
+via,UBS,Todas,7800,100.0
+via,UBS,Todas,7900,100.0
+via,UBS,Todas,8000,100.0
+via,UBS,Todas,8100,100.0
+via,UBS,Todas,8200,100.0
+via,UBS,Todas,8300,100.0
+via,UBS,Todas,8400,100.0
+via,UBS,Todas,8500,100.0
+via,UBS,Todas,8600,100.0
+via,UBS,Todas,8700,100.0
+via,UBS,Todas,8800,100.0
+via,UBS,Todas,8900,100.0
+via,UBS,Todas,9000,100.0
+via,UBS,Todas,9100,100.0
+via,UBS,Todas,9200,100.0
+via,UBS,Todas,9300,100.0
+via,UBS,Todas,9400,100.0
+via,UBS,Todas,9500,100.0
+via,UBS,Todas,9600,100.0
+via,UBS,Todas,9700,100.0
+via,UBS,Todas,9800,100.0
+via,UBS,Todas,9900,100.0
+via,UBS,Todas,10000,100.0
+via,UBS,Todas,10100,100.0
+via,UBS,Todas,10200,100.0
+via,UBS,Todas,10300,100.0
+via,UBS,Todas,10400,100.0
+via,UBS,Todas,10500,100.0
+via,UBS,Todas,10600,100.0
+via,UBS,Todas,10700,100.0
+via,UBS,Todas,10800,100.0
+via,UBS,Todas,10900,100.0
+via,UBS,Todas,11000,100.0
+via,UBS,Todas,11100,100.0
+via,UBS,Todas,11200,100.0
+via,UBS,Todas,11300,100.0
+via,UBS,Todas,11400,100.0
+via,UBS,Todas,11500,100.0
+via,UBS,Todas,11600,100.0
+via,UBS,Até 2 SM,0,0.0
+via,UBS,Até 2 SM,100,0.44
+via,UBS,Até 2 SM,200,2.2
+via,UBS,Até 2 SM,300,7.2
+via,UBS,Até 2 SM,400,14.18
+via,UBS,Até 2 SM,500,24.51
+via,UBS,Até 2 SM,600,35.3
+via,UBS,Até 2 SM,700,46.52
+via,UBS,Até 2 SM,800,57.29
+via,UBS,Até 2 SM,900,67.09
+via,UBS,Até 2 SM,1000,74.55
+via,UBS,Até 2 SM,1100,80.6
+via,UBS,Até 2 SM,1200,86.96
+via,UBS,Até 2 SM,1300,90.63
+via,UBS,Até 2 SM,1400,93.7
+via,UBS,Até 2 SM,1500,95.41
+via,UBS,Até 2 SM,1600,96.44
+via,UBS,Até 2 SM,1700,97.79
+via,UBS,Até 2 SM,1800,98.29
+via,UBS,Até 2 SM,1900,98.74
+via,UBS,Até 2 SM,2000,99.05
+via,UBS,Até 2 SM,2100,99.28
+via,UBS,Até 2 SM,2200,99.51
+via,UBS,Até 2 SM,2300,99.57
+via,UBS,Até 2 SM,2400,99.65
+via,UBS,Até 2 SM,2500,99.73
+via,UBS,Até 2 SM,2600,99.78
+via,UBS,Até 2 SM,2700,99.79
+via,UBS,Até 2 SM,2800,99.8
+via,UBS,Até 2 SM,2900,99.85
+via,UBS,Até 2 SM,3000,99.87
+via,UBS,Até 2 SM,3100,99.87
+via,UBS,Até 2 SM,3200,99.87
+via,UBS,Até 2 SM,3300,99.87
+via,UBS,Até 2 SM,3400,99.93
+via,UBS,Até 2 SM,3500,99.93
+via,UBS,Até 2 SM,3600,99.96
+via,UBS,Até 2 SM,3700,100.0
+via,UBS,Até 2 SM,3800,100.0
+via,UBS,Até 2 SM,3900,100.0
+via,UBS,Até 2 SM,4000,100.0
+via,UBS,Até 2 SM,4100,100.0
+via,UBS,Até 2 SM,4200,100.0
+via,UBS,Até 2 SM,4300,100.0
+via,UBS,Até 2 SM,4400,100.0
+via,UBS,Até 2 SM,4500,100.0
+via,UBS,Até 2 SM,4600,100.0
+via,UBS,Até 2 SM,4700,100.0
+via,UBS,Até 2 SM,4800,100.0
+via,UBS,Até 2 SM,4900,100.0
+via,UBS,Até 2 SM,5000,100.0
+via,UBS,Até 2 SM,5100,100.0
+via,UBS,Até 2 SM,5200,100.0
+via,UBS,Até 2 SM,5300,100.0
+via,UBS,Até 2 SM,5400,100.0
+via,UBS,Até 2 SM,5500,100.0
+via,UBS,Até 2 SM,5600,100.0
+via,UBS,Até 2 SM,5700,100.0
+via,UBS,Até 2 SM,5800,100.0
+via,UBS,Até 2 SM,5900,100.0
+via,UBS,Até 2 SM,6000,100.0
+via,UBS,Até 2 SM,6100,100.0
+via,UBS,Até 2 SM,6200,100.0
+via,UBS,Até 2 SM,6300,100.0
+via,UBS,Até 2 SM,6400,100.0
+via,UBS,Até 2 SM,6500,100.0
+via,UBS,Até 2 SM,6600,100.0
+via,UBS,Até 2 SM,6700,100.0
+via,UBS,Até 2 SM,6800,100.0
+via,UBS,Até 2 SM,6900,100.0
+via,UBS,Até 2 SM,7000,100.0
+via,UBS,Até 2 SM,7100,100.0
+via,UBS,Até 2 SM,7200,100.0
+via,UBS,Até 2 SM,7300,100.0
+via,UBS,Até 2 SM,7400,100.0
+via,UBS,Até 2 SM,7500,100.0
+via,UBS,Até 2 SM,7600,100.0
+via,UBS,Até 2 SM,7700,100.0
+via,UBS,Até 2 SM,7800,100.0
+via,UBS,Até 2 SM,7900,100.0
+via,UBS,Até 2 SM,8000,100.0
+via,UBS,Até 2 SM,8100,100.0
+via,UBS,Até 2 SM,8200,100.0
+via,UBS,Até 2 SM,8300,100.0
+via,UBS,Até 2 SM,8400,100.0
+via,UBS,Até 2 SM,8500,100.0
+via,UBS,Até 2 SM,8600,100.0
+via,UBS,Até 2 SM,8700,100.0
+via,UBS,Até 2 SM,8800,100.0
+via,UBS,Até 2 SM,8900,100.0
+via,UBS,Até 2 SM,9000,100.0
+via,UBS,Até 2 SM,9100,100.0
+via,UBS,Até 2 SM,9200,100.0
+via,UBS,Até 2 SM,9300,100.0
+via,UBS,Até 2 SM,9400,100.0
+via,UBS,Até 2 SM,9500,100.0
+via,UBS,Até 2 SM,9600,100.0
+via,UBS,Até 2 SM,9700,100.0
+via,UBS,Até 2 SM,9800,100.0
+via,UBS,Até 2 SM,9900,100.0
+via,UBS,Até 2 SM,10000,100.0
+via,UBS,Até 2 SM,10100,100.0
+via,UBS,Até 2 SM,10200,100.0
+via,UBS,Até 2 SM,10300,100.0
+via,UBS,Até 2 SM,10400,100.0
+via,UBS,Até 2 SM,10500,100.0
+via,UBS,Até 2 SM,10600,100.0
+via,UBS,Até 2 SM,10700,100.0
+via,UBS,Até 2 SM,10800,100.0
+via,UBS,Até 2 SM,10900,100.0
+via,UBS,Até 2 SM,11000,100.0
+via,UBS,Até 2 SM,11100,100.0
+via,UBS,Até 2 SM,11200,100.0
+via,UBS,Até 2 SM,11300,100.0
+via,UBS,Até 2 SM,11400,100.0
+via,UBS,Até 2 SM,11500,100.0
+via,UBS,Até 2 SM,11600,100.0
+via,UBS,De 2 a 5 SM,0,0.0
+via,UBS,De 2 a 5 SM,100,0.44
+via,UBS,De 2 a 5 SM,200,1.51
+via,UBS,De 2 a 5 SM,300,4.98
+via,UBS,De 2 a 5 SM,400,9.74
+via,UBS,De 2 a 5 SM,500,15.3
+via,UBS,De 2 a 5 SM,600,22.98
+via,UBS,De 2 a 5 SM,700,32.17
+via,UBS,De 2 a 5 SM,800,40.03
+via,UBS,De 2 a 5 SM,900,50.54
+via,UBS,De 2 a 5 SM,1000,58.95
+via,UBS,De 2 a 5 SM,1100,66.27
+via,UBS,De 2 a 5 SM,1200,73.3
+via,UBS,De 2 a 5 SM,1300,78.75
+via,UBS,De 2 a 5 SM,1400,82.73
+via,UBS,De 2 a 5 SM,1500,87.33
+via,UBS,De 2 a 5 SM,1600,90.41
+via,UBS,De 2 a 5 SM,1700,93.13
+via,UBS,De 2 a 5 SM,1800,95.07
+via,UBS,De 2 a 5 SM,1900,96.48
+via,UBS,De 2 a 5 SM,2000,97.75
+via,UBS,De 2 a 5 SM,2100,98.41
+via,UBS,De 2 a 5 SM,2200,98.68
+via,UBS,De 2 a 5 SM,2300,99.0
+via,UBS,De 2 a 5 SM,2400,99.22
+via,UBS,De 2 a 5 SM,2500,99.54
+via,UBS,De 2 a 5 SM,2600,99.68
+via,UBS,De 2 a 5 SM,2700,99.68
+via,UBS,De 2 a 5 SM,2800,99.68
+via,UBS,De 2 a 5 SM,2900,99.79
+via,UBS,De 2 a 5 SM,3000,100.0
+via,UBS,De 2 a 5 SM,3100,100.0
+via,UBS,De 2 a 5 SM,3200,100.0
+via,UBS,De 2 a 5 SM,3300,100.0
+via,UBS,De 2 a 5 SM,3400,100.0
+via,UBS,De 2 a 5 SM,3500,100.0
+via,UBS,De 2 a 5 SM,3600,100.0
+via,UBS,De 2 a 5 SM,3700,100.0
+via,UBS,De 2 a 5 SM,3800,100.0
+via,UBS,De 2 a 5 SM,3900,100.0
+via,UBS,De 2 a 5 SM,4000,100.0
+via,UBS,De 2 a 5 SM,4100,100.0
+via,UBS,De 2 a 5 SM,4200,100.0
+via,UBS,De 2 a 5 SM,4300,100.0
+via,UBS,De 2 a 5 SM,4400,100.0
+via,UBS,De 2 a 5 SM,4500,100.0
+via,UBS,De 2 a 5 SM,4600,100.0
+via,UBS,De 2 a 5 SM,4700,100.0
+via,UBS,De 2 a 5 SM,4800,100.0
+via,UBS,De 2 a 5 SM,4900,100.0
+via,UBS,De 2 a 5 SM,5000,100.0
+via,UBS,De 2 a 5 SM,5100,100.0
+via,UBS,De 2 a 5 SM,5200,100.0
+via,UBS,De 2 a 5 SM,5300,100.0
+via,UBS,De 2 a 5 SM,5400,100.0
+via,UBS,De 2 a 5 SM,5500,100.0
+via,UBS,De 2 a 5 SM,5600,100.0
+via,UBS,De 2 a 5 SM,5700,100.0
+via,UBS,De 2 a 5 SM,5800,100.0
+via,UBS,De 2 a 5 SM,5900,100.0
+via,UBS,De 2 a 5 SM,6000,100.0
+via,UBS,De 2 a 5 SM,6100,100.0
+via,UBS,De 2 a 5 SM,6200,100.0
+via,UBS,De 2 a 5 SM,6300,100.0
+via,UBS,De 2 a 5 SM,6400,100.0
+via,UBS,De 2 a 5 SM,6500,100.0
+via,UBS,De 2 a 5 SM,6600,100.0
+via,UBS,De 2 a 5 SM,6700,100.0
+via,UBS,De 2 a 5 SM,6800,100.0
+via,UBS,De 2 a 5 SM,6900,100.0
+via,UBS,De 2 a 5 SM,7000,100.0
+via,UBS,De 2 a 5 SM,7100,100.0
+via,UBS,De 2 a 5 SM,7200,100.0
+via,UBS,De 2 a 5 SM,7300,100.0
+via,UBS,De 2 a 5 SM,7400,100.0
+via,UBS,De 2 a 5 SM,7500,100.0
+via,UBS,De 2 a 5 SM,7600,100.0
+via,UBS,De 2 a 5 SM,7700,100.0
+via,UBS,De 2 a 5 SM,7800,100.0
+via,UBS,De 2 a 5 SM,7900,100.0
+via,UBS,De 2 a 5 SM,8000,100.0
+via,UBS,De 2 a 5 SM,8100,100.0
+via,UBS,De 2 a 5 SM,8200,100.0
+via,UBS,De 2 a 5 SM,8300,100.0
+via,UBS,De 2 a 5 SM,8400,100.0
+via,UBS,De 2 a 5 SM,8500,100.0
+via,UBS,De 2 a 5 SM,8600,100.0
+via,UBS,De 2 a 5 SM,8700,100.0
+via,UBS,De 2 a 5 SM,8800,100.0
+via,UBS,De 2 a 5 SM,8900,100.0
+via,UBS,De 2 a 5 SM,9000,100.0
+via,UBS,De 2 a 5 SM,9100,100.0
+via,UBS,De 2 a 5 SM,9200,100.0
+via,UBS,De 2 a 5 SM,9300,100.0
+via,UBS,De 2 a 5 SM,9400,100.0
+via,UBS,De 2 a 5 SM,9500,100.0
+via,UBS,De 2 a 5 SM,9600,100.0
+via,UBS,De 2 a 5 SM,9700,100.0
+via,UBS,De 2 a 5 SM,9800,100.0
+via,UBS,De 2 a 5 SM,9900,100.0
+via,UBS,De 2 a 5 SM,10000,100.0
+via,UBS,De 2 a 5 SM,10100,100.0
+via,UBS,De 2 a 5 SM,10200,100.0
+via,UBS,De 2 a 5 SM,10300,100.0
+via,UBS,De 2 a 5 SM,10400,100.0
+via,UBS,De 2 a 5 SM,10500,100.0
+via,UBS,De 2 a 5 SM,10600,100.0
+via,UBS,De 2 a 5 SM,10700,100.0
+via,UBS,De 2 a 5 SM,10800,100.0
+via,UBS,De 2 a 5 SM,10900,100.0
+via,UBS,De 2 a 5 SM,11000,100.0
+via,UBS,De 2 a 5 SM,11100,100.0
+via,UBS,De 2 a 5 SM,11200,100.0
+via,UBS,De 2 a 5 SM,11300,100.0
+via,UBS,De 2 a 5 SM,11400,100.0
+via,UBS,De 2 a 5 SM,11500,100.0
+via,UBS,De 2 a 5 SM,11600,100.0
+via,UBS,Mais de 5 SM,0,0.0
+via,UBS,Mais de 5 SM,100,0.0
+via,UBS,Mais de 5 SM,200,0.1
+via,UBS,Mais de 5 SM,300,0.81
+via,UBS,Mais de 5 SM,400,2.25
+via,UBS,Mais de 5 SM,500,5.83
+via,UBS,Mais de 5 SM,600,7.4
+via,UBS,Mais de 5 SM,700,11.12
+via,UBS,Mais de 5 SM,800,16.81
+via,UBS,Mais de 5 SM,900,20.68
+via,UBS,Mais de 5 SM,1000,28.49
+via,UBS,Mais de 5 SM,1100,34.21
+via,UBS,Mais de 5 SM,1200,41.7
+via,UBS,Mais de 5 SM,1300,47.95
+via,UBS,Mais de 5 SM,1400,54.13
+via,UBS,Mais de 5 SM,1500,60.32
+via,UBS,Mais de 5 SM,1600,65.53
+via,UBS,Mais de 5 SM,1700,68.79
+via,UBS,Mais de 5 SM,1800,73.41
+via,UBS,Mais de 5 SM,1900,78.19
+via,UBS,Mais de 5 SM,2000,82.52
+via,UBS,Mais de 5 SM,2100,86.59
+via,UBS,Mais de 5 SM,2200,89.66
+via,UBS,Mais de 5 SM,2300,91.22
+via,UBS,Mais de 5 SM,2400,94.0
+via,UBS,Mais de 5 SM,2500,95.71
+via,UBS,Mais de 5 SM,2600,96.87
+via,UBS,Mais de 5 SM,2700,98.76
+via,UBS,Mais de 5 SM,2800,99.53
+via,UBS,Mais de 5 SM,2900,100.0
+via,UBS,Mais de 5 SM,3000,100.0
+via,UBS,Mais de 5 SM,3100,100.0
+via,UBS,Mais de 5 SM,3200,100.0
+via,UBS,Mais de 5 SM,3300,100.0
+via,UBS,Mais de 5 SM,3400,100.0
+via,UBS,Mais de 5 SM,3500,100.0
+via,UBS,Mais de 5 SM,3600,100.0
+via,UBS,Mais de 5 SM,3700,100.0
+via,UBS,Mais de 5 SM,3800,100.0
+via,UBS,Mais de 5 SM,3900,100.0
+via,UBS,Mais de 5 SM,4000,100.0
+via,UBS,Mais de 5 SM,4100,100.0
+via,UBS,Mais de 5 SM,4200,100.0
+via,UBS,Mais de 5 SM,4300,100.0
+via,UBS,Mais de 5 SM,4400,100.0
+via,UBS,Mais de 5 SM,4500,100.0
+via,UBS,Mais de 5 SM,4600,100.0
+via,UBS,Mais de 5 SM,4700,100.0
+via,UBS,Mais de 5 SM,4800,100.0
+via,UBS,Mais de 5 SM,4900,100.0
+via,UBS,Mais de 5 SM,5000,100.0
+via,UBS,Mais de 5 SM,5100,100.0
+via,UBS,Mais de 5 SM,5200,100.0
+via,UBS,Mais de 5 SM,5300,100.0
+via,UBS,Mais de 5 SM,5400,100.0
+via,UBS,Mais de 5 SM,5500,100.0
+via,UBS,Mais de 5 SM,5600,100.0
+via,UBS,Mais de 5 SM,5700,100.0
+via,UBS,Mais de 5 SM,5800,100.0
+via,UBS,Mais de 5 SM,5900,100.0
+via,UBS,Mais de 5 SM,6000,100.0
+via,UBS,Mais de 5 SM,6100,100.0
+via,UBS,Mais de 5 SM,6200,100.0
+via,UBS,Mais de 5 SM,6300,100.0
+via,UBS,Mais de 5 SM,6400,100.0
+via,UBS,Mais de 5 SM,6500,100.0
+via,UBS,Mais de 5 SM,6600,100.0
+via,UBS,Mais de 5 SM,6700,100.0
+via,UBS,Mais de 5 SM,6800,100.0
+via,UBS,Mais de 5 SM,6900,100.0
+via,UBS,Mais de 5 SM,7000,100.0
+via,UBS,Mais de 5 SM,7100,100.0
+via,UBS,Mais de 5 SM,7200,100.0
+via,UBS,Mais de 5 SM,7300,100.0
+via,UBS,Mais de 5 SM,7400,100.0
+via,UBS,Mais de 5 SM,7500,100.0
+via,UBS,Mais de 5 SM,7600,100.0
+via,UBS,Mais de 5 SM,7700,100.0
+via,UBS,Mais de 5 SM,7800,100.0
+via,UBS,Mais de 5 SM,7900,100.0
+via,UBS,Mais de 5 SM,8000,100.0
+via,UBS,Mais de 5 SM,8100,100.0
+via,UBS,Mais de 5 SM,8200,100.0
+via,UBS,Mais de 5 SM,8300,100.0
+via,UBS,Mais de 5 SM,8400,100.0
+via,UBS,Mais de 5 SM,8500,100.0
+via,UBS,Mais de 5 SM,8600,100.0
+via,UBS,Mais de 5 SM,8700,100.0
+via,UBS,Mais de 5 SM,8800,100.0
+via,UBS,Mais de 5 SM,8900,100.0
+via,UBS,Mais de 5 SM,9000,100.0
+via,UBS,Mais de 5 SM,9100,100.0
+via,UBS,Mais de 5 SM,9200,100.0
+via,UBS,Mais de 5 SM,9300,100.0
+via,UBS,Mais de 5 SM,9400,100.0
+via,UBS,Mais de 5 SM,9500,100.0
+via,UBS,Mais de 5 SM,9600,100.0
+via,UBS,Mais de 5 SM,9700,100.0
+via,UBS,Mais de 5 SM,9800,100.0
+via,UBS,Mais de 5 SM,9900,100.0
+via,UBS,Mais de 5 SM,10000,100.0
+via,UBS,Mais de 5 SM,10100,100.0
+via,UBS,Mais de 5 SM,10200,100.0
+via,UBS,Mais de 5 SM,10300,100.0
+via,UBS,Mais de 5 SM,10400,100.0
+via,UBS,Mais de 5 SM,10500,100.0
+via,UBS,Mais de 5 SM,10600,100.0
+via,UBS,Mais de 5 SM,10700,100.0
+via,UBS,Mais de 5 SM,10800,100.0
+via,UBS,Mais de 5 SM,10900,100.0
+via,UBS,Mais de 5 SM,11000,100.0
+via,UBS,Mais de 5 SM,11100,100.0
+via,UBS,Mais de 5 SM,11200,100.0
+via,UBS,Mais de 5 SM,11300,100.0
+via,UBS,Mais de 5 SM,11400,100.0
+via,UBS,Mais de 5 SM,11500,100.0
+via,UBS,Mais de 5 SM,11600,100.0
+via,UBS,Sem dado,0,0.0
+via,UBS,Sem dado,100,0.0
+via,UBS,Sem dado,200,8.74
+via,UBS,Sem dado,300,23.5
+via,UBS,Sem dado,400,23.5
+via,UBS,Sem dado,500,27.87
+via,UBS,Sem dado,600,30.6
+via,UBS,Sem dado,700,42.62
+via,UBS,Sem dado,800,44.81
+via,UBS,Sem dado,900,46.45
+via,UBS,Sem dado,1000,58.47
+via,UBS,Sem dado,1100,67.21
+via,UBS,Sem dado,1200,80.33
+via,UBS,Sem dado,1300,82.51
+via,UBS,Sem dado,1400,85.79
+via,UBS,Sem dado,1500,90.71
+via,UBS,Sem dado,1600,92.35
+via,UBS,Sem dado,1700,92.35
+via,UBS,Sem dado,1800,92.35
+via,UBS,Sem dado,1900,100.0
+via,UBS,Sem dado,2000,100.0
+via,UBS,Sem dado,2100,100.0
+via,UBS,Sem dado,2200,100.0
+via,UBS,Sem dado,2300,100.0
+via,UBS,Sem dado,2400,100.0
+via,UBS,Sem dado,2500,100.0
+via,UBS,Sem dado,2600,100.0
+via,UBS,Sem dado,2700,100.0
+via,UBS,Sem dado,2800,100.0
+via,UBS,Sem dado,2900,100.0
+via,UBS,Sem dado,3000,100.0
+via,UBS,Sem dado,3100,100.0
+via,UBS,Sem dado,3200,100.0
+via,UBS,Sem dado,3300,100.0
+via,UBS,Sem dado,3400,100.0
+via,UBS,Sem dado,3500,100.0
+via,UBS,Sem dado,3600,100.0
+via,UBS,Sem dado,3700,100.0
+via,UBS,Sem dado,3800,100.0
+via,UBS,Sem dado,3900,100.0
+via,UBS,Sem dado,4000,100.0
+via,UBS,Sem dado,4100,100.0
+via,UBS,Sem dado,4200,100.0
+via,UBS,Sem dado,4300,100.0
+via,UBS,Sem dado,4400,100.0
+via,UBS,Sem dado,4500,100.0
+via,UBS,Sem dado,4600,100.0
+via,UBS,Sem dado,4700,100.0
+via,UBS,Sem dado,4800,100.0
+via,UBS,Sem dado,4900,100.0
+via,UBS,Sem dado,5000,100.0
+via,UBS,Sem dado,5100,100.0
+via,UBS,Sem dado,5200,100.0
+via,UBS,Sem dado,5300,100.0
+via,UBS,Sem dado,5400,100.0
+via,UBS,Sem dado,5500,100.0
+via,UBS,Sem dado,5600,100.0
+via,UBS,Sem dado,5700,100.0
+via,UBS,Sem dado,5800,100.0
+via,UBS,Sem dado,5900,100.0
+via,UBS,Sem dado,6000,100.0
+via,UBS,Sem dado,6100,100.0
+via,UBS,Sem dado,6200,100.0
+via,UBS,Sem dado,6300,100.0
+via,UBS,Sem dado,6400,100.0
+via,UBS,Sem dado,6500,100.0
+via,UBS,Sem dado,6600,100.0
+via,UBS,Sem dado,6700,100.0
+via,UBS,Sem dado,6800,100.0
+via,UBS,Sem dado,6900,100.0
+via,UBS,Sem dado,7000,100.0
+via,UBS,Sem dado,7100,100.0
+via,UBS,Sem dado,7200,100.0
+via,UBS,Sem dado,7300,100.0
+via,UBS,Sem dado,7400,100.0
+via,UBS,Sem dado,7500,100.0
+via,UBS,Sem dado,7600,100.0
+via,UBS,Sem dado,7700,100.0
+via,UBS,Sem dado,7800,100.0
+via,UBS,Sem dado,7900,100.0
+via,UBS,Sem dado,8000,100.0
+via,UBS,Sem dado,8100,100.0
+via,UBS,Sem dado,8200,100.0
+via,UBS,Sem dado,8300,100.0
+via,UBS,Sem dado,8400,100.0
+via,UBS,Sem dado,8500,100.0
+via,UBS,Sem dado,8600,100.0
+via,UBS,Sem dado,8700,100.0
+via,UBS,Sem dado,8800,100.0
+via,UBS,Sem dado,8900,100.0
+via,UBS,Sem dado,9000,100.0
+via,UBS,Sem dado,9100,100.0
+via,UBS,Sem dado,9200,100.0
+via,UBS,Sem dado,9300,100.0
+via,UBS,Sem dado,9400,100.0
+via,UBS,Sem dado,9500,100.0
+via,UBS,Sem dado,9600,100.0
+via,UBS,Sem dado,9700,100.0
+via,UBS,Sem dado,9800,100.0
+via,UBS,Sem dado,9900,100.0
+via,UBS,Sem dado,10000,100.0
+via,UBS,Sem dado,10100,100.0
+via,UBS,Sem dado,10200,100.0
+via,UBS,Sem dado,10300,100.0
+via,UBS,Sem dado,10400,100.0
+via,UBS,Sem dado,10500,100.0
+via,UBS,Sem dado,10600,100.0
+via,UBS,Sem dado,10700,100.0
+via,UBS,Sem dado,10800,100.0
+via,UBS,Sem dado,10900,100.0
+via,UBS,Sem dado,11000,100.0
+via,UBS,Sem dado,11100,100.0
+via,UBS,Sem dado,11200,100.0
+via,UBS,Sem dado,11300,100.0
+via,UBS,Sem dado,11400,100.0
+via,UBS,Sem dado,11500,100.0
+via,UBS,Sem dado,11600,100.0
+via,UPA,Todas,0,0.0
+via,UPA,Todas,100,0.06
+via,UPA,Todas,200,0.13
+via,UPA,Todas,300,0.37
+via,UPA,Todas,400,0.74
+via,UPA,Todas,500,1.44
+via,UPA,Todas,600,2.14
+via,UPA,Todas,700,3.11
+via,UPA,Todas,800,4.0
+via,UPA,Todas,900,5.03
+via,UPA,Todas,1000,6.07
+via,UPA,Todas,1100,7.05
+via,UPA,Todas,1200,8.56
+via,UPA,Todas,1300,9.77
+via,UPA,Todas,1400,11.05
+via,UPA,Todas,1500,12.58
+via,UPA,Todas,1600,14.46
+via,UPA,Todas,1700,16.44
+via,UPA,Todas,1800,17.85
+via,UPA,Todas,1900,19.91
+via,UPA,Todas,2000,21.75
+via,UPA,Todas,2100,23.92
+via,UPA,Todas,2200,26.32
+via,UPA,Todas,2300,28.56
+via,UPA,Todas,2400,30.8
+via,UPA,Todas,2500,33.01
+via,UPA,Todas,2600,35.34
+via,UPA,Todas,2700,37.7
+via,UPA,Todas,2800,40.06
+via,UPA,Todas,2900,42.92
+via,UPA,Todas,3000,44.88
+via,UPA,Todas,3100,46.97
+via,UPA,Todas,3200,48.99
+via,UPA,Todas,3300,50.93
+via,UPA,Todas,3400,52.74
+via,UPA,Todas,3500,54.58
+via,UPA,Todas,3600,56.19
+via,UPA,Todas,3700,57.99
+via,UPA,Todas,3800,59.67
+via,UPA,Todas,3900,61.44
+via,UPA,Todas,4000,62.87
+via,UPA,Todas,4100,64.28
+via,UPA,Todas,4200,65.68
+via,UPA,Todas,4300,67.23
+via,UPA,Todas,4400,68.56
+via,UPA,Todas,4500,70.0
+via,UPA,Todas,4600,71.38
+via,UPA,Todas,4700,72.78
+via,UPA,Todas,4800,74.23
+via,UPA,Todas,4900,75.65
+via,UPA,Todas,5000,76.93
+via,UPA,Todas,5100,78.47
+via,UPA,Todas,5200,79.79
+via,UPA,Todas,5300,81.32
+via,UPA,Todas,5400,82.79
+via,UPA,Todas,5500,84.2
+via,UPA,Todas,5600,85.48
+via,UPA,Todas,5700,86.8
+via,UPA,Todas,5800,87.96
+via,UPA,Todas,5900,89.23
+via,UPA,Todas,6000,90.16
+via,UPA,Todas,6100,90.87
+via,UPA,Todas,6200,91.78
+via,UPA,Todas,6300,92.52
+via,UPA,Todas,6400,93.17
+via,UPA,Todas,6500,93.87
+via,UPA,Todas,6600,94.59
+via,UPA,Todas,6700,95.12
+via,UPA,Todas,6800,95.81
+via,UPA,Todas,6900,96.35
+via,UPA,Todas,7000,97.03
+via,UPA,Todas,7100,97.41
+via,UPA,Todas,7200,97.89
+via,UPA,Todas,7300,98.45
+via,UPA,Todas,7400,98.67
+via,UPA,Todas,7500,99.19
+via,UPA,Todas,7600,99.5
+via,UPA,Todas,7700,99.76
+via,UPA,Todas,7800,99.85
+via,UPA,Todas,7900,99.86
+via,UPA,Todas,8000,99.9
+via,UPA,Todas,8100,99.9
+via,UPA,Todas,8200,99.91
+via,UPA,Todas,8300,99.94
+via,UPA,Todas,8400,99.94
+via,UPA,Todas,8500,99.94
+via,UPA,Todas,8600,99.94
+via,UPA,Todas,8700,99.96
+via,UPA,Todas,8800,99.97
+via,UPA,Todas,8900,99.97
+via,UPA,Todas,9000,99.98
+via,UPA,Todas,9100,99.98
+via,UPA,Todas,9200,99.98
+via,UPA,Todas,9300,99.98
+via,UPA,Todas,9400,99.98
+via,UPA,Todas,9500,99.98
+via,UPA,Todas,9600,99.98
+via,UPA,Todas,9700,99.99
+via,UPA,Todas,9800,99.99
+via,UPA,Todas,9900,99.99
+via,UPA,Todas,10000,99.99
+via,UPA,Todas,10100,99.99
+via,UPA,Todas,10200,99.99
+via,UPA,Todas,10300,99.99
+via,UPA,Todas,10400,99.99
+via,UPA,Todas,10500,99.99
+via,UPA,Todas,10600,99.99
+via,UPA,Todas,10700,99.99
+via,UPA,Todas,10800,99.99
+via,UPA,Todas,10900,99.99
+via,UPA,Todas,11000,99.99
+via,UPA,Todas,11100,99.99
+via,UPA,Todas,11200,99.99
+via,UPA,Todas,11300,99.99
+via,UPA,Todas,11400,99.99
+via,UPA,Todas,11500,99.99
+via,UPA,Todas,11600,100.0
+via,UPA,Até 2 SM,0,0.0
+via,UPA,Até 2 SM,100,0.09
+via,UPA,Até 2 SM,200,0.13
+via,UPA,Até 2 SM,300,0.5
+via,UPA,Até 2 SM,400,1.06
+via,UPA,Até 2 SM,500,2.08
+via,UPA,Até 2 SM,600,3.03
+via,UPA,Até 2 SM,700,4.4
+via,UPA,Até 2 SM,800,5.4
+via,UPA,Até 2 SM,900,6.59
+via,UPA,Até 2 SM,1000,7.63
+via,UPA,Até 2 SM,1100,8.64
+via,UPA,Até 2 SM,1200,10.52
+via,UPA,Até 2 SM,1300,12.18
+via,UPA,Até 2 SM,1400,13.72
+via,UPA,Até 2 SM,1500,15.85
+via,UPA,Até 2 SM,1600,18.21
+via,UPA,Até 2 SM,1700,20.68
+via,UPA,Até 2 SM,1800,22.48
+via,UPA,Até 2 SM,1900,25.04
+via,UPA,Até 2 SM,2000,27.44
+via,UPA,Até 2 SM,2100,29.87
+via,UPA,Até 2 SM,2200,32.65
+via,UPA,Até 2 SM,2300,35.29
+via,UPA,Até 2 SM,2400,37.83
+via,UPA,Até 2 SM,2500,40.22
+via,UPA,Até 2 SM,2600,42.43
+via,UPA,Até 2 SM,2700,44.97
+via,UPA,Até 2 SM,2800,47.54
+via,UPA,Até 2 SM,2900,50.59
+via,UPA,Até 2 SM,3000,52.42
+via,UPA,Até 2 SM,3100,54.51
+via,UPA,Até 2 SM,3200,56.3
+via,UPA,Até 2 SM,3300,58.24
+via,UPA,Até 2 SM,3400,59.96
+via,UPA,Até 2 SM,3500,61.58
+via,UPA,Até 2 SM,3600,63.19
+via,UPA,Até 2 SM,3700,65.13
+via,UPA,Até 2 SM,3800,66.64
+via,UPA,Até 2 SM,3900,68.29
+via,UPA,Até 2 SM,4000,69.66
+via,UPA,Até 2 SM,4100,71.11
+via,UPA,Até 2 SM,4200,72.51
+via,UPA,Até 2 SM,4300,73.95
+via,UPA,Até 2 SM,4400,75.07
+via,UPA,Até 2 SM,4500,76.56
+via,UPA,Até 2 SM,4600,77.95
+via,UPA,Até 2 SM,4700,79.38
+via,UPA,Até 2 SM,4800,80.63
+via,UPA,Até 2 SM,4900,82.3
+via,UPA,Até 2 SM,5000,83.61
+via,UPA,Até 2 SM,5100,84.88
+via,UPA,Até 2 SM,5200,86.04
+via,UPA,Até 2 SM,5300,87.27
+via,UPA,Até 2 SM,5400,88.63
+via,UPA,Até 2 SM,5500,89.78
+via,UPA,Até 2 SM,5600,90.87
+via,UPA,Até 2 SM,5700,92.04
+via,UPA,Até 2 SM,5800,92.94
+via,UPA,Até 2 SM,5900,93.96
+via,UPA,Até 2 SM,6000,94.93
+via,UPA,Até 2 SM,6100,95.38
+via,UPA,Até 2 SM,6200,96.04
+via,UPA,Até 2 SM,6300,96.55
+via,UPA,Até 2 SM,6400,96.89
+via,UPA,Até 2 SM,6500,97.28
+via,UPA,Até 2 SM,6600,97.66
+via,UPA,Até 2 SM,6700,97.85
+via,UPA,Até 2 SM,6800,98.31
+via,UPA,Até 2 SM,6900,98.58
+via,UPA,Até 2 SM,7000,98.9
+via,UPA,Até 2 SM,7100,99.11
+via,UPA,Até 2 SM,7200,99.19
+via,UPA,Até 2 SM,7300,99.39
+via,UPA,Até 2 SM,7400,99.43
+via,UPA,Até 2 SM,7500,99.62
+via,UPA,Até 2 SM,7600,99.7
+via,UPA,Até 2 SM,7700,99.76
+via,UPA,Até 2 SM,7800,99.8
+via,UPA,Até 2 SM,7900,99.81
+via,UPA,Até 2 SM,8000,99.85
+via,UPA,Até 2 SM,8100,99.85
+via,UPA,Até 2 SM,8200,99.86
+via,UPA,Até 2 SM,8300,99.91
+via,UPA,Até 2 SM,8400,99.91
+via,UPA,Até 2 SM,8500,99.91
+via,UPA,Até 2 SM,8600,99.91
+via,UPA,Até 2 SM,8700,99.95
+via,UPA,Até 2 SM,8800,99.96
+via,UPA,Até 2 SM,8900,99.96
+via,UPA,Até 2 SM,9000,99.98
+via,UPA,Até 2 SM,9100,99.98
+via,UPA,Até 2 SM,9200,99.98
+via,UPA,Até 2 SM,9300,99.98
+via,UPA,Até 2 SM,9400,99.98
+via,UPA,Até 2 SM,9500,99.98
+via,UPA,Até 2 SM,9600,99.98
+via,UPA,Até 2 SM,9700,99.99
+via,UPA,Até 2 SM,9800,99.99
+via,UPA,Até 2 SM,9900,99.99
+via,UPA,Até 2 SM,10000,99.99
+via,UPA,Até 2 SM,10100,99.99
+via,UPA,Até 2 SM,10200,99.99
+via,UPA,Até 2 SM,10300,99.99
+via,UPA,Até 2 SM,10400,99.99
+via,UPA,Até 2 SM,10500,99.99
+via,UPA,Até 2 SM,10600,99.99
+via,UPA,Até 2 SM,10700,99.99
+via,UPA,Até 2 SM,10800,99.99
+via,UPA,Até 2 SM,10900,99.99
+via,UPA,Até 2 SM,11000,99.99
+via,UPA,Até 2 SM,11100,99.99
+via,UPA,Até 2 SM,11200,99.99
+via,UPA,Até 2 SM,11300,99.99
+via,UPA,Até 2 SM,11400,99.99
+via,UPA,Até 2 SM,11500,99.99
+via,UPA,Até 2 SM,11600,100.0
+via,UPA,De 2 a 5 SM,0,0.0
+via,UPA,De 2 a 5 SM,100,0.0
+via,UPA,De 2 a 5 SM,200,0.18
+via,UPA,De 2 a 5 SM,300,0.18
+via,UPA,De 2 a 5 SM,400,0.18
+via,UPA,De 2 a 5 SM,500,0.29
+via,UPA,De 2 a 5 SM,600,0.61
+via,UPA,De 2 a 5 SM,700,0.91
+via,UPA,De 2 a 5 SM,800,1.92
+via,UPA,De 2 a 5 SM,900,2.81
+via,UPA,De 2 a 5 SM,1000,4.38
+via,UPA,De 2 a 5 SM,1100,5.78
+via,UPA,De 2 a 5 SM,1200,6.85
+via,UPA,De 2 a 5 SM,1300,7.24
+via,UPA,De 2 a 5 SM,1400,8.27
+via,UPA,De 2 a 5 SM,1500,8.86
+via,UPA,De 2 a 5 SM,1600,10.15
+via,UPA,De 2 a 5 SM,1700,11.46
+via,UPA,De 2 a 5 SM,1800,12.18
+via,UPA,De 2 a 5 SM,1900,13.51
+via,UPA,De 2 a 5 SM,2000,14.38
+via,UPA,De 2 a 5 SM,2100,16.17
+via,UPA,De 2 a 5 SM,2200,18.31
+via,UPA,De 2 a 5 SM,2300,20.09
+via,UPA,De 2 a 5 SM,2400,21.91
+via,UPA,De 2 a 5 SM,2500,23.85
+via,UPA,De 2 a 5 SM,2600,26.12
+via,UPA,De 2 a 5 SM,2700,28.59
+via,UPA,De 2 a 5 SM,2800,30.68
+via,UPA,De 2 a 5 SM,2900,33.73
+via,UPA,De 2 a 5 SM,3000,35.98
+via,UPA,De 2 a 5 SM,3100,38.44
+via,UPA,De 2 a 5 SM,3200,41.68
+via,UPA,De 2 a 5 SM,3300,43.54
+via,UPA,De 2 a 5 SM,3400,45.66
+via,UPA,De 2 a 5 SM,3500,48.09
+via,UPA,De 2 a 5 SM,3600,49.32
+via,UPA,De 2 a 5 SM,3700,51.64
+via,UPA,De 2 a 5 SM,3800,54.17
+via,UPA,De 2 a 5 SM,3900,56.6
+via,UPA,De 2 a 5 SM,4000,58.59
+via,UPA,De 2 a 5 SM,4100,60.05
+via,UPA,De 2 a 5 SM,4200,61.89
+via,UPA,De 2 a 5 SM,4300,63.76
+via,UPA,De 2 a 5 SM,4400,65.65
+via,UPA,De 2 a 5 SM,4500,67.33
+via,UPA,De 2 a 5 SM,4600,68.93
+via,UPA,De 2 a 5 SM,4700,70.17
+via,UPA,De 2 a 5 SM,4800,71.69
+via,UPA,De 2 a 5 SM,4900,72.37
+via,UPA,De 2 a 5 SM,5000,73.29
+via,UPA,De 2 a 5 SM,5100,74.87
+via,UPA,De 2 a 5 SM,5200,76.38
+via,UPA,De 2 a 5 SM,5300,78.35
+via,UPA,De 2 a 5 SM,5400,79.94
+via,UPA,De 2 a 5 SM,5500,82.0
+via,UPA,De 2 a 5 SM,5600,83.12
+via,UPA,De 2 a 5 SM,5700,84.64
+via,UPA,De 2 a 5 SM,5800,86.22
+via,UPA,De 2 a 5 SM,5900,87.94
+via,UPA,De 2 a 5 SM,6000,88.68
+via,UPA,De 2 a 5 SM,6100,89.31
+via,UPA,De 2 a 5 SM,6200,90.37
+via,UPA,De 2 a 5 SM,6300,91.77
+via,UPA,De 2 a 5 SM,6400,92.74
+via,UPA,De 2 a 5 SM,6500,93.75
+via,UPA,De 2 a 5 SM,6600,94.73
+via,UPA,De 2 a 5 SM,6700,95.35
+via,UPA,De 2 a 5 SM,6800,96.02
+via,UPA,De 2 a 5 SM,6900,96.16
+via,UPA,De 2 a 5 SM,7000,96.84
+via,UPA,De 2 a 5 SM,7100,96.98
+via,UPA,De 2 a 5 SM,7200,97.07
+via,UPA,De 2 a 5 SM,7300,98.15
+via,UPA,De 2 a 5 SM,7400,98.2
+via,UPA,De 2 a 5 SM,7500,98.73
+via,UPA,De 2 a 5 SM,7600,99.26
+via,UPA,De 2 a 5 SM,7700,99.63
+via,UPA,De 2 a 5 SM,7800,99.93
+via,UPA,De 2 a 5 SM,7900,99.93
+via,UPA,De 2 a 5 SM,8000,99.99
+via,UPA,De 2 a 5 SM,8100,99.99
+via,UPA,De 2 a 5 SM,8200,99.99
+via,UPA,De 2 a 5 SM,8300,99.99
+via,UPA,De 2 a 5 SM,8400,99.99
+via,UPA,De 2 a 5 SM,8500,99.99
+via,UPA,De 2 a 5 SM,8600,99.99
+via,UPA,De 2 a 5 SM,8700,99.99
+via,UPA,De 2 a 5 SM,8800,99.99
+via,UPA,De 2 a 5 SM,8900,99.99
+via,UPA,De 2 a 5 SM,9000,99.99
+via,UPA,De 2 a 5 SM,9100,99.99
+via,UPA,De 2 a 5 SM,9200,99.99
+via,UPA,De 2 a 5 SM,9300,99.99
+via,UPA,De 2 a 5 SM,9400,99.99
+via,UPA,De 2 a 5 SM,9500,99.99
+via,UPA,De 2 a 5 SM,9600,99.99
+via,UPA,De 2 a 5 SM,9700,99.99
+via,UPA,De 2 a 5 SM,9800,99.99
+via,UPA,De 2 a 5 SM,9900,99.99
+via,UPA,De 2 a 5 SM,10000,99.99
+via,UPA,De 2 a 5 SM,10100,99.99
+via,UPA,De 2 a 5 SM,10200,99.99
+via,UPA,De 2 a 5 SM,10300,99.99
+via,UPA,De 2 a 5 SM,10400,99.99
+via,UPA,De 2 a 5 SM,10500,100.0
+via,UPA,De 2 a 5 SM,10600,100.0
+via,UPA,De 2 a 5 SM,10700,100.0
+via,UPA,De 2 a 5 SM,10800,100.0
+via,UPA,De 2 a 5 SM,10900,100.0
+via,UPA,De 2 a 5 SM,11000,100.0
+via,UPA,De 2 a 5 SM,11100,100.0
+via,UPA,De 2 a 5 SM,11200,100.0
+via,UPA,De 2 a 5 SM,11300,100.0
+via,UPA,De 2 a 5 SM,11400,100.0
+via,UPA,De 2 a 5 SM,11500,100.0
+via,UPA,De 2 a 5 SM,11600,100.0
+via,UPA,Mais de 5 SM,0,0.0
+via,UPA,Mais de 5 SM,100,0.0
+via,UPA,Mais de 5 SM,200,0.0
+via,UPA,Mais de 5 SM,300,0.0
+via,UPA,Mais de 5 SM,400,0.0
+via,UPA,Mais de 5 SM,500,0.0
+via,UPA,Mais de 5 SM,600,0.0
+via,UPA,Mais de 5 SM,700,0.0
+via,UPA,Mais de 5 SM,800,0.0
+via,UPA,Mais de 5 SM,900,0.39
+via,UPA,Mais de 5 SM,1000,0.39
+via,UPA,Mais de 5 SM,1100,0.39
+via,UPA,Mais de 5 SM,1200,0.64
+via,UPA,Mais de 5 SM,1300,0.86
+via,UPA,Mais de 5 SM,1400,1.07
+via,UPA,Mais de 5 SM,1500,1.07
+via,UPA,Mais de 5 SM,1600,1.28
+via,UPA,Mais de 5 SM,1700,1.77
+via,UPA,Mais de 5 SM,1800,2.29
+via,UPA,Mais de 5 SM,1900,2.94
+via,UPA,Mais de 5 SM,2000,3.43
+via,UPA,Mais de 5 SM,2100,4.84
+via,UPA,Mais de 5 SM,2200,5.51
+via,UPA,Mais de 5 SM,2300,6.34
+via,UPA,Mais de 5 SM,2400,7.7
+via,UPA,Mais de 5 SM,2500,9.35
+via,UPA,Mais de 5 SM,2600,12.55
+via,UPA,Mais de 5 SM,2700,13.62
+via,UPA,Mais de 5 SM,2800,15.32
+via,UPA,Mais de 5 SM,2900,16.69
+via,UPA,Mais de 5 SM,3000,18.79
+via,UPA,Mais de 5 SM,3100,20.2
+via,UPA,Mais de 5 SM,3200,21.15
+via,UPA,Mais de 5 SM,3300,23.19
+via,UPA,Mais de 5 SM,3400,24.96
+via,UPA,Mais de 5 SM,3500,26.84
+via,UPA,Mais de 5 SM,3600,29.22
+via,UPA,Mais de 5 SM,3700,29.22
+via,UPA,Mais de 5 SM,3800,30.16
+via,UPA,Mais de 5 SM,3900,31.34
+via,UPA,Mais de 5 SM,4000,31.96
+via,UPA,Mais de 5 SM,4100,33.12
+via,UPA,Mais de 5 SM,4200,33.63
+via,UPA,Mais de 5 SM,4300,35.12
+via,UPA,Mais de 5 SM,4400,36.57
+via,UPA,Mais de 5 SM,4500,37.24
+via,UPA,Mais de 5 SM,4600,38.18
+via,UPA,Mais de 5 SM,4700,39.72
+via,UPA,Mais de 5 SM,4800,42.17
+via,UPA,Mais de 5 SM,4900,43.6
+via,UPA,Mais de 5 SM,5000,45.44
+via,UPA,Mais de 5 SM,5100,48.47
+via,UPA,Mais de 5 SM,5200,50.33
+via,UPA,Mais de 5 SM,5300,52.68
+via,UPA,Mais de 5 SM,5400,54.61
+via,UPA,Mais de 5 SM,5500,56.17
+via,UPA,Mais de 5 SM,5600,58.86
+via,UPA,Mais de 5 SM,5700,60.73
+via,UPA,Mais de 5 SM,5800,62.49
+via,UPA,Mais de 5 SM,5900,64.36
+via,UPA,Mais de 5 SM,6000,65.41
+via,UPA,Mais de 5 SM,6100,67.8
+via,UPA,Mais de 5 SM,6200,69.92
+via,UPA,Mais de 5 SM,6300,70.64
+via,UPA,Mais de 5 SM,6400,72.51
+via,UPA,Mais de 5 SM,6500,74.38
+via,UPA,Mais de 5 SM,6600,76.52
+via,UPA,Mais de 5 SM,6700,78.81
+via,UPA,Mais de 5 SM,6800,80.85
+via,UPA,Mais de 5 SM,6900,83.75
+via,UPA,Mais de 5 SM,7000,86.58
+via,UPA,Mais de 5 SM,7100,88.42
+via,UPA,Mais de 5 SM,7200,91.93
+via,UPA,Mais de 5 SM,7300,93.62
+via,UPA,Mais de 5 SM,7400,95.17
+via,UPA,Mais de 5 SM,7500,97.63
+via,UPA,Mais de 5 SM,7600,98.82
+via,UPA,Mais de 5 SM,7700,100.0
+via,UPA,Mais de 5 SM,7800,100.0
+via,UPA,Mais de 5 SM,7900,100.0
+via,UPA,Mais de 5 SM,8000,100.0
+via,UPA,Mais de 5 SM,8100,100.0
+via,UPA,Mais de 5 SM,8200,100.0
+via,UPA,Mais de 5 SM,8300,100.0
+via,UPA,Mais de 5 SM,8400,100.0
+via,UPA,Mais de 5 SM,8500,100.0
+via,UPA,Mais de 5 SM,8600,100.0
+via,UPA,Mais de 5 SM,8700,100.0
+via,UPA,Mais de 5 SM,8800,100.0
+via,UPA,Mais de 5 SM,8900,100.0
+via,UPA,Mais de 5 SM,9000,100.0
+via,UPA,Mais de 5 SM,9100,100.0
+via,UPA,Mais de 5 SM,9200,100.0
+via,UPA,Mais de 5 SM,9300,100.0
+via,UPA,Mais de 5 SM,9400,100.0
+via,UPA,Mais de 5 SM,9500,100.0
+via,UPA,Mais de 5 SM,9600,100.0
+via,UPA,Mais de 5 SM,9700,100.0
+via,UPA,Mais de 5 SM,9800,100.0
+via,UPA,Mais de 5 SM,9900,100.0
+via,UPA,Mais de 5 SM,10000,100.0
+via,UPA,Mais de 5 SM,10100,100.0
+via,UPA,Mais de 5 SM,10200,100.0
+via,UPA,Mais de 5 SM,10300,100.0
+via,UPA,Mais de 5 SM,10400,100.0
+via,UPA,Mais de 5 SM,10500,100.0
+via,UPA,Mais de 5 SM,10600,100.0
+via,UPA,Mais de 5 SM,10700,100.0
+via,UPA,Mais de 5 SM,10800,100.0
+via,UPA,Mais de 5 SM,10900,100.0
+via,UPA,Mais de 5 SM,11000,100.0
+via,UPA,Mais de 5 SM,11100,100.0
+via,UPA,Mais de 5 SM,11200,100.0
+via,UPA,Mais de 5 SM,11300,100.0
+via,UPA,Mais de 5 SM,11400,100.0
+via,UPA,Mais de 5 SM,11500,100.0
+via,UPA,Mais de 5 SM,11600,100.0
+via,UPA,Sem dado,0,0.0
+via,UPA,Sem dado,100,0.0
+via,UPA,Sem dado,200,0.0
+via,UPA,Sem dado,300,0.0
+via,UPA,Sem dado,400,0.0
+via,UPA,Sem dado,500,0.0
+via,UPA,Sem dado,600,0.0
+via,UPA,Sem dado,700,0.0
+via,UPA,Sem dado,800,9.29
+via,UPA,Sem dado,900,9.29
+via,UPA,Sem dado,1000,9.29
+via,UPA,Sem dado,1100,9.29
+via,UPA,Sem dado,1200,10.38
+via,UPA,Sem dado,1300,10.38
+via,UPA,Sem dado,1400,10.38
+via,UPA,Sem dado,1500,10.38
+via,UPA,Sem dado,1600,10.38
+via,UPA,Sem dado,1700,10.38
+via,UPA,Sem dado,1800,10.38
+via,UPA,Sem dado,1900,13.11
+via,UPA,Sem dado,2000,15.85
+via,UPA,Sem dado,2100,15.85
+via,UPA,Sem dado,2200,23.5
+via,UPA,Sem dado,2300,23.5
+via,UPA,Sem dado,2400,23.5
+via,UPA,Sem dado,2500,27.87
+via,UPA,Sem dado,2600,37.16
+via,UPA,Sem dado,2700,48.63
+via,UPA,Sem dado,2800,48.63
+via,UPA,Sem dado,2900,48.63
+via,UPA,Sem dado,3000,50.27
+via,UPA,Sem dado,3100,50.27
+via,UPA,Sem dado,3200,50.27
+via,UPA,Sem dado,3300,50.27
+via,UPA,Sem dado,3400,50.27
+via,UPA,Sem dado,3500,54.64
+via,UPA,Sem dado,3600,60.11
+via,UPA,Sem dado,3700,60.11
+via,UPA,Sem dado,3800,60.11
+via,UPA,Sem dado,3900,60.66
+via,UPA,Sem dado,4000,60.66
+via,UPA,Sem dado,4100,60.66
+via,UPA,Sem dado,4200,64.48
+via,UPA,Sem dado,4300,72.68
+via,UPA,Sem dado,4400,72.68
+via,UPA,Sem dado,4500,72.68
+via,UPA,Sem dado,4600,72.68
+via,UPA,Sem dado,4700,72.68
+via,UPA,Sem dado,4800,72.68
+via,UPA,Sem dado,4900,72.68
+via,UPA,Sem dado,5000,77.6
+via,UPA,Sem dado,5100,79.78
+via,UPA,Sem dado,5200,79.78
+via,UPA,Sem dado,5300,79.78
+via,UPA,Sem dado,5400,79.78
+via,UPA,Sem dado,5500,79.78
+via,UPA,Sem dado,5600,86.89
+via,UPA,Sem dado,5700,86.89
+via,UPA,Sem dado,5800,90.16
+via,UPA,Sem dado,5900,97.27
+via,UPA,Sem dado,6000,97.27
+via,UPA,Sem dado,6100,97.27
+via,UPA,Sem dado,6200,98.36
+via,UPA,Sem dado,6300,100.0
+via,UPA,Sem dado,6400,100.0
+via,UPA,Sem dado,6500,100.0
+via,UPA,Sem dado,6600,100.0
+via,UPA,Sem dado,6700,100.0
+via,UPA,Sem dado,6800,100.0
+via,UPA,Sem dado,6900,100.0
+via,UPA,Sem dado,7000,100.0
+via,UPA,Sem dado,7100,100.0
+via,UPA,Sem dado,7200,100.0
+via,UPA,Sem dado,7300,100.0
+via,UPA,Sem dado,7400,100.0
+via,UPA,Sem dado,7500,100.0
+via,UPA,Sem dado,7600,100.0
+via,UPA,Sem dado,7700,100.0
+via,UPA,Sem dado,7800,100.0
+via,UPA,Sem dado,7900,100.0
+via,UPA,Sem dado,8000,100.0
+via,UPA,Sem dado,8100,100.0
+via,UPA,Sem dado,8200,100.0
+via,UPA,Sem dado,8300,100.0
+via,UPA,Sem dado,8400,100.0
+via,UPA,Sem dado,8500,100.0
+via,UPA,Sem dado,8600,100.0
+via,UPA,Sem dado,8700,100.0
+via,UPA,Sem dado,8800,100.0
+via,UPA,Sem dado,8900,100.0
+via,UPA,Sem dado,9000,100.0
+via,UPA,Sem dado,9100,100.0
+via,UPA,Sem dado,9200,100.0
+via,UPA,Sem dado,9300,100.0
+via,UPA,Sem dado,9400,100.0
+via,UPA,Sem dado,9500,100.0
+via,UPA,Sem dado,9600,100.0
+via,UPA,Sem dado,9700,100.0
+via,UPA,Sem dado,9800,100.0
+via,UPA,Sem dado,9900,100.0
+via,UPA,Sem dado,10000,100.0
+via,UPA,Sem dado,10100,100.0
+via,UPA,Sem dado,10200,100.0
+via,UPA,Sem dado,10300,100.0
+via,UPA,Sem dado,10400,100.0
+via,UPA,Sem dado,10500,100.0
+via,UPA,Sem dado,10600,100.0
+via,UPA,Sem dado,10700,100.0
+via,UPA,Sem dado,10800,100.0
+via,UPA,Sem dado,10900,100.0
+via,UPA,Sem dado,11000,100.0
+via,UPA,Sem dado,11100,100.0
+via,UPA,Sem dado,11200,100.0
+via,UPA,Sem dado,11300,100.0
+via,UPA,Sem dado,11400,100.0
+via,UPA,Sem dado,11500,100.0
+via,UPA,Sem dado,11600,100.0
+via,Hospital,Todas,0,0.0
+via,Hospital,Todas,100,0.0
+via,Hospital,Todas,200,0.05
+via,Hospital,Todas,300,0.49
+via,Hospital,Todas,400,1.18
+via,Hospital,Todas,500,2.09
+via,Hospital,Todas,600,3.05
+via,Hospital,Todas,700,4.59
+via,Hospital,Todas,800,6.36
+via,Hospital,Todas,900,8.71
+via,Hospital,Todas,1000,11.4
+via,Hospital,Todas,1100,13.75
+via,Hospital,Todas,1200,17.39
+via,Hospital,Todas,1300,21.21
+via,Hospital,Todas,1400,24.75
+via,Hospital,Todas,1500,29.05
+via,Hospital,Todas,1600,32.87
+via,Hospital,Todas,1700,37.05
+via,Hospital,Todas,1800,40.71
+via,Hospital,Todas,1900,44.46
+via,Hospital,Todas,2000,48.22
+via,Hospital,Todas,2100,52.06
+via,Hospital,Todas,2200,55.32
+via,Hospital,Todas,2300,58.92
+via,Hospital,Todas,2400,61.68
+via,Hospital,Todas,2500,64.77
+via,Hospital,Todas,2600,67.65
+via,Hospital,Todas,2700,70.45
+via,Hospital,Todas,2800,72.46
+via,Hospital,Todas,2900,74.71
+via,Hospital,Todas,3000,76.79
+via,Hospital,Todas,3100,78.58
+via,Hospital,Todas,3200,80.11
+via,Hospital,Todas,3300,81.06
+via,Hospital,Todas,3400,82.21
+via,Hospital,Todas,3500,83.57
+via,Hospital,Todas,3600,84.95
+via,Hospital,Todas,3700,85.91
+via,Hospital,Todas,3800,87.05
+via,Hospital,Todas,3900,87.84
+via,Hospital,Todas,4000,88.78
+via,Hospital,Todas,4100,89.43
+via,Hospital,Todas,4200,90.37
+via,Hospital,Todas,4300,91.2
+via,Hospital,Todas,4400,91.77
+via,Hospital,Todas,4500,92.64
+via,Hospital,Todas,4600,93.19
+via,Hospital,Todas,4700,93.79
+via,Hospital,Todas,4800,94.22
+via,Hospital,Todas,4900,94.62
+via,Hospital,Todas,5000,94.99
+via,Hospital,Todas,5100,95.61
+via,Hospital,Todas,5200,95.84
+via,Hospital,Todas,5300,96.13
+via,Hospital,Todas,5400,96.39
+via,Hospital,Todas,5500,96.71
+via,Hospital,Todas,5600,96.94
+via,Hospital,Todas,5700,97.14
+via,Hospital,Todas,5800,97.29
+via,Hospital,Todas,5900,97.55
+via,Hospital,Todas,6000,97.73
+via,Hospital,Todas,6100,97.9
+via,Hospital,Todas,6200,98.02
+via,Hospital,Todas,6300,98.16
+via,Hospital,Todas,6400,98.33
+via,Hospital,Todas,6500,98.54
+via,Hospital,Todas,6600,98.64
+via,Hospital,Todas,6700,98.81
+via,Hospital,Todas,6800,98.91
+via,Hospital,Todas,6900,99.04
+via,Hospital,Todas,7000,99.14
+via,Hospital,Todas,7100,99.23
+via,Hospital,Todas,7200,99.29
+via,Hospital,Todas,7300,99.43
+via,Hospital,Todas,7400,99.51
+via,Hospital,Todas,7500,99.53
+via,Hospital,Todas,7600,99.57
+via,Hospital,Todas,7700,99.63
+via,Hospital,Todas,7800,99.66
+via,Hospital,Todas,7900,99.66
+via,Hospital,Todas,8000,99.7
+via,Hospital,Todas,8100,99.7
+via,Hospital,Todas,8200,99.73
+via,Hospital,Todas,8300,99.76
+via,Hospital,Todas,8400,99.76
+via,Hospital,Todas,8500,99.8
+via,Hospital,Todas,8600,99.83
+via,Hospital,Todas,8700,99.83
+via,Hospital,Todas,8800,99.83
+via,Hospital,Todas,8900,99.84
+via,Hospital,Todas,9000,99.84
+via,Hospital,Todas,9100,99.88
+via,Hospital,Todas,9200,99.9
+via,Hospital,Todas,9300,99.94
+via,Hospital,Todas,9400,99.95
+via,Hospital,Todas,9500,99.96
+via,Hospital,Todas,9600,99.97
+via,Hospital,Todas,9700,99.97
+via,Hospital,Todas,9800,100.0
+via,Hospital,Todas,9900,100.0
+via,Hospital,Todas,10000,100.0
+via,Hospital,Todas,10100,100.0
+via,Hospital,Todas,10200,100.0
+via,Hospital,Todas,10300,100.0
+via,Hospital,Todas,10400,100.0
+via,Hospital,Todas,10500,100.0
+via,Hospital,Todas,10600,100.0
+via,Hospital,Todas,10700,100.0
+via,Hospital,Todas,10800,100.0
+via,Hospital,Todas,10900,100.0
+via,Hospital,Todas,11000,100.0
+via,Hospital,Todas,11100,100.0
+via,Hospital,Todas,11200,100.0
+via,Hospital,Todas,11300,100.0
+via,Hospital,Todas,11400,100.0
+via,Hospital,Todas,11500,100.0
+via,Hospital,Todas,11600,100.0
+via,Hospital,Até 2 SM,0,0.0
+via,Hospital,Até 2 SM,100,0.0
+via,Hospital,Até 2 SM,200,0.03
+via,Hospital,Até 2 SM,300,0.29
+via,Hospital,Até 2 SM,400,0.7
+via,Hospital,Até 2 SM,500,1.38
+via,Hospital,Até 2 SM,600,1.93
+via,Hospital,Até 2 SM,700,3.02
+via,Hospital,Até 2 SM,800,4.46
+via,Hospital,Até 2 SM,900,6.14
+via,Hospital,Até 2 SM,1000,8.27
+via,Hospital,Até 2 SM,1100,10.18
+via,Hospital,Até 2 SM,1200,12.97
+via,Hospital,Até 2 SM,1300,16.27
+via,Hospital,Até 2 SM,1400,19.34
+via,Hospital,Até 2 SM,1500,22.7
+via,Hospital,Até 2 SM,1600,25.98
+via,Hospital,Até 2 SM,1700,30.05
+via,Hospital,Até 2 SM,1800,33.41
+via,Hospital,Até 2 SM,1900,36.73
+via,Hospital,Até 2 SM,2000,40.27
+via,Hospital,Até 2 SM,2100,43.62
+via,Hospital,Até 2 SM,2200,47.31
+via,Hospital,Até 2 SM,2300,51.03
+via,Hospital,Até 2 SM,2400,53.47
+via,Hospital,Até 2 SM,2500,56.5
+via,Hospital,Até 2 SM,2600,59.5
+via,Hospital,Até 2 SM,2700,62.93
+via,Hospital,Até 2 SM,2800,64.96
+via,Hospital,Até 2 SM,2900,67.41
+via,Hospital,Até 2 SM,3000,69.75
+via,Hospital,Até 2 SM,3100,71.81
+via,Hospital,Até 2 SM,3200,73.55
+via,Hospital,Até 2 SM,3300,74.72
+via,Hospital,Até 2 SM,3400,75.95
+via,Hospital,Até 2 SM,3500,77.53
+via,Hospital,Até 2 SM,3600,79.25
+via,Hospital,Até 2 SM,3700,80.28
+via,Hospital,Até 2 SM,3800,81.87
+via,Hospital,Até 2 SM,3900,83.02
+via,Hospital,Até 2 SM,4000,84.44
+via,Hospital,Até 2 SM,4100,85.32
+via,Hospital,Até 2 SM,4200,86.68
+via,Hospital,Até 2 SM,4300,87.86
+via,Hospital,Até 2 SM,4400,88.64
+via,Hospital,Até 2 SM,4500,89.71
+via,Hospital,Até 2 SM,4600,90.42
+via,Hospital,Até 2 SM,4700,91.27
+via,Hospital,Até 2 SM,4800,91.88
+via,Hospital,Até 2 SM,4900,92.42
+via,Hospital,Até 2 SM,5000,92.84
+via,Hospital,Até 2 SM,5100,93.73
+via,Hospital,Até 2 SM,5200,94.05
+via,Hospital,Até 2 SM,5300,94.44
+via,Hospital,Até 2 SM,5400,94.81
+via,Hospital,Até 2 SM,5500,95.29
+via,Hospital,Até 2 SM,5600,95.63
+via,Hospital,Até 2 SM,5700,95.93
+via,Hospital,Até 2 SM,5800,96.16
+via,Hospital,Até 2 SM,5900,96.49
+via,Hospital,Até 2 SM,6000,96.75
+via,Hospital,Até 2 SM,6100,96.97
+via,Hospital,Até 2 SM,6200,97.15
+via,Hospital,Até 2 SM,6300,97.37
+via,Hospital,Até 2 SM,6400,97.61
+via,Hospital,Até 2 SM,6500,97.92
+via,Hospital,Até 2 SM,6600,98.07
+via,Hospital,Até 2 SM,6700,98.31
+via,Hospital,Até 2 SM,6800,98.43
+via,Hospital,Até 2 SM,6900,98.62
+via,Hospital,Até 2 SM,7000,98.78
+via,Hospital,Até 2 SM,7100,98.91
+via,Hospital,Até 2 SM,7200,99.0
+via,Hospital,Até 2 SM,7300,99.22
+via,Hospital,Até 2 SM,7400,99.34
+via,Hospital,Até 2 SM,7500,99.37
+via,Hospital,Até 2 SM,7600,99.43
+via,Hospital,Até 2 SM,7700,99.52
+via,Hospital,Até 2 SM,7800,99.57
+via,Hospital,Até 2 SM,7900,99.57
+via,Hospital,Até 2 SM,8000,99.63
+via,Hospital,Até 2 SM,8100,99.63
+via,Hospital,Até 2 SM,8200,99.67
+via,Hospital,Até 2 SM,8300,99.72
+via,Hospital,Até 2 SM,8400,99.72
+via,Hospital,Até 2 SM,8500,99.77
+via,Hospital,Até 2 SM,8600,99.82
+via,Hospital,Até 2 SM,8700,99.82
+via,Hospital,Até 2 SM,8800,99.82
+via,Hospital,Até 2 SM,8900,99.84
+via,Hospital,Até 2 SM,9000,99.84
+via,Hospital,Até 2 SM,9100,99.89
+via,Hospital,Até 2 SM,9200,99.93
+via,Hospital,Até 2 SM,9300,99.93
+via,Hospital,Até 2 SM,9400,99.94
+via,Hospital,Até 2 SM,9500,99.95
+via,Hospital,Até 2 SM,9600,99.95
+via,Hospital,Até 2 SM,9700,99.95
+via,Hospital,Até 2 SM,9800,100.0
+via,Hospital,Até 2 SM,9900,100.0
+via,Hospital,Até 2 SM,10000,100.0
+via,Hospital,Até 2 SM,10100,100.0
+via,Hospital,Até 2 SM,10200,100.0
+via,Hospital,Até 2 SM,10300,100.0
+via,Hospital,Até 2 SM,10400,100.0
+via,Hospital,Até 2 SM,10500,100.0
+via,Hospital,Até 2 SM,10600,100.0
+via,Hospital,Até 2 SM,10700,100.0
+via,Hospital,Até 2 SM,10800,100.0
+via,Hospital,Até 2 SM,10900,100.0
+via,Hospital,Até 2 SM,11000,100.0
+via,Hospital,Até 2 SM,11100,100.0
+via,Hospital,Até 2 SM,11200,100.0
+via,Hospital,Até 2 SM,11300,100.0
+via,Hospital,Até 2 SM,11400,100.0
+via,Hospital,Até 2 SM,11500,100.0
+via,Hospital,Até 2 SM,11600,100.0
+via,Hospital,De 2 a 5 SM,0,0.0
+via,Hospital,De 2 a 5 SM,100,0.0
+via,Hospital,De 2 a 5 SM,200,0.14
+via,Hospital,De 2 a 5 SM,300,1.13
+via,Hospital,De 2 a 5 SM,400,2.34
+via,Hospital,De 2 a 5 SM,500,4.03
+via,Hospital,De 2 a 5 SM,600,5.45
+via,Hospital,De 2 a 5 SM,700,7.79
+via,Hospital,De 2 a 5 SM,800,9.54
+via,Hospital,De 2 a 5 SM,900,13.04
+via,Hospital,De 2 a 5 SM,1000,17.4
+via,Hospital,De 2 a 5 SM,1100,20.29
+via,Hospital,De 2 a 5 SM,1200,25.01
+via,Hospital,De 2 a 5 SM,1300,30.05
+via,Hospital,De 2 a 5 SM,1400,33.88
+via,Hospital,De 2 a 5 SM,1500,40.93
+via,Hospital,De 2 a 5 SM,1600,45.21
+via,Hospital,De 2 a 5 SM,1700,49.39
+via,Hospital,De 2 a 5 SM,1800,53.76
+via,Hospital,De 2 a 5 SM,1900,58.11
+via,Hospital,De 2 a 5 SM,2000,62.39
+via,Hospital,De 2 a 5 SM,2100,67.31
+via,Hospital,De 2 a 5 SM,2200,69.72
+via,Hospital,De 2 a 5 SM,2300,72.59
+via,Hospital,De 2 a 5 SM,2400,76.49
+via,Hospital,De 2 a 5 SM,2500,80.17
+via,Hospital,De 2 a 5 SM,2600,83.13
+via,Hospital,De 2 a 5 SM,2700,84.94
+via,Hospital,De 2 a 5 SM,2800,86.27
+via,Hospital,De 2 a 5 SM,2900,87.85
+via,Hospital,De 2 a 5 SM,3000,89.06
+via,Hospital,De 2 a 5 SM,3100,90.21
+via,Hospital,De 2 a 5 SM,3200,91.37
+via,Hospital,De 2 a 5 SM,3300,91.9
+via,Hospital,De 2 a 5 SM,3400,92.77
+via,Hospital,De 2 a 5 SM,3500,93.62
+via,Hospital,De 2 a 5 SM,3600,94.36
+via,Hospital,De 2 a 5 SM,3700,95.38
+via,Hospital,De 2 a 5 SM,3800,95.78
+via,Hospital,De 2 a 5 SM,3900,95.94
+via,Hospital,De 2 a 5 SM,4000,95.94
+via,Hospital,De 2 a 5 SM,4100,96.23
+via,Hospital,De 2 a 5 SM,4200,96.42
+via,Hospital,De 2 a 5 SM,4300,96.63
+via,Hospital,De 2 a 5 SM,4400,96.89
+via,Hospital,De 2 a 5 SM,4500,97.53
+via,Hospital,De 2 a 5 SM,4600,97.89
+via,Hospital,De 2 a 5 SM,4700,98.05
+via,Hospital,De 2 a 5 SM,4800,98.14
+via,Hospital,De 2 a 5 SM,4900,98.35
+via,Hospital,De 2 a 5 SM,5000,98.77
+via,Hospital,De 2 a 5 SM,5100,98.89
+via,Hospital,De 2 a 5 SM,5200,98.99
+via,Hospital,De 2 a 5 SM,5300,99.13
+via,Hospital,De 2 a 5 SM,5400,99.19
+via,Hospital,De 2 a 5 SM,5500,99.19
+via,Hospital,De 2 a 5 SM,5600,99.19
+via,Hospital,De 2 a 5 SM,5700,99.24
+via,Hospital,De 2 a 5 SM,5800,99.24
+via,Hospital,De 2 a 5 SM,5900,99.43
+via,Hospital,De 2 a 5 SM,6000,99.43
+via,Hospital,De 2 a 5 SM,6100,99.57
+via,Hospital,De 2 a 5 SM,6200,99.57
+via,Hospital,De 2 a 5 SM,6300,99.57
+via,Hospital,De 2 a 5 SM,6400,99.57
+via,Hospital,De 2 a 5 SM,6500,99.64
+via,Hospital,De 2 a 5 SM,6600,99.64
+via,Hospital,De 2 a 5 SM,6700,99.64
+via,Hospital,De 2 a 5 SM,6800,99.77
+via,Hospital,De 2 a 5 SM,6900,99.77
+via,Hospital,De 2 a 5 SM,7000,99.77
+via,Hospital,De 2 a 5 SM,7100,99.77
+via,Hospital,De 2 a 5 SM,7200,99.77
+via,Hospital,De 2 a 5 SM,7300,99.77
+via,Hospital,De 2 a 5 SM,7400,99.77
+via,Hospital,De 2 a 5 SM,7500,99.77
+via,Hospital,De 2 a 5 SM,7600,99.77
+via,Hospital,De 2 a 5 SM,7700,99.77
+via,Hospital,De 2 a 5 SM,7800,99.77
+via,Hospital,De 2 a 5 SM,7900,99.77
+via,Hospital,De 2 a 5 SM,8000,99.77
+via,Hospital,De 2 a 5 SM,8100,99.77
+via,Hospital,De 2 a 5 SM,8200,99.77
+via,Hospital,De 2 a 5 SM,8300,99.78
+via,Hospital,De 2 a 5 SM,8400,99.78
+via,Hospital,De 2 a 5 SM,8500,99.78
+via,Hospital,De 2 a 5 SM,8600,99.78
+via,Hospital,De 2 a 5 SM,8700,99.78
+via,Hospital,De 2 a 5 SM,8800,99.78
+via,Hospital,De 2 a 5 SM,8900,99.78
+via,Hospital,De 2 a 5 SM,9000,99.78
+via,Hospital,De 2 a 5 SM,9100,99.78
+via,Hospital,De 2 a 5 SM,9200,99.78
+via,Hospital,De 2 a 5 SM,9300,99.94
+via,Hospital,De 2 a 5 SM,9400,99.94
+via,Hospital,De 2 a 5 SM,9500,99.94
+via,Hospital,De 2 a 5 SM,9600,100.0
+via,Hospital,De 2 a 5 SM,9700,100.0
+via,Hospital,De 2 a 5 SM,9800,100.0
+via,Hospital,De 2 a 5 SM,9900,100.0
+via,Hospital,De 2 a 5 SM,10000,100.0
+via,Hospital,De 2 a 5 SM,10100,100.0
+via,Hospital,De 2 a 5 SM,10200,100.0
+via,Hospital,De 2 a 5 SM,10300,100.0
+via,Hospital,De 2 a 5 SM,10400,100.0
+via,Hospital,De 2 a 5 SM,10500,100.0
+via,Hospital,De 2 a 5 SM,10600,100.0
+via,Hospital,De 2 a 5 SM,10700,100.0
+via,Hospital,De 2 a 5 SM,10800,100.0
+via,Hospital,De 2 a 5 SM,10900,100.0
+via,Hospital,De 2 a 5 SM,11000,100.0
+via,Hospital,De 2 a 5 SM,11100,100.0
+via,Hospital,De 2 a 5 SM,11200,100.0
+via,Hospital,De 2 a 5 SM,11300,100.0
+via,Hospital,De 2 a 5 SM,11400,100.0
+via,Hospital,De 2 a 5 SM,11500,100.0
+via,Hospital,De 2 a 5 SM,11600,100.0
+via,Hospital,Mais de 5 SM,0,0.0
+via,Hospital,Mais de 5 SM,100,0.0
+via,Hospital,Mais de 5 SM,200,0.0
+via,Hospital,Mais de 5 SM,300,0.39
+via,Hospital,Mais de 5 SM,400,1.6
+via,Hospital,Mais de 5 SM,500,2.33
+via,Hospital,Mais de 5 SM,600,4.71
+via,Hospital,Mais de 5 SM,700,7.32
+via,Hospital,Mais de 5 SM,800,11.06
+via,Hospital,Mais de 5 SM,900,15.03
+via,Hospital,Mais de 5 SM,1000,17.65
+via,Hospital,Mais de 5 SM,1100,21.43
+via,Hospital,Mais de 5 SM,1200,27.88
+via,Hospital,Mais de 5 SM,1300,32.3
+via,Hospital,Mais de 5 SM,1400,37.94
+via,Hospital,Mais de 5 SM,1500,42.27
+via,Hospital,Mais de 5 SM,1600,48.34
+via,Hospital,Mais de 5 SM,1700,53.12
+via,Hospital,Mais de 5 SM,1800,57.13
+via,Hospital,Mais de 5 SM,1900,62.19
+via,Hospital,Mais de 5 SM,2000,66.17
+via,Hospital,Mais de 5 SM,2100,70.69
+via,Hospital,Mais de 5 SM,2200,73.19
+via,Hospital,Mais de 5 SM,2300,77.49
+via,Hospital,Mais de 5 SM,2400,79.84
+via,Hospital,Mais de 5 SM,2500,82.17
+via,Hospital,Mais de 5 SM,2600,84.13
+via,Hospital,Mais de 5 SM,2700,85.28
+via,Hospital,Mais de 5 SM,2800,88.53
+via,Hospital,Mais de 5 SM,2900,90.96
+via,Hospital,Mais de 5 SM,3000,93.23
+via,Hospital,Mais de 5 SM,3100,94.72
+via,Hospital,Mais de 5 SM,3200,95.81
+via,Hospital,Mais de 5 SM,3300,96.28
+via,Hospital,Mais de 5 SM,3400,97.58
+via,Hospital,Mais de 5 SM,3500,98.67
+via,Hospital,Mais de 5 SM,3600,99.37
+via,Hospital,Mais de 5 SM,3700,99.72
+via,Hospital,Mais de 5 SM,3800,99.72
+via,Hospital,Mais de 5 SM,3900,99.72
+via,Hospital,Mais de 5 SM,4000,99.72
+via,Hospital,Mais de 5 SM,4100,99.72
+via,Hospital,Mais de 5 SM,4200,99.72
+via,Hospital,Mais de 5 SM,4300,99.72
+via,Hospital,Mais de 5 SM,4400,99.72
+via,Hospital,Mais de 5 SM,4500,99.93
+via,Hospital,Mais de 5 SM,4600,99.93
+via,Hospital,Mais de 5 SM,4700,99.93
+via,Hospital,Mais de 5 SM,4800,99.93
+via,Hospital,Mais de 5 SM,4900,99.93
+via,Hospital,Mais de 5 SM,5000,99.93
+via,Hospital,Mais de 5 SM,5100,99.93
+via,Hospital,Mais de 5 SM,5200,99.93
+via,Hospital,Mais de 5 SM,5300,99.93
+via,Hospital,Mais de 5 SM,5400,99.99
+via,Hospital,Mais de 5 SM,5500,99.99
+via,Hospital,Mais de 5 SM,5600,99.99
+via,Hospital,Mais de 5 SM,5700,99.99
+via,Hospital,Mais de 5 SM,5800,99.99
+via,Hospital,Mais de 5 SM,5900,99.99
+via,Hospital,Mais de 5 SM,6000,99.99
+via,Hospital,Mais de 5 SM,6100,99.99
+via,Hospital,Mais de 5 SM,6200,99.99
+via,Hospital,Mais de 5 SM,6300,99.99
+via,Hospital,Mais de 5 SM,6400,100.0
+via,Hospital,Mais de 5 SM,6500,100.0
+via,Hospital,Mais de 5 SM,6600,100.0
+via,Hospital,Mais de 5 SM,6700,100.0
+via,Hospital,Mais de 5 SM,6800,100.0
+via,Hospital,Mais de 5 SM,6900,100.0
+via,Hospital,Mais de 5 SM,7000,100.0
+via,Hospital,Mais de 5 SM,7100,100.0
+via,Hospital,Mais de 5 SM,7200,100.0
+via,Hospital,Mais de 5 SM,7300,100.0
+via,Hospital,Mais de 5 SM,7400,100.0
+via,Hospital,Mais de 5 SM,7500,100.0
+via,Hospital,Mais de 5 SM,7600,100.0
+via,Hospital,Mais de 5 SM,7700,100.0
+via,Hospital,Mais de 5 SM,7800,100.0
+via,Hospital,Mais de 5 SM,7900,100.0
+via,Hospital,Mais de 5 SM,8000,100.0
+via,Hospital,Mais de 5 SM,8100,100.0
+via,Hospital,Mais de 5 SM,8200,100.0
+via,Hospital,Mais de 5 SM,8300,100.0
+via,Hospital,Mais de 5 SM,8400,100.0
+via,Hospital,Mais de 5 SM,8500,100.0
+via,Hospital,Mais de 5 SM,8600,100.0
+via,Hospital,Mais de 5 SM,8700,100.0
+via,Hospital,Mais de 5 SM,8800,100.0
+via,Hospital,Mais de 5 SM,8900,100.0
+via,Hospital,Mais de 5 SM,9000,100.0
+via,Hospital,Mais de 5 SM,9100,100.0
+via,Hospital,Mais de 5 SM,9200,100.0
+via,Hospital,Mais de 5 SM,9300,100.0
+via,Hospital,Mais de 5 SM,9400,100.0
+via,Hospital,Mais de 5 SM,9500,100.0
+via,Hospital,Mais de 5 SM,9600,100.0
+via,Hospital,Mais de 5 SM,9700,100.0
+via,Hospital,Mais de 5 SM,9800,100.0
+via,Hospital,Mais de 5 SM,9900,100.0
+via,Hospital,Mais de 5 SM,10000,100.0
+via,Hospital,Mais de 5 SM,10100,100.0
+via,Hospital,Mais de 5 SM,10200,100.0
+via,Hospital,Mais de 5 SM,10300,100.0
+via,Hospital,Mais de 5 SM,10400,100.0
+via,Hospital,Mais de 5 SM,10500,100.0
+via,Hospital,Mais de 5 SM,10600,100.0
+via,Hospital,Mais de 5 SM,10700,100.0
+via,Hospital,Mais de 5 SM,10800,100.0
+via,Hospital,Mais de 5 SM,10900,100.0
+via,Hospital,Mais de 5 SM,11000,100.0
+via,Hospital,Mais de 5 SM,11100,100.0
+via,Hospital,Mais de 5 SM,11200,100.0
+via,Hospital,Mais de 5 SM,11300,100.0
+via,Hospital,Mais de 5 SM,11400,100.0
+via,Hospital,Mais de 5 SM,11500,100.0
+via,Hospital,Mais de 5 SM,11600,100.0
+via,Hospital,Sem dado,0,0.0
+via,Hospital,Sem dado,100,0.0
+via,Hospital,Sem dado,200,0.0
+via,Hospital,Sem dado,300,8.2
+via,Hospital,Sem dado,400,8.2
+via,Hospital,Sem dado,500,8.2
+via,Hospital,Sem dado,600,8.2
+via,Hospital,Sem dado,700,9.29
+via,Hospital,Sem dado,800,9.29
+via,Hospital,Sem dado,900,11.48
+via,Hospital,Sem dado,1000,11.48
+via,Hospital,Sem dado,1100,14.21
+via,Hospital,Sem dado,1200,14.21
+via,Hospital,Sem dado,1300,31.15
+via,Hospital,Sem dado,1400,35.52
+via,Hospital,Sem dado,1500,35.52
+via,Hospital,Sem dado,1600,36.61
+via,Hospital,Sem dado,1700,41.53
+via,Hospital,Sem dado,1800,43.17
+via,Hospital,Sem dado,1900,43.17
+via,Hospital,Sem dado,2000,55.74
+via,Hospital,Sem dado,2100,62.3
+via,Hospital,Sem dado,2200,62.3
+via,Hospital,Sem dado,2300,63.93
+via,Hospital,Sem dado,2400,63.93
+via,Hospital,Sem dado,2500,63.93
+via,Hospital,Sem dado,2600,63.93
+via,Hospital,Sem dado,2700,63.93
+via,Hospital,Sem dado,2800,63.93
+via,Hospital,Sem dado,2900,66.67
+via,Hospital,Sem dado,3000,67.76
+via,Hospital,Sem dado,3100,67.76
+via,Hospital,Sem dado,3200,67.76
+via,Hospital,Sem dado,3300,72.68
+via,Hospital,Sem dado,3400,78.14
+via,Hospital,Sem dado,3500,78.14
+via,Hospital,Sem dado,3600,78.14
+via,Hospital,Sem dado,3700,78.14
+via,Hospital,Sem dado,3800,84.7
+via,Hospital,Sem dado,3900,84.7
+via,Hospital,Sem dado,4000,84.7
+via,Hospital,Sem dado,4100,84.7
+via,Hospital,Sem dado,4200,84.7
+via,Hospital,Sem dado,4300,90.71
+via,Hospital,Sem dado,4400,90.71
+via,Hospital,Sem dado,4500,90.71
+via,Hospital,Sem dado,4600,95.63
+via,Hospital,Sem dado,4700,95.63
+via,Hospital,Sem dado,4800,95.63
+via,Hospital,Sem dado,4900,95.63
+via,Hospital,Sem dado,5000,95.63
+via,Hospital,Sem dado,5100,99.45
+via,Hospital,Sem dado,5200,99.45
+via,Hospital,Sem dado,5300,99.45
+via,Hospital,Sem dado,5400,99.45
+via,Hospital,Sem dado,5500,99.45
+via,Hospital,Sem dado,5600,99.45
+via,Hospital,Sem dado,5700,99.45
+via,Hospital,Sem dado,5800,99.45
+via,Hospital,Sem dado,5900,99.45
+via,Hospital,Sem dado,6000,99.45
+via,Hospital,Sem dado,6100,99.45
+via,Hospital,Sem dado,6200,99.45
+via,Hospital,Sem dado,6300,99.45
+via,Hospital,Sem dado,6400,99.45
+via,Hospital,Sem dado,6500,99.45
+via,Hospital,Sem dado,6600,99.45
+via,Hospital,Sem dado,6700,99.45
+via,Hospital,Sem dado,6800,99.45
+via,Hospital,Sem dado,6900,99.45
+via,Hospital,Sem dado,7000,99.45
+via,Hospital,Sem dado,7100,99.45
+via,Hospital,Sem dado,7200,99.45
+via,Hospital,Sem dado,7300,99.45
+via,Hospital,Sem dado,7400,99.45
+via,Hospital,Sem dado,7500,99.45
+via,Hospital,Sem dado,7600,100.0
+via,Hospital,Sem dado,7700,100.0
+via,Hospital,Sem dado,7800,100.0
+via,Hospital,Sem dado,7900,100.0
+via,Hospital,Sem dado,8000,100.0
+via,Hospital,Sem dado,8100,100.0
+via,Hospital,Sem dado,8200,100.0
+via,Hospital,Sem dado,8300,100.0
+via,Hospital,Sem dado,8400,100.0
+via,Hospital,Sem dado,8500,100.0
+via,Hospital,Sem dado,8600,100.0
+via,Hospital,Sem dado,8700,100.0
+via,Hospital,Sem dado,8800,100.0
+via,Hospital,Sem dado,8900,100.0
+via,Hospital,Sem dado,9000,100.0
+via,Hospital,Sem dado,9100,100.0
+via,Hospital,Sem dado,9200,100.0
+via,Hospital,Sem dado,9300,100.0
+via,Hospital,Sem dado,9400,100.0
+via,Hospital,Sem dado,9500,100.0
+via,Hospital,Sem dado,9600,100.0
+via,Hospital,Sem dado,9700,100.0
+via,Hospital,Sem dado,9800,100.0
+via,Hospital,Sem dado,9900,100.0
+via,Hospital,Sem dado,10000,100.0
+via,Hospital,Sem dado,10100,100.0
+via,Hospital,Sem dado,10200,100.0
+via,Hospital,Sem dado,10300,100.0
+via,Hospital,Sem dado,10400,100.0
+via,Hospital,Sem dado,10500,100.0
+via,Hospital,Sem dado,10600,100.0
+via,Hospital,Sem dado,10700,100.0
+via,Hospital,Sem dado,10800,100.0
+via,Hospital,Sem dado,10900,100.0
+via,Hospital,Sem dado,11000,100.0
+via,Hospital,Sem dado,11100,100.0
+via,Hospital,Sem dado,11200,100.0
+via,Hospital,Sem dado,11300,100.0
+via,Hospital,Sem dado,11400,100.0
+via,Hospital,Sem dado,11500,100.0
+via,Hospital,Sem dado,11600,100.0
