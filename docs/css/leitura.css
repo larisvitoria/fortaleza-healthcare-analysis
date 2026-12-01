@@ -45,4 +45,5 @@ td.num { font-family: var(--mono); font-weight: 500; white-space: nowrap; }
 .status--andamento { background: var(--cinza); }
 
 /* Caixa de observação */
-.destaque { border-left: 4px solid var(--cuidado); background: #fff8; padding: 0.7rem 1rem; margin: 1.4rem 0 0; color: #4a3f3b; font-size: 0.95rem; }
+.destaque { margin: 1.4rem 0; padding: 0.15rem 0 0.15rem 1.1rem; border-left: 3px solid var(--cuidado); background: transparent; 
+            color: #4a3f3b; font-size: 1rem; line-height: 1.7; }
