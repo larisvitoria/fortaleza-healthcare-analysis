@@ -12,44 +12,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;600&display=swap">
 
-  <style>
-    :root {
-      --tinta: #2B2220; --papel: #F8F4EC; --cruz: #B3282D; --vinho: #6E1A22; --cuidado: #3E6B68;
-      --cinza: #6B5F58; --traco: #E6DED1; --traco-forte: #CFC5B6;
-      --serifa: "Fraunces", Georgia, serif;
-      --texto: "IBM Plex Sans", system-ui, sans-serif;
-      --mono: "IBM Plex Mono", ui-monospace, monospace;
-      color-scheme: light;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; background: var(--papel); color: var(--tinta); font: 400 1rem/1.65 var(--texto); -webkit-font-smoothing: antialiased; }
-    a { color: var(--vinho); text-underline-offset: 3px; }
-    a:hover { color: var(--cruz); }
-    :focus-visible { outline: 3px solid var(--cuidado); outline-offset: 3px; border-radius: 4px; }
-
-    main, .rodape { max-width: 760px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2rem); }
-    .voltar { display: inline-block; margin: clamp(1.5rem, 4vw, 2.5rem) 0 0; font: 600 0.88rem/1 var(--texto); }
-    h1 { font: 700 clamp(2rem, 6vw, 3rem)/1.1 var(--serifa); letter-spacing: -0.01em; margin: 1.2rem 0 0.8rem; }
-    .lead { color: var(--cinza); font-size: 1.05rem; margin: 0 0 1rem; }
-    h2 { font: 700 1.35rem/1.25 var(--serifa); margin: 2.6rem 0 0.7rem; padding-top: 1.4rem; border-top: 1px solid var(--traco-forte); }
-    p { margin: 0 0 0.9rem; }
-    ul { margin: 0 0 0.9rem; padding-left: 1.2rem; }
-    li + li { margin-top: 0.4rem; }
-    strong { font-weight: 600; }
-
-    .tabela { overflow-x: auto; margin: 0.4rem 0 1rem; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
-    th {
-      font: 600 0.72rem/1.25 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--cinza);
-      text-align: left; padding: 0.5rem 1rem 0.5rem 0; border-bottom: 1.5px solid var(--traco-forte);
-    }
-    td { padding: 0.6rem 1rem 0.6rem 0; border-bottom: 1px solid var(--traco); }
-    td:first-child { font-weight: 600; }
-    td.num { font-family: var(--mono); font-weight: 500; white-space: nowrap; }
-
-    .rodape { padding-block: 2rem 3rem; margin-top: 2.6rem; border-top: 1px solid var(--traco-forte); color: var(--cinza); font-size: 0.9rem; }
-    .rodape p { margin: 0; }
-  </style>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/leitura.css">
 </head>
 <body>
   <main>
@@ -59,14 +23,16 @@
 
     <h2>Dados</h2>
     <ul>
-      <li><strong>Setores censitários.</strong> Censo 2022 (IBGE): população e rendimento nominal médio dos responsáveis pelos domicílios. Foram analisados 4.268 setores com população, que somam 2.412.350 habitantes.</li>
-      <li><strong>Bairros e regionais.</strong> Malhas do IPLANFOR: 121 bairros.</li>
-      <li><strong>Unidades de saúde.</strong> CNES/DATASUS, só as ativas e com atendimento pelo SUS, em Fortaleza e num entorno de 5&nbsp;km (para os setores de borda não parecerem sem atendimento). São 193 unidades: 143 UBS (postos, centros de saúde e unidades mistas), 13 UPAs (pronto atendimento e pronto-socorro) e 37 hospitais (gerais e especializados). Nove ficam no entorno e entram no cálculo, mas não no mapa.</li>
-      <li><strong>Rede viária.</strong> OpenStreetMap, obtida com o OSMnx.</li>
+      <li><strong>Setores censitários.</strong> Censo 2022 (IBGE) — população e rendimento nominal médio dos responsáveis pelos domicílios. Foram analisados 4.268 setores com população, que somam 2.412.350 habitantes.</li>
+      <li><strong>Bairros e regionais de saúde.</strong> Malhas do IPLANFOR — 121 bairros.</li>
+      <li><strong>Unidades de saúde.</strong> CNES/DATASUS — só as ativas e com atendimento pelo SUS, em Fortaleza e num entorno de 5&nbsp;km (para evitar alarmes falsos nos setores de borda). São 193 unidades: 143 UBS (postos, centros de saúde e unidades mistas), 13 UPAs (pronto atendimento e pronto-socorro) e 37 hospitais (gerais e especializados). Nove ficam no entorno e entram no cálculo, mas não no mapa.</li>
+      <li><strong>Rede viária.</strong> OpenStreetMap — obtida por meio da biblioteca OSMnx.</li>
     </ul>
-    <p>Dados processados em 25/11/2026. Setores sem população e 45 setores do Censo sem correspondência na malha (cerca de 0,7% dos habitantes) ficam fora da análise.</p>
+    <p>Dados acessados em outubro de 2026. Setores sem população e 45 setores do Censo sem correspondência na malha (cerca de 0,7% dos habitantes) ficam fora da análise.</p>
+    <p>Todo o tratamento, da leitura dos arquivos brutos à exportação dos dados do painel, está no notebook de <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/notebooks/preprocessing.ipynb" rel="noopener">pré-processamento</a>.</p>
 
     <h2>Distância e carga</h2>
+    <p>Código: <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/notebooks/preprocessing.ipynb" rel="noopener">preprocessing.ipynb</a>, seção 5.</p>
     <ul>
       <li><strong>Distância.</strong> Para cada setor, medida do centroide (o centro geométrico do setor) até a unidade mais próxima de cada nível, em linha reta, em metros (SIRGAS 2000 / UTM 24S).</li>
       <li><strong>Pelas vias.</strong> O caminho mais curto sobre a malha do OpenStreetMap, a pé para a UBS e de veículo para a UPA e o hospital, respeitando o sentido das ruas. Costuma ser cerca de 1,4 vez a linha reta, então a linha reta mostra o mínimo da desassistência.</li>
@@ -74,7 +40,7 @@
     </ul>
 
     <h2>Desassistência e limiares</h2>
-    <p>Um setor está em desassistência <strong>moderada</strong> quando a distância até a unidade mais próxima passa do primeiro limiar do nível, e <strong>severa</strong> quando passa do segundo.</p>
+    <p>Um setor está em desassistência <strong>moderada</strong> quando a distância até a unidade mais próxima passa do primeiro limiar do nível, e <strong>severa</strong> quando passa do segundo. A classificação está na seção 6 do <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/notebooks/preprocessing.ipynb" rel="noopener">preprocessing.ipynb</a>.</p>
     <div class="tabela">
       <table>
         <thead>
@@ -94,7 +60,7 @@
     <p>Rendimento nominal médio mensal dos responsáveis pelos domicílios do setor, em faixas de salário mínimo (SM, referência de R$&nbsp;1.212): até 2&nbsp;SM, de 2 a 5&nbsp;SM e mais de 5&nbsp;SM. É a média do setor, e não a renda de cada morador: um setor com média de 2&nbsp;SM pode ter moradores muito acima e muito abaixo disso. Por isso as comparações são entre setores de renda média baixa, média ou alta. Os 25 setores sem informação de renda (183 pessoas) ficam fora das barras de renda.</p>
 
     <h2>Simulação de nova unidade</h2>
-    <p>No modo de simulação, um clique no mapa recalcula, em linha reta, quantas pessoas deixariam a desassistência, quem são elas por faixa de renda e quais unidades vizinhas perderiam população. As curvas de cobertura, que a simulação não recalcula, ficam cobertas por um aviso.</p>
+    <p>No modo de simulação, um clique no mapa recalcula, em linha reta, quantas pessoas deixariam a desassistência, quem são elas por faixa de renda e quais unidades vizinhas perderiam população. As curvas de cobertura, que a simulação não recalcula, ficam cobertas por um aviso. O cálculo roda no navegador, em <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/docs/js/simulacao.js" rel="noopener">simulacao.js</a>.</p>
 
     <h2>O que o painel não mostra</h2>
     <ul>
@@ -107,11 +73,19 @@
 
     <h2>Fontes e código</h2>
     <ul>
-      <li><a href="https://www.ibge.gov.br/estatisticas/sociais/populacao/22838-censo-demografico-2022.html" rel="noopener">IBGE, Censo Demográfico 2022</a> (agregados por setores censitários) e <a href="https://mapas.fortaleza.ce.gov.br/mapa/786/setores-censitarios-2022" rel="noopener">malha de setores de Fortaleza</a>.</li>
-      <li>IPLANFOR: malhas de <a href="https://mapas.fortaleza.ce.gov.br/mapa/21/bairros-de-fortaleza" rel="noopener">bairros</a> e de <a href="https://mapas.fortaleza.ce.gov.br/mapa/17/secretarias-executivas-regionais" rel="noopener">regionais</a>.</li>
-      <li><a href="https://datasus.saude.gov.br/cnes" rel="noopener">CNES/DATASUS</a>, Cadastro Nacional de Estabelecimentos de Saúde.</li>
-      <li><a href="https://www.openstreetmap.org/copyright" rel="noopener">© colaboradores do OpenStreetMap</a>, licença ODbL, obtido com o <a href="https://osmnx.readthedocs.io/" rel="noopener">OSMnx</a>.</li>
-      <li><a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis" rel="noopener">Código no GitHub</a> e <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/doc-files/guia_dados.md" rel="noopener">guia dos dados</a>.</li>
+      <li><a href="https://www.ibge.gov.br/estatisticas/sociais/populacao/22838-censo-demografico-2022.html" rel="noopener">IBGE, Censo Demográfico (2022)</a> (agregados por setores censitários). Acesso em outubro de 2026.</li>
+      <li><a href="https://mapas.fortaleza.ce.gov.br/mapa/786/setores-censitarios-2022" rel="noopener">IBGE, malha de setores censitários de Fortaleza (2022)</a>. Acesso em outubro de 2026.</li>
+      <li>IPLANFOR: malhas de <a href="https://mapas.fortaleza.ce.gov.br/mapa/21/bairros-de-fortaleza" rel="noopener">bairros</a> e de <a href="https://mapas.fortaleza.ce.gov.br/mapa/17/secretarias-executivas-regionais" rel="noopener">regionais</a>. Acesso em outubro de 2026.</li>
+      <li><a href="https://datasus.saude.gov.br/cnes" rel="noopener">CNES/DATASUS</a>, Cadastro Nacional de Estabelecimentos de Saúde. Acesso em outubro de 2026.</li>
+      <li><a href="https://www.openstreetmap.org/copyright" rel="noopener">© colaboradores do OpenStreetMap</a>, licença ODbL, obtido com o <a href="https://osmnx.readthedocs.io/" rel="noopener">OSMnx</a>. Acesso em outubro de 2026.</li>
+    </ul>
+    <p>O código-fonte pode ser encontrado em <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis" rel="noopener">github.com/larisvitoria/fortaleza-healthcare-analysis</a>:</p>
+    <ul>
+      <li><a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/notebooks/preprocessing.ipynb" rel="noopener">preprocessing.ipynb</a>: tratamento dos dados, distâncias, carga e classes de desassistência.</li>
+      <li><a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/notebooks/exploratory_analysis.ipynb" rel="noopener">exploratory_analysis.ipynb</a>: análise exploratória e justificativa dos limiares.</li>
+      <li><a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/notebooks/charts.ipynb" rel="noopener">charts.ipynb</a>: gráficos do painel.</li>
+      <li><a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/docs/js/simulacao.js" rel="noopener">simulacao.js</a>: simulação de nova unidade.</li>
+      <li><a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/doc-files/guia_dados.md" rel="noopener">Guia dos dados</a>: colunas e formato dos arquivos gerados.</li>
     </ul>
   </main>
 
