@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>O que encontramos · Quem está longe do cuidado?</title>
+  <meta name="description" content="O que os dados mostram sobre cada hipótese do projeto: distância e carga das UBS, UPAs e hospitais de Fortaleza, por renda e por bairro.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M12 4h8v8h8v8h-8v8h-8v-8H4v-8h8z' fill='%23B3282D'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;600&display=swap">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/leitura.css">
+</head>
+<body>
+  <main>
+    <a class="voltar" href="./">← Voltar ao painel</a>
+    <h1>O que encontramos</h1>
+    <p class="lead">O que os dados mostram sobre cada hipótese do projeto.</p>
+
+    <p class="destaque">
+      Os números usam a distância em linha reta e os limiares descritos na <a href="metodologia.html">metodologia</a>.
+      A renda é a média do setor, por isso falamos de setores de renda média baixa ou alta, e não de pessoas.
+    </p>
+
+    <section class="achado">
+      <div class="achado__topo"><span class="achado__id">H1</span><span class="status status--parcial">Parcialmente sustentada</span></div>
+      <h2>A falta de cobertura está mais na UPA do que na UBS ou no hospital</h2>
+      <p class="hipotese">A distância até a UBS é curta e semelhante entre os bairros; a falta de cobertura se manifesta sobretudo na UPA e no hospital.</p>
+      <ul>
+        <li>A UBS é a mais próxima: 549&nbsp;m de distância mediana entre os bairros, e a de menor variação (o bairro mais distante está 2,8 vezes mais longe que o mais próximo, contra 4,4 na UPA e 4,5 no hospital).</li>
+        <li>A UPA concentra a falta de cobertura: 26,7% da população está além do limiar moderado, contra 14,1% na UBS e 12,7% no hospital.</li>
+        <li>Mas o hospital não é pior que a UBS, e a distância até a UBS varia quase três vezes entre os bairros: não é propriamente semelhante.</li>
+      </ul>
+      <p class="ver"><strong>Onde ver:</strong> curvas de cobertura e ranking de bairros, trocando o nível de cuidado.</p>
+    </section>
+
+    <section class="achado">
+      <div class="achado__topo"><span class="achado__id">H2</span><span class="status status--parcial">Parcialmente sustentada</span></div>
+      <h2>Poucos hospitais concentram muita gente</h2>
+      <p class="hipotese">A carga por unidade é mais desigual que a distância, com poucas unidades concentrando uma parcela desproporcional da população.</p>
+      <ul>
+        <li>A carga é mais desigual que a distância no hospital (índice de Gini de 0,42 contra 0,34) e por pouco na UPA (0,34 contra 0,31), mas não na UBS (0,26 contra 0,32).</li>
+        <li>O décimo de unidades mais carregado atende 29,1% da população no caso dos hospitais, 19,6% na UBS e 15,5% na UPA (uma única unidade, entre 13).</li>
+      </ul>
+      <p class="ver"><strong>Onde ver:</strong> clique em uma unidade no mapa para ver o território que ela atende; o gráfico de carga e renda mostra a carga média por bairro.</p>
+    </section>
+
+    <section class="achado">
+      <div class="achado__topo"><span class="achado__id">H3</span><span class="status status--nao">Não sustentada</span></div>
+      <h2>Quem mora em setores de menor renda está mais longe do hospital, não da UBS</h2>
+      <p class="hipotese">Entre as faixas de renda, a diferença é pequena na distância e maior na carga.</p>
+      <ul>
+        <li>A distância difere bastante entre as faixas. Até a UBS, a mediana é 489&nbsp;m na faixa de até 2&nbsp;SM e 945&nbsp;m na de mais de 5&nbsp;SM; até a UPA, 2.117&nbsp;m e 3.911&nbsp;m.</li>
+        <li>Até o hospital o padrão se inverte: 1.640&nbsp;m para a faixa de até 2&nbsp;SM e 1.029&nbsp;m para a de mais de 5&nbsp;SM.</li>
+        <li>A carga varia em proporção parecida com a da distância, e não maior. O mesmo padrão aparece pelas vias.</li>
+      </ul>
+      <p>
+        Os setores de renda média mais alta ficam mais longe da UBS e da UPA, e os de renda mais baixa, do hospital. A explicação provável é que a rede
+        básica foi instalada onde está a demanda que depende dela, e que moradores de renda mais alta usam mais planos de saúde. É uma hipótese:
+        o painel não tem dados sobre quem usa plano privado.
+      </p>
+      <p class="ver"><strong>Onde ver:</strong> barras de renda e curvas de cobertura por faixa, no nível hospital.</p>
+    </section>
+
+    <section class="achado">
+      <div class="achado__topo"><span class="achado__id">H4</span><span class="status status--sim">Sustentada</span></div>
+      <h2>Cada bairro falha de um jeito</h2>
+      <p class="hipotese">O perfil de deficiência varia entre os bairros, padrão que um mapa único oculta.</p>
+      <ul>
+        <li>Nenhuma dimensão predomina entre os 121 bairros. A pior dimensão mais frequente (carga da UPA) vale para 27 bairros; a menos frequente (distância até a UPA), para 14.</li>
+        <li>Entre as duas ficam a distância até o hospital (24 bairros), a carga do hospital (22), a carga da UBS (19) e a distância até a UBS (15).</li>
+      </ul>
+      <p class="ver"><strong>Onde ver:</strong> coordenadas paralelas: clique em uma linha para destacar um bairro.</p>
+    </section>
+
+    <section class="achado">
+      <div class="achado__topo"><span class="achado__id">H5</span><span class="status status--andamento">Em análise</span></div>
+      <h2>Onde uma nova unidade rende mais</h2>
+      <p class="hipotese">O maior ganho de uma nova unidade se concentra em poucos locais, mais associados a territórios sobrecarregados do que a vazios de distância.</p>
+      <p>Esta hipótese depende de testar a simulação em vários pontos da cidade, e o resultado ainda será acrescentado aqui.</p>
+      <p class="ver"><strong>Onde ver:</strong> botão "Simular nova unidade" no painel, com um clique no mapa.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>
+      <strong>Larissa Vitória Santos Menezes</strong> e <strong>Maria Cecília Alves Castro</strong><br>
+      Universidade Federal do Ceará · Visualização de Dados 2026.2
+    </p>
+  </footer>
+</body>
+</html>
