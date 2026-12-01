@@ -14,19 +14,19 @@ Alunas: Larissa Vitória Santos Menezes (553875) e Maria Cecília Alves Castro (
 
 **[Painel interativo](https://larisvitoria.github.io/fortaleza-healthcare-analysis/)** · **[O que encontramos](https://larisvitoria.github.io/fortaleza-healthcare-analysis/achados.html)** · **[Metodologia](https://larisvitoria.github.io/fortaleza-healthcare-analysis/metodologia.html)**
 
-[![Painel no ar](https://img.shields.io/badge/painel-no%20ar-3E6B68?style=flat-square&logo=githubpages&logoColor=white)](https://larisvitoria.github.io/fortaleza-healthcare-analysis/)
-[![Python](https://img.shields.io/badge/Python-pandas%20%C2%B7%20geopandas-6E1A22?style=flat-square&logo=python&logoColor=white)](requirements.txt)
-[![Vega-Lite](https://img.shields.io/badge/Vega--Lite-Altair-B3282D?style=flat-square)](https://vega.github.io/vega-lite/)
-[![Dados](https://img.shields.io/badge/dados-Censo%202022%20%C2%B7%20CNES%20%C2%B7%20OSM-6B5F58?style=flat-square)](#fontes-de-dados)
-[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-2B2220?style=flat-square)](LICENSE)
+<img src="assets/tags.svg" alt="Painel no ar · Python · Vega-Lite · Censo 2022, CNES e OSM · Licença MIT" height="28">
 
-| 4.268 | 2,4 mi | 193 | 121 |
-|:---:|:---:|:---:|:---:|
-| setores censitários | habitantes | unidades de saúde | bairros |
+<br>
+
+**4.268** setores censitários · **2,4 milhões** de habitantes · **193** unidades de saúde · **121** bairros
+
+<br>
 
 <a href="https://larisvitoria.github.io/fortaleza-healthcare-analysis/">
-  <img src="assets/painel.png" alt="Painel interativo: mapa de desassistência por setor censitário, barras por faixa de renda e ranking dos bairros mais desassistidos" width="720">
+  <img src="assets/painel.png" alt="Painel interativo: mapa de desassistência por setor censitário, barras por faixa de renda e ranking dos bairros mais desassistidos" width="800">
 </a>
+
+<sub><em>Painel interativo, com UBS e distância pelas vias: mapa de desassistência por setor censitário, barras por faixa de renda e os dez bairros mais desassistidos.</em></sub>
 
 </div>
 
