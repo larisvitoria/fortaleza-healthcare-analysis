@@ -12,7 +12,21 @@ Departamento de Computação · Prof.ª Dr.ª Emanuele Marques Rodrigues Santos
 
 Alunas: Larissa Vitória Santos Menezes (553875) e Maria Cecília Alves Castro (553577)
 
-**[Abrir o painel interativo](https://larisvitoria.github.io/fortaleza-healthcare-analysis/)**
+**[Painel interativo](https://larisvitoria.github.io/fortaleza-healthcare-analysis/)** · **[O que encontramos](https://larisvitoria.github.io/fortaleza-healthcare-analysis/achados.html)** · **[Metodologia](https://larisvitoria.github.io/fortaleza-healthcare-analysis/metodologia.html)**
+
+[![Painel no ar](https://img.shields.io/badge/painel-no%20ar-3E6B68?style=flat-square&logo=githubpages&logoColor=white)](https://larisvitoria.github.io/fortaleza-healthcare-analysis/)
+[![Python](https://img.shields.io/badge/Python-pandas%20%C2%B7%20geopandas-6E1A22?style=flat-square&logo=python&logoColor=white)](requirements.txt)
+[![Vega-Lite](https://img.shields.io/badge/Vega--Lite-Altair-B3282D?style=flat-square)](https://vega.github.io/vega-lite/)
+[![Dados](https://img.shields.io/badge/dados-Censo%202022%20%C2%B7%20CNES%20%C2%B7%20OSM-6B5F58?style=flat-square)](#fontes-de-dados)
+[![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-2B2220?style=flat-square)](LICENSE)
+
+| 4.268 | 2,4 mi | 193 | 121 |
+|:---:|:---:|:---:|:---:|
+| setores censitários | habitantes | unidades de saúde | bairros |
+
+<a href="https://larisvitoria.github.io/fortaleza-healthcare-analysis/">
+  <img src="assets/painel.png" alt="Painel interativo: mapa de desassistência por setor censitário, barras por faixa de renda e ranking dos bairros mais desassistidos" width="720">
+</a>
 
 </div>
 
@@ -39,7 +53,24 @@ O painel é dirigido a gestores da saúde municipal, conselhos de saúde, pesqui
 * **Layout responsivo**: versões do painel para telas largas e estreitas;
 * **Saídas prontas**: arquivos para o painel web e um GeoPackage para análise no QGIS.
 
+## O que os dados mostram
+
+O projeto parte de cinco hipóteses, formuladas no início do trabalho e verificadas com o painel. O detalhe de cada uma está na página [O que encontramos](https://larisvitoria.github.io/fortaleza-healthcare-analysis/achados.html).
+
+| Hipótese | Resultado | Conclusão |
+|---|---|---|
+| H1 · Distância | Parcialmente sustentada | A falta de cobertura está mais na UPA do que na UBS ou no hospital: 26,7% da população está além do limiar moderado da UPA em linha reta, e 47,1% pelas vias |
+| H2 · Carga | Parcialmente sustentada | Poucos hospitais concentram muita gente: o décimo mais carregado atende 29,1% da população |
+| H3 · Renda | Não sustentada | Quem mora em setores de menor renda está mais longe do hospital, não da UBS. A UBS e a UPA ficam mais longe dos setores de renda mais alta |
+| H4 · Bairros | Sustentada | Cada bairro falha de um jeito: nenhuma dimensão (distância ou carga, em cada nível) predomina como a pior |
+| H5 · Nova unidade | Parcialmente sustentada | Uma nova unidade rende mais nos vazios de distância do que na sobrecarga isolada |
+
 ## Metodologia em resumo
+
+<details>
+<summary><strong>Ver as decisões de cada etapa</strong></summary>
+
+<br>
 
 | Etapa | Decisão |
 |---|---|
@@ -50,26 +81,32 @@ O painel é dirigido a gestores da saúde municipal, conselhos de saúde, pesqui
 | Renda | Rendimento nominal médio dos responsáveis no setor, em salários mínimos de 2022 (R$ 1.212), nas faixas "Até 2 SM", "De 2 a 5 SM" e "Mais de 5 SM" |
 | Desassistência | Limiares moderado e severo: UBS 1.000 / 1.300 m; UPA 3.500 / 4.500 m; hospital 3.000 / 4.000 m. Nos setores com renda média de até 1 SM, os limiares são multiplicados por 0,8 |
 
-Os limiares servem como referência de leitura e a justificativa está em [exploratory_analysis.ipynb](notebooks/exploratory_analysis.ipynb), e o detalhe de cada etapa, em [preprocessing.ipynb](notebooks/preprocessing.ipynb).
+Os limiares servem como referência de leitura e a justificativa está em [exploratory_analysis.ipynb](notebooks/exploratory_analysis.ipynb). O detalhe de cada etapa está em [preprocessing.ipynb](notebooks/preprocessing.ipynb) e na página [Metodologia](https://larisvitoria.github.io/fortaleza-healthcare-analysis/metodologia.html), que também lista o que o painel não mostra.
+
+</details>
 
 ## Tecnologias
 
 * **Pré-processamento e análise**: Python, com pandas, geopandas, shapely, pyproj, SciPy (árvore KD), OSMnx e NetworkX (rede viária) e Matplotlib;
-* **Visualização**: Altair, que gera as especificações Vega-Lite exibidas no navegador com vega-embed;
+* **Visualização**: Altair, que gera as especificações Vega-Lite exibidas no navegador com Vega, Vega-Lite e vega-embed;
 * **Simulação no navegador**: JavaScript, com proj4js para converter coordenadas;
+* **Páginas e estilo**: HTML e CSS sem framework, com as fontes Fraunces, IBM Plex Sans e IBM Plex Mono;
 * **Publicação**: GitHub Pages, a partir da pasta `docs/`.
 
 ## Estrutura do repositório
 
+<details>
+<summary><strong>Ver a árvore de pastas e os notebooks</strong></summary>
+
 ```text
 .
-├── assets/              # Imagens e logos
+├── assets/              # Logo, captura do painel e imagem de pré-visualização social
 ├── data/
 │   └── raw/             # Dados brutos (não versionados)
 ├── doc-files/           # Documentação do projeto (proposta, apresentação, brand kit e guia dos dados)
 ├── docs/                # Painel publicado no GitHub Pages
 │   ├── data/            # Dados gerados pelo pré-processamento, lidos pela simulação
-│   │   └── qgis/        # GeoPackage para análise no QGIS (não versionado)
+│   │   └── qgis/        # GeoPackage para análise no QGIS (cerca de 34 MB)
 │   ├── css/             # Estilos: base.css (comum), index.css (painel) e leitura.css (textos)
 │   ├── index.html       # Página do painel
 │   ├── achados.html     # O que os dados mostram sobre cada hipótese
@@ -87,6 +124,8 @@ Os limiares servem como referência de leitura e a justificativa está em [explo
 | [preprocessing.ipynb](notebooks/preprocessing.ipynb) | Lê os dados brutos e gera os arquivos finais em `docs/data/` |
 | [exploratory_analysis.ipynb](notebooks/exploratory_analysis.ipynb) | Estatísticas descritivas, justificativa dos limiares e primeira leitura das hipóteses |
 | [charts.ipynb](notebooks/charts.ipynb) | Monta o painel interativo e grava as especificações em `docs/specs/` |
+
+</details>
 
 ## Como executar
 
@@ -113,6 +152,9 @@ pip install -r requirements.txt
 
 **2. Adicione os dados brutos** em `data/raw/`, com estes nomes:
 
+<details>
+<summary><strong>Ver a estrutura esperada de <code>data/raw/</code></strong></summary>
+
 ```text
 data/raw/
 ├── cnes/
@@ -125,6 +167,8 @@ data/raw/
     ├── FORTALEZA_malha_bairros.geojson
     └── FORTALEZA_malha_regionais.geojson
 ```
+
+</details>
 
 Os dados brutos podem ser baixados [aqui](https://drive.google.com/drive/folders/18SR5y5f4VWW7mqXd6kwvelAaIBZW--1U?usp=sharing).
 
@@ -153,8 +197,10 @@ O notebook de visualizações lê os arquivos gerados em `docs/data/`.
 * [Apresentação do projeto](doc-files/apresentacao.pdf): slides da apresentação da proposta;
 * [Brand kit](doc-files/brand-kit.pdf): identidade visual usada no painel;
 * [Guia dos dados](doc-files/guia_dados.md): formato, colunas e uso dos arquivos gerados;
-* [Painel interativo](https://larisvitoria.github.io/fortaleza-healthcare-analysis/): visualização publicada com GitHub Pages.
+* [Painel interativo](https://larisvitoria.github.io/fortaleza-healthcare-analysis/): visualização publicada com GitHub Pages;
+* [O que encontramos](https://larisvitoria.github.io/fortaleza-healthcare-analysis/achados.html): resultado de cada hipótese, com a evidência correspondente no painel;
+* [Metodologia](https://larisvitoria.github.io/fortaleza-healthcare-analysis/metodologia.html): tratamento dos dados, limiares, simulação e limitações.
 
 ## Licença
 
-Distribuído sob a licença descrita em [LICENSE](LICENSE).
+Distribuído sob a licença MIT, descrita em [LICENSE](LICENSE).
