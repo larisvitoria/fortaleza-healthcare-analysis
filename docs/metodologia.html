@@ -28,7 +28,7 @@
       <li><strong>Unidades de saúde.</strong> CNES/DATASUS — só as ativas e com atendimento pelo SUS, em Fortaleza e num entorno de 5&nbsp;km (para evitar alarmes falsos nos setores de borda). São 193 unidades: 143 UBS (postos, centros de saúde e unidades mistas), 13 UPAs (pronto atendimento e pronto-socorro) e 37 hospitais (gerais e especializados). Nove ficam no entorno e entram no cálculo, mas não no mapa.</li>
       <li><strong>Rede viária.</strong> OpenStreetMap — obtida por meio da biblioteca OSMnx.</li>
     </ul>
-    <p>Dados acessados em outubro de 2026. Setores sem população e 45 setores do Censo sem correspondência na malha (cerca de 0,7% dos habitantes) ficam fora da análise.</p>
+    <p>Dados acessados em novembro de 2026. Setores sem população e 45 setores do Censo sem correspondência na malha (cerca de 0,7% dos habitantes) ficam fora da análise.</p>
     <p>Todo o tratamento, da leitura dos arquivos brutos à exportação dos dados do painel, está no notebook de <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/notebooks/preprocessing.ipynb" rel="noopener">pré-processamento</a>.</p>
 
     <h2>Distância e carga</h2>
@@ -54,7 +54,12 @@
       </table>
     </div>
     <p>São <strong>vulneráveis</strong> os setores de renda média de até 1&nbsp;SM (645 setores, 12,4% da população). Neles os limiares são multiplicados por 0,8, porque a mesma distância pesa mais para quem depende de caminhar ou de transporte público.</p>
-    <p>Não há norma oficial para esses valores. Eles vêm de uma <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/notebooks/exploratory_analysis.ipynb" rel="noopener">análise exploratória</a> das distâncias em Fortaleza, ponderadas pela população: o limiar moderado fica aproximadamente entre os percentis 75 e 90, e o severo, entre os percentis 90 e 95, ajustados à ordem de grandeza de deslocamento de cada tipo de serviço. O fator 0,8 é uma escolha do projeto. Como partem da própria distribuição da cidade, os limiares não definem o que seria adequado: são uma referência de leitura, e outros valores mudariam os números do painel.</p>
+    <h2>Como os limiares foram definidos</h2>
+    <p>Nenhum documento oficial que consultamos fixa a distância máxima até uma UBS, uma UPA ou um hospital. Por isso os limiares combinam as referências institucionais disponíveis com a análise da distribuição das distâncias em Fortaleza.</p>
+    <p><strong>UBS.</strong> O Ministério da Saúde trata a possibilidade de acesso a pé como critério de planejamento da UBS, mas não fixa uma distância (BRASIL, 2008). Duas instituições dão ordens de grandeza: o IPPLAN adota um raio de caminhabilidade de 800&nbsp;m para os equipamentos de saúde de Fortaleza (IPPLAN, [2025]), e o Ipea usa 1.000&nbsp;m como distância máxima de caminhada em seu estudo do acesso à saúde nas cidades brasileiras (TOMASIELLO et al., 2023). O limiar moderado da UBS (1.000&nbsp;m) fica no extremo mais permissivo dessa faixa, e o dos setores vulneráveis (800&nbsp;m) coincide com o do IPPLAN.</p>
+    <p><strong>UPA e hospital.</strong> Não encontramos referência oficial de distância para esses serviços. O Ipea, por exemplo, mede o acesso à alta complexidade pelo tempo de viagem (TOMASIELLO et al., 2023). Os limiares da UPA (3.500 e 4.500&nbsp;m) e do hospital (3.000 e 4.000&nbsp;m) dependem, portanto, da análise por percentis.</p>
+    <p><strong>Por que percentis.</strong> Sem norma, tomamos como referência a distribuição das distâncias da própria cidade, ponderada pela população, de modo que cada pessoa conta uma vez. Ler uma distribuição por parcelas definidas da população é prática de instituições oficiais: o IBGE divide a população em classes de percentual definido, de &ldquo;até 5%&rdquo; a &ldquo;mais de 90% até 95%&rdquo;, nas estatísticas de rendimento (IBGE, [2019]), e a OMS usa quintis e decis e distingue as medidas ponderadas pelo tamanho de cada grupo (WHO, 2013). Fixamos os limiares perto desses cortes: o moderado, entre os percentis 75 e 90, e o severo, entre os percentis 90 e 95. Isso coloca UBS, UPA e hospital, que têm escalas muito diferentes, na mesma base de comparação e deixa uma parcela da população grande o bastante para comparar faixas de renda e pequena o bastante para destacar a cauda de maior desassistência. Essas fontes justificam a lógica da análise, e não os valores. A análise está no notebook de <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/notebooks/exploratory_analysis.ipynb" rel="noopener">análise exploratória</a>.</p>
+    <p>O fator 0,8 é uma escolha do projeto. Como parte dos valores vem da própria distribuição da cidade, os limiares não definem o que seria adequado: são uma referência de leitura, e outros valores mudariam os números do painel.</p>
 
     <h2>Renda</h2>
     <p>Rendimento nominal médio mensal dos responsáveis pelos domicílios do setor, em faixas de salário mínimo (SM, referência de R$&nbsp;1.212): até 2&nbsp;SM, de 2 a 5&nbsp;SM e mais de 5&nbsp;SM. É a média do setor, e não a renda de cada morador: um setor com média de 2&nbsp;SM pode ter moradores muito acima e muito abaixo disso. Por isso as comparações são entre setores de renda média baixa, média ou alta. Os 25 setores sem informação de renda (183 pessoas) ficam fora das barras de renda.</p>
@@ -73,11 +78,11 @@
 
     <h2>Fontes e código</h2>
     <ul>
-      <li><a href="https://www.ibge.gov.br/estatisticas/sociais/populacao/22838-censo-demografico-2022.html" rel="noopener">IBGE, Censo Demográfico (2022)</a> (agregados por setores censitários). Acesso em outubro de 2026.</li>
-      <li><a href="https://mapas.fortaleza.ce.gov.br/mapa/786/setores-censitarios-2022" rel="noopener">IBGE, malha de setores censitários de Fortaleza (2022)</a>. Acesso em outubro de 2026.</li>
-      <li>IPLANFOR: malhas de <a href="https://mapas.fortaleza.ce.gov.br/mapa/21/bairros-de-fortaleza" rel="noopener">bairros</a> e de <a href="https://mapas.fortaleza.ce.gov.br/mapa/17/secretarias-executivas-regionais" rel="noopener">regionais</a>. Acesso em outubro de 2026.</li>
-      <li><a href="https://datasus.saude.gov.br/cnes" rel="noopener">CNES/DATASUS</a>, Cadastro Nacional de Estabelecimentos de Saúde. Acesso em outubro de 2026.</li>
-      <li><a href="https://www.openstreetmap.org/copyright" rel="noopener">© colaboradores do OpenStreetMap</a>, licença ODbL, obtido com o <a href="https://osmnx.readthedocs.io/" rel="noopener">OSMnx</a>. Acesso em outubro de 2026.</li>
+      <li><a href="https://www.ibge.gov.br/estatisticas/sociais/populacao/22838-censo-demografico-2022.html" rel="noopener">IBGE, Censo Demográfico (2022)</a> (agregados por setores censitários). Acesso em novembro de 2026.</li>
+      <li><a href="https://mapas.fortaleza.ce.gov.br/mapa/786/setores-censitarios-2022" rel="noopener">IBGE, malha de setores censitários de Fortaleza (2022)</a>. Acesso em novembro de 2026.</li>
+      <li>IPLANFOR: malhas de <a href="https://mapas.fortaleza.ce.gov.br/mapa/21/bairros-de-fortaleza" rel="noopener">bairros</a> e de <a href="https://mapas.fortaleza.ce.gov.br/mapa/17/secretarias-executivas-regionais" rel="noopener">regionais</a>. Acesso em novembro de 2026.</li>
+      <li><a href="https://datasus.saude.gov.br/cnes" rel="noopener">CNES/DATASUS</a>, Cadastro Nacional de Estabelecimentos de Saúde. Acesso em novembro de 2026.</li>
+      <li><a href="https://www.openstreetmap.org/copyright" rel="noopener">© colaboradores do OpenStreetMap</a>, licença ODbL, obtido com o <a href="https://osmnx.readthedocs.io/" rel="noopener">OSMnx</a>. Acesso em novembro de 2026.</li>
     </ul>
     <p>O código-fonte pode ser encontrado em <a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis" rel="noopener">github.com/larisvitoria/fortaleza-healthcare-analysis</a>:</p>
     <ul>
@@ -86,6 +91,15 @@
       <li><a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/notebooks/charts.ipynb" rel="noopener">charts.ipynb</a>: gráficos do painel.</li>
       <li><a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/docs/js/simulacao.js" rel="noopener">simulacao.js</a>: simulação de nova unidade.</li>
       <li><a href="https://github.com/larisvitoria/fortaleza-healthcare-analysis/blob/main/doc-files/guia_dados.md" rel="noopener">Guia dos dados</a>: colunas e formato dos arquivos gerados.</li>
+    </ul>
+
+    <h2>Referências dos limiares</h2>
+    <ul>
+      <li>BRASIL. Ministério da Saúde. <a href="https://bvsms.saude.gov.br/bvs/publicacoes/manual_estrutura_fisica_ubs.pdf" rel="noopener"><em>Manual de estrutura física das unidades básicas de saúde: Saúde da Família</em></a>. 2. ed. Brasília: Ministério da Saúde, 2008.</li>
+      <li>IBGE. <a href="https://ftp.ibge.gov.br/Indicadores_Sociais/Sintese_de_Indicadores_Sociais/Indicadores_Sociais_2018_tabulacoes_especiais/documentacao/Notas_Tecnicas.pdf" rel="noopener"><em>Indicadores Sociais 2018: tabulações especiais sobre as condições de vida da população brasileira: notas técnicas</em></a>. Rio de Janeiro: IBGE, [2019].</li>
+      <li>INSTITUTO DE PLANEJAMENTO DE FORTALEZA (IPPLAN). <a href="https://www.ipplan.fortaleza.ce.gov.br/storage/img/product/document/relatorio-voluntario-local-1735325789-1747228581.pdf" rel="noopener"><em>Relatório Voluntário Local de Fortaleza: versão sintetizada</em></a>. Fortaleza: IPPLAN, [2025].</li>
+      <li>TOMASIELLO, D. B. et al. <a href="https://repositorio.ipea.gov.br/bitstream/11058/11454/4/TD_2832_Web.pdf" rel="noopener"><em>Desigualdades raciais e de renda no acesso à saúde nas cidades brasileiras</em></a>. Brasília: Ipea, 2023. (Texto para Discussão, 2832). DOI: 10.38116/td2832.</li>
+      <li>WORLD HEALTH ORGANIZATION. <a href="https://www.who.int/docs/default-source/gho-documents/health-equity/handbook-on-health-inequality-monitoring/handbook-on-health-inequality-monitoring.pdf" rel="noopener"><em>Handbook on health inequality monitoring: with a special focus on low- and middle-income countries</em></a>. Geneva: WHO, 2013.</li>
     </ul>
   </main>
 
