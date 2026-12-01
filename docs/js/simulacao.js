@@ -8,7 +8,7 @@
  * até o ponto novo.
  *
  * A coordenada do clique vem do próprio Vega, por um sinal que usa invert() sobre a projeção do
- * mapa (ver o patch em index.html). Aqui ela chega já em longitude e latitude.
+ * mapa (ver o patch em js/index.js). Aqui ela chega já em longitude e latitude.
  *
  * Toda a simulação é feita em linha reta, com as colunas x/y em metros (SIRGAS 2000 / UTM 24S).
  * A distância pela malha viária não se recalcula no navegador.

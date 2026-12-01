@@ -1,0 +1,325 @@
+/* ==========================================================================
+   index.css: painel interativo (index.html)
+   Complementa base.css (cores, fontes, reinício, links, foco e rodapé).
+   ========================================================================== */
+
+:root {
+  /* Largura da aba lateral de resultado. */
+  --largura-aba: clamp(310px, 23vw, 380px);
+  --tempo-aba: 0.4s;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  /* "shift": ao abrir a aba, o conteúdo desliza para a esquerda, em vez de ficar coberto! */
+  transition: padding-right var(--tempo-aba) cubic-bezier(.2, .8, .2, 1);
+}
+@media (min-width: 1001px) {
+  body.com-cartao { padding-right: var(--largura-aba); }
+}
+
+.pagina { max-width: 1340px; margin: 0 auto; padding: 0 clamp(1rem, 3vw, 2rem); }
+
+.pular {
+  position: absolute; left: -999px; top: 0.5rem; z-index: 100;
+  background: var(--tinta); color: var(--papel); padding: 0.6rem 1rem; border-radius: 6px;
+}
+.pular:focus { left: 0.5rem; }
+
+/* Cabeçalho */
+.topo {
+  display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: center;
+  padding-block: clamp(2rem, 6vw, 4.5rem) clamp(1.5rem, 3vw, 2.5rem);
+}
+.selo {
+  font: 500 0.78rem/1 var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: var(--cinza);
+  margin: 0 0 1.2rem;
+}
+h1 {
+  font: 700 clamp(2.4rem, 7vw, 4.6rem)/1.02 var(--serifa); letter-spacing: -0.01em;
+  margin: 0 0 1rem; max-width: 12ch;
+}
+.subtitulo {
+  font: 700 clamp(1.1rem, 2.4vw, 1.5rem)/1.3 var(--serifa); color: var(--cruz); margin: 0 0 1.5rem;
+}
+.resumo { max-width: 70ch; margin: 0; color: var(--tinta); font-size: 1.05rem; }
+.motivo { width: clamp(150px, 22vw, 260px); height: auto; }
+
+.principios {
+  list-style: none; counter-reset: p; margin: 1.6rem 0 0; padding: 0;
+  display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; color: var(--cinza); font-size: 0.95rem;
+}
+.principios li { counter-increment: p; }
+.principios li::before { content: counter(p) ". "; font-family: var(--mono); font-weight: 500; color: var(--tinta); }
+
+/* Barra de controles (sempre visível) */
+.barra {
+  position: sticky; top: 0; z-index: 20;
+  background: rgba(248, 244, 236, 0.99); backdrop-filter: blur(6px);
+  border-top: 1px solid var(--traco-forte); border-bottom: 1px solid var(--traco-forte);
+}
+.barra__interno {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.7rem 1.8rem; padding-block: 0.7rem;
+}
+.grupo { display: flex; align-items: center; gap: 0.7rem; }
+.rotulo { font: 600 0.72rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--cinza); }
+
+.segmentado { display: inline-flex; border: 1.5px solid var(--tinta); border-radius: 999px; overflow: hidden; }
+.segmentado label { position: relative; cursor: pointer; }
+.segmentado input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.segmentado span {
+  display: block; padding: 0.42rem 0.95rem; font: 600 0.88rem/1.2 var(--texto);
+  transition: background 0.15s, color 0.15s;
+}
+.segmentado label + label span { border-left: 1.5px solid var(--tinta); }
+.segmentado input:checked + span { background: var(--tinta); color: var(--papel); }
+.segmentado input:not(:checked):hover + span { background: var(--traco); }
+.segmentado label:has(input:focus-visible) { outline: 3px solid var(--cuidado); outline-offset: -3px; }
+
+.acoes { margin-left: auto; display: flex; gap: 0.6rem; flex-wrap: wrap; }
+
+.reiniciar {
+  cursor: pointer; border: 1.5px solid var(--vinho); color: var(--vinho); background: transparent;
+  font: 600 0.88rem/1.2 var(--texto); padding: 0.42rem 1rem; border-radius: 999px;
+  transition: background 0.15s, color 0.15s;
+}
+.reiniciar:hover { background: var(--vinho); color: var(--papel); }
+
+.simular {
+  cursor: pointer; border: 1.5px solid var(--cuidado); color: var(--cuidado); background: transparent;
+  font: 600 0.88rem/1.2 var(--texto); padding: 0.42rem 1rem; border-radius: 999px;
+  transition: background 0.15s, color 0.15s;
+}
+.simular:hover { background: var(--cuidado); color: var(--papel); }
+.simular[aria-pressed="true"] { background: var(--cuidado); color: var(--papel); border-color: var(--cuidado); }
+
+/* Controle desativado enquanto a simulação está ligada */
+.segmentado--travado { opacity: 0.45; }
+.segmentado--travado label { cursor: not-allowed; }
+
+/* ======================================================================
+   Aba lateral de resultado
+   Fica fixa na borda direita, em toda a altura da tela, então o resultado
+   cabe sempre inteiro à vista. A página abre espaço para ela (padding do body).
+   ====================================================================== */
+.aba {
+  --nivel: #8CC2BC;                      
+  --suave: #B9AEA4;
+  --linha: rgba(248, 244, 236, 0.14);
+
+  position: fixed; top: 0; right: 0; bottom: 0; z-index: 35;
+  width: var(--largura-aba);
+  background:
+    /* radial-gradient(120% 55% at 100% 0%, color-mix(in srgb, var(--nivel) 18%, transparent), transparent 62%), */
+    var(--tinta);
+  color: var(--papel);
+  box-shadow: -18px 0 40px -20px rgba(43, 34, 32, 0.6);
+  transform: translateX(100%);
+  visibility: hidden;
+  transition: transform var(--tempo-aba) cubic-bezier(.2, .8, .2, 1), visibility 0s var(--tempo-aba);
+}
+body.com-cartao .aba {
+  transform: none; visibility: visible;
+  transition: transform var(--tempo-aba) cubic-bezier(.2, .8, .2, 1), visibility 0s;
+}
+
+.aba__fechar {
+  position: absolute; top: 0.9rem; right: 0.9rem; z-index: 2; width: 30px; height: 30px;
+  border: 1px solid var(--linha); border-radius: 50%; background: transparent;
+  color: var(--suave); font: 600 0.8rem/1 var(--texto); cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.aba__fechar:hover { background: var(--papel); color: var(--tinta); }
+.aba :focus-visible { outline-color: var(--nivel); }
+
+.cartao {
+  height: 100%; overflow-y: auto; overscroll-behavior: contain;
+  padding: 1.5rem 1.4rem 1.6rem;
+  scrollbar-width: thin; scrollbar-color: var(--linha) transparent;
+}
+.cartao > :first-child { margin-top: 0; }
+
+/* Cabeçalho do resultado */
+.sim-eyebrow {
+  display: flex; align-items: center; gap: 0.55rem; margin: 0 2.4rem 0 0;
+  font: 600 0.7rem/1.2 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--suave);
+}
+.sim-eyebrow::before {
+  content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--nivel);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--nivel) 25%, transparent);
+}
+.sim-titulo { font: 700 1.3rem/1.2 var(--serifa); margin: 0.9rem 2.4rem 0 0; }
+.sim-onde { font: 500 0.7rem/1.3 var(--mono); color: var(--suave); margin: 0.45rem 0 0; opacity: 0.85; }
+
+/* Número principal */
+.sim-num {
+  display: block; margin-top: clamp(0.8rem, 2.4vh, 1.5rem);
+  font: 700 clamp(2.8rem, 8.5vh, 3.9rem)/0.95 var(--serifa); letter-spacing: -0.02em;
+  color: var(--papel); font-variant-numeric: tabular-nums;
+}
+.sim-rotulo { margin: 0.55rem 0 0.8rem; font-size: 0.93rem; line-height: 1.4; color: #E9E1D4; }
+.sim-chip {
+  display: inline-block; padding: 0.3rem 0.7rem; border-radius: 999px;
+  font: 600 0.72rem/1 var(--mono); letter-spacing: 0.04em; color: var(--tinta); background: var(--nivel);
+}
+
+/* Azulejos */
+.sim-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-top: clamp(1rem, 2.6vh, 1.5rem); }
+.sim-tile { padding: 0.8rem 0.85rem; border: 1px solid var(--linha); border-radius: 10px; background: rgba(248, 244, 236, 0.04); }
+.sim-tile b { display: block; font: 700 1.4rem/1 var(--serifa); color: var(--papel); font-variant-numeric: tabular-nums; }
+.sim-tile span { display: block; margin-top: 0.4rem; font-size: 0.77rem; line-height: 1.3; color: var(--suave); }
+
+/* Seções */
+.sim-secao { margin-top: clamp(1.1rem, 2.8vh, 1.6rem); }
+.sim-secao h3 {
+  display: flex; align-items: center; gap: 0.7rem; margin: 0 0 0.75rem;
+  font: 600 0.68rem/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--suave);
+}
+.sim-secao h3::after { content: ""; flex: 1; height: 1px; background: var(--linha); }
+
+/* Renda: barra empilhada */
+.sim-renda { display: flex; gap: 3px; height: 12px; }
+.sim-renda i { display: block; min-width: 4px; border-radius: 3px; background: var(--nivel); }
+.sim-legenda { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin-top: 0.6rem; font-size: 0.75rem; color: var(--suave); }
+.sim-legenda span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.sim-legenda i { width: 8px; height: 8px; border-radius: 2px; background: var(--nivel); }
+.sim-legenda b { font: 500 0.75rem var(--mono); color: var(--papel); }
+
+/* Unidades aliviadas */
+.sim-un + .sim-un { margin-top: 0.85rem; }
+.sim-un__nome { font: 600 0.78rem/1.25 var(--texto); text-transform: uppercase; letter-spacing: 0.02em; }
+.sim-un__barra { display: flex; height: 8px; margin: 0.4rem 0 0.3rem; border-radius: 4px; overflow: hidden; background: var(--linha); }
+.sim-un__barra .fica { background: var(--nivel); }
+.sim-un__barra .sai {
+  flex: 1; background: repeating-linear-gradient(135deg, rgba(248, 244, 236, .55) 0 2px, transparent 2px 5px);
+}
+.sim-un__num { display: flex; justify-content: space-between; font: 500 0.74rem var(--mono); color: var(--suave); }
+.sim-un__num em { font-style: normal; color: var(--papel); }
+
+.cartao .rodape-nota {
+  margin: clamp(1.1rem, 2.8vh, 1.7rem) 0 0; padding-top: 0.9rem; border-top: 1px solid var(--linha);
+  font-size: 0.75rem; line-height: 1.45; color: var(--suave);
+}
+
+/* Em notebooks de pouca altura, o resultado fica mais compacto para caber sem rolar */
+@media (min-width: 1001px) and (max-height: 820px) {
+  .cartao { padding-top: 1.2rem; padding-bottom: 1.2rem; }
+  .sim-tile { padding: 0.65rem 0.75rem; }
+  .sim-tile b { font-size: 1.2rem; }
+  .sim-un + .sim-un { margin-top: 0.65rem; }
+  .cartao .rodape-nota { font-size: 0.72rem; }
+}
+
+/* Celular e tablet: a aba vira uma folha que sobe da base, e a página ganha espaço embaixo */
+@media (max-width: 1000px) {
+  .aba {
+    top: auto; left: 0; width: auto; max-height: 56vh;
+    border-radius: 18px 18px 0 0; box-shadow: 0 -14px 40px -16px rgba(43, 34, 32, 0.6);
+    transform: translateY(100%);
+  }
+  .cartao { max-height: 56vh; height: auto; }
+  body.com-cartao { padding-bottom: 56vh; }
+}
+
+/* Aviso flutuante (toast) com a instrução da simulação */
+.aviso {
+  position: fixed; left: 50%; bottom: 1.4rem; z-index: 40;
+  display: flex; align-items: center; gap: 0.7rem;
+  max-width: min(92vw, 560px); padding: 0.7rem 1.2rem 0.7rem 1rem;
+  background: var(--tinta); color: var(--papel); border-radius: 999px;
+  font: 600 0.9rem/1.35 var(--texto);
+  box-shadow: 0 12px 30px -8px rgba(43, 34, 32, 0.5);
+  opacity: 0; pointer-events: none; transform: translate(-50%, 16px);
+  transition: opacity 0.25s, transform 0.3s cubic-bezier(.2, .8, .2, 1);
+}
+.aviso.visivel { opacity: 1; transform: translate(-50%, 0); }
+.aviso::before {
+  content: ""; flex: none; width: 10px; height: 10px; border-radius: 50%;
+  background: #8CC2BC; animation: pulso 1.6s ease-out infinite;
+}
+.aviso--erro::before { background: #E0585D; animation: none; }
+@keyframes pulso {
+  0% { box-shadow: 0 0 0 0 rgba(140, 194, 188, .7); }
+  100% { box-shadow: 0 0 0 10px rgba(140, 194, 188, 0); }
+}
+
+/* Mira no mapa durante a simulação */
+body.simulando #painel svg { cursor: crosshair; }
+
+/* Painel */
+.dica { margin: 1.4rem 0 0.4rem; color: var(--cinza); font-size: 0.95rem; scroll-margin-top: 5.5rem; }
+#painel {
+  /* "safe": se o painel for mais largo que a área disponível, começa na borda e rola, sem cortar o início */
+  display: flex; justify-content: safe center; overflow-x: auto; padding: 0.5rem 0 2.5rem; min-height: 24rem;
+}
+/* Os controles do Vega ficam escondidos: usamos os da barra acima */
+#painel .vega-bindings { display: none; }
+#painel canvas, #painel svg { max-width: none; }
+
+.estado { align-self: center; text-align: center; color: var(--cinza); }
+.estado strong { display: block; font: 700 1.2rem/1.3 var(--serifa); color: var(--tinta); margin-bottom: 0.4rem; }
+.estado code { font-family: var(--mono); font-size: 0.85em; background: var(--traco); padding: 0.1em 0.4em; border-radius: 4px; }
+.estado--erro strong { color: var(--vinho); }
+.giro {
+  width: 34px; height: 34px; margin: 0 auto 1rem; border-radius: 50%;
+  border: 3px solid var(--traco-forte); border-top-color: var(--cruz); animation: gira 0.9s linear infinite;
+}
+@keyframes gira { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .giro { animation-duration: 3s; }
+  html { scroll-behavior: auto; }
+  body, .aba, .aviso { transition-duration: 0.01s; }
+  .aviso::before { animation: none; }
+}
+
+/* Dica flutuante dos gráficos (tooltip) */
+#vg-tooltip-element.vg-tooltip {
+  font-family: var(--texto); font-size: 12.5px; color: var(--tinta);
+  background: var(--papel); border: 1px solid var(--traco-forte); border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(43, 34, 32, 0.16); padding: 9px 12px;
+}
+#vg-tooltip-element.vg-tooltip table tr td.key { color: var(--cinza); }
+#vg-tooltip-element.vg-tooltip table tr td.value { font-family: var(--mono); font-weight: 500; }
+
+/* Nota metodológica */
+.nota { border-top: 1px solid var(--traco-forte); padding: 2.5rem 0 1rem; }
+.nota h2 { font: 700 clamp(1.6rem, 3.5vw, 2.1rem)/1.15 var(--serifa); margin: 0 0 1.5rem; }
+.nota h3 { font: 600 0.78rem/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--cinza); margin: 2rem 0 0.8rem; }
+.nota dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.4rem 2.4rem; margin: 0; }
+.nota dt { font: 700 1.05rem/1.3 var(--serifa); margin-bottom: 0.25rem; }
+.nota dd { margin: 0; color: #4a3f3b; }
+.nota ul { margin: 0; padding-left: 1.2rem; max-width: 80ch; color: #4a3f3b; }
+.nota li + li { margin-top: 0.4rem; }
+.nota .paginas { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.8rem 1rem; margin: 3rem 0 0.5rem; }
+.botao {
+  --cor: var(--vinho);
+  display: grid; gap: 0.15rem; width: min(100%, 17rem); padding: 0.8rem 1.2rem 0.85rem;
+  background: transparent; border: 1.5px solid var(--traco-forte); border-radius: 10px;
+  color: var(--tinta); text-decoration: none;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.botao__titulo { display: flex; justify-content: space-between; align-items: center; gap: 0.8rem; font: 600 1rem/1.3 var(--texto); }
+.botao__titulo::after { content: "→"; font-weight: 400; color: var(--cor); transition: transform 0.15s, color 0.15s; }
+.botao__texto { font-size: 0.85rem; line-height: 1.4; color: var(--cinza); transition: color 0.15s; }
+.botao--metodo { --cor: var(--cuidado); }
+.botao:hover { background: var(--cor); border-color: var(--cor); color: var(--papel); }
+.botao:hover .botao__texto { color: rgba(248, 244, 236, 0.8); }
+.botao:hover .botao__titulo::after { color: var(--papel); transform: translateX(3px); }
+@media (prefers-reduced-motion: reduce) { .botao__titulo::after { transition: none; } .botao:hover .botao__titulo::after { transform: none; } }
+
+/* Rodapé (base em base.css) */
+.rodape {
+  margin-top: 2.5rem; padding-block: 1.6rem 2.5rem;
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem;
+}
+.rodape strong { color: var(--tinta); }
+
+/* Telas pequenas */
+@media (max-width: 720px) {
+  .topo { grid-template-columns: 1fr; }
+  .motivo { display: none; }
+  .barra__interno { gap: 0.5rem 1rem; }
+  .grupo { flex-wrap: wrap; gap: 0.35rem; }
+  .reiniciar { margin-left: 0; }
+  .segmentado span { padding: 0.4rem 0.75rem; }
+}

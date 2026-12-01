@@ -1,0 +1,43 @@
+/* ==========================================================================
+   base.css: o que é comum às três páginas (index, achados, metodologia)
+   Identidade visual (brand kit), reinício, tipografia de base e rodapé.
+   ========================================================================== */
+
+:root {
+  /* Cores */
+  --tinta: #2B2220;
+  --papel: #F8F4EC;
+  --cruz: #B3282D;
+  --vinho: #6E1A22;
+  --cuidado: #3E6B68;
+  --ambar: #8A5A1F;
+  --cinza: #6B5F58;
+  --traco: #E6DED1;
+  --traco-forte: #CFC5B6;
+
+  /* Fontes: Fraunces (títulos), IBM Plex Sans (texto) e IBM Plex Mono (números) */
+  --serifa: "Fraunces", Georgia, serif;
+  --texto: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--tinta);
+  font: 400 1rem/1.6 var(--texto);
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--vinho); text-underline-offset: 3px; }
+a:hover { color: var(--cruz); }
+:focus-visible { outline: 3px solid var(--cuidado); outline-offset: 3px; border-radius: 4px; }
+
+/* Rodapé (a largura e o espaçamento ficam no CSS de cada página) */
+.rodape { border-top: 1px solid var(--traco-forte); color: var(--cinza); font-size: 0.9rem; }
+.rodape p { margin: 0; }
+.rodape strong { font-weight: 600; }
