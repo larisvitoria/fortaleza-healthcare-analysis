@@ -185,7 +185,7 @@ O notebook de visualizações lê os arquivos gerados em `docs/data/`.
 ## Fontes de dados
 
 - **IBGE**: [Censo Demográfico 2022](https://www.ibge.gov.br/estatisticas/sociais/populacao/22838-censo-demografico-2022.html), agregados por setores censitários (população residente e rendimento nominal médio dos responsáveis), e [malha de setores censitários de Fortaleza](https://mapas.fortaleza.ce.gov.br/mapa/786/setores-censitarios-2022);
-- **IPLANFOR**: malhas de [bairros](https://mapas.fortaleza.ce.gov.br/mapa/21/bairros-de-fortaleza) e de [secretarias executivas regionais](https://mapas.fortaleza.ce.gov.br/mapa/17/secretarias-executivas-regionais) de Fortaleza;
+- **IPLANFOR**: malhas de [bairros](https://mapas.fortaleza.ce.gov.br/mapa/21/bairros-de-fortaleza) em Fortaleza;
 - **CNES/DATASUS**: [Cadastro Nacional de Estabelecimentos de Saúde](https://datasus.saude.gov.br/cnes), com o dicionário de dados;
 - **OpenStreetMap**: malha viária, © [colaboradores do OpenStreetMap](https://www.openstreetmap.org/copyright), sob a licença ODbL, obtida com o [OSMnx](https://osmnx.readthedocs.io/).
 
