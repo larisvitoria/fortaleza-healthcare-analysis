@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="assets/logo-ufc.svg" alt="Universidade Federal do Ceará" height="80">
-
-# Acesso à Saúde em Fortaleza
+<img src="assets/header.png" alt="Acesso à Saúde em Fortaleza · Universidade Federal do Ceará" width="800">
 
 ## **Quem está longe do cuidado? Acesso a UBS, UPAs e hospitais em Fortaleza.**
 
@@ -100,7 +98,7 @@ Os limiares servem como referência de leitura e a justificativa está em [explo
 
 ```text
 .
-├── assets/              # Logo, captura do painel e imagem de pré-visualização social
+├── assets/              # Cabeçalho do README, logo da UFC, captura do painel e imagem de pré-visualização social
 ├── data/
 │   └── raw/             # Dados brutos (não versionados)
 ├── doc-files/           # Documentação do projeto (proposta, apresentação, brand kit e guia dos dados)
