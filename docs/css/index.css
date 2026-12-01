@@ -97,6 +97,35 @@ h1 {
 .segmentado--travado { opacity: 0.45; }
 .segmentado--travado label { cursor: not-allowed; }
 
+/* Busca de bairro: fica na linha da dica, à direita, fora da barra fixa */
+.faixa-dica { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1.5rem; margin: 1.2rem 0 0.4rem; }
+.faixa-dica .dica { margin: 0; flex: 1 1 28rem; min-width: 0; }
+.busca {
+  flex: none; display: inline-flex; align-items: center; gap: 0.5rem;
+  border: 1.5px solid var(--traco-forte); border-radius: 999px; background: rgba(255, 255, 255, 0.55);
+  padding-inline: 0.85rem 0.3rem; color: var(--cinza); transition: border-color 0.15s, opacity 0.15s;
+}
+.busca:hover { border-color: var(--tinta); }
+.busca:focus-within { border-color: var(--tinta); outline: 3px solid var(--cuidado); outline-offset: 2px; }
+.busca__lupa { flex: none; }
+.busca input {
+  width: 10.5rem; border: 0; background: transparent; color: var(--tinta);
+  font: 600 0.88rem/1.2 var(--texto); padding: 0.45rem 0; outline: none;
+}
+.busca input::placeholder { color: var(--cinza); font-weight: 400; }
+.busca--sem-resultado { border-color: var(--cruz); }
+.busca--sem-resultado input { color: var(--cruz); }
+.busca--travada { opacity: 0.45; }
+.busca--travada input { cursor: not-allowed; }
+.busca__limpar {
+  cursor: pointer; border: 0; background: transparent; color: var(--cinza);
+  font: 600 0.8rem/1 var(--texto); width: 1.6rem; height: 1.6rem; border-radius: 50%;
+}
+.busca__limpar[hidden] { display: none; }
+.busca__limpar:hover { background: var(--traco); color: var(--tinta); }
+.busca__limpar:focus-visible { outline: 3px solid var(--cuidado); outline-offset: 1px; }
+.so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
 /* ======================================================================
    Aba lateral de resultado
    Fica fixa na borda direita, em toda a altura da tela, então o resultado
@@ -326,4 +355,7 @@ body.simulando #painel svg { cursor: crosshair; }
   .grupo { flex-wrap: wrap; gap: 0.35rem; }
   .reiniciar { margin-left: 0; }
   .segmentado span { padding: 0.4rem 0.75rem; }
+  .faixa-dica .dica { flex-basis: 100%; }
+  .busca { width: 100%; }
+  .busca input { width: 100%; }
 }

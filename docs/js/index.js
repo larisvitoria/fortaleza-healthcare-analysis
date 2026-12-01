@@ -50,6 +50,10 @@ const areaAba = document.getElementById("aba");
 const areaAviso = document.getElementById("aviso");
 const areaDica = document.getElementById("dica");
 const botaoSimular = document.getElementById("simular");
+const caixaBusca = document.getElementById("busca");
+const campoBusca = document.getElementById("busca-bairro");
+const botaoLimparBusca = document.getElementById("busca-limpar");
+const listaBairros = document.getElementById("lista-bairros");
 const TEXTO_DICA = areaDica.textContent.trim();
 const DICA_SIMULANDO =
   "Clique em qualquer ponto do mapa para abrir ali uma unidade do nível escolhido. " +
@@ -181,6 +185,7 @@ async function montar(leiaute) {
     if (visao) visao.finalize();
     visao = resultado.view;
     leiauteAtual = leiaute;
+    prepararBusca();
     areaPainel.setAttribute("aria-busy", "false");
 
     // Guarda os dados originais do ranking, da dispersão e das coordenadas paralelas,
@@ -211,6 +216,103 @@ async function montar(leiaute) {
     );
   }
 }
+
+// ---------------------------------------------------------------------
+// Busca de bairro
+// ---------------------------------------------------------------------
+// A busca grava no mesmo armazém ("bairro_store") em que o Vega guarda o clique numa
+// linha, barra ou polígono. Por isso ela filtra o painel inteiro, como o clique, e o
+// campo acompanha qualquer seleção feita nos gráficos.
+const semAcento = (texto) => texto.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+let bairrosPorNome = new Map();     // nome sem acento -> { codigo, nome }
+let nomePorCodigo = new Map();      // código do bairro -> nome
+
+/* Lê os bairros do painel já montado e liga o campo a esta montagem da visão. */
+function prepararBusca() {
+  const dados = new Map();
+  for (const linha of visao.data("coordenadas")) dados.set(String(linha.CD_BAIRRO), linha.nome_bairro);
+  nomePorCodigo = dados;
+  bairrosPorNome = new Map([...dados].map(([codigo, nome]) => [semAcento(nome), { codigo, nome }]));
+
+  listaBairros.replaceChildren(...[...dados.values()]
+    .sort((a, b) => a.localeCompare(b, "pt-BR"))
+    .map((nome) => Object.assign(document.createElement("option"), { value: nome })));
+
+  campoBusca.value = "";
+  atualizarBusca();
+  campoBusca.disabled = modoSimulacao;
+  caixaBusca.classList.toggle("busca--travada", modoSimulacao);
+
+  // Um clique num gráfico (ou o botão Reiniciar) muda o armazém: o campo mostra o bairro
+  visao.addDataListener("bairro_store", (_, tuplas) => {
+    const codigo = tuplas.length ? String(tuplas[0].values[0]) : null;
+    campoBusca.value = codigo ? nomePorCodigo.get(codigo) || "" : "";
+    atualizarBusca();
+  });
+}
+
+function atualizarBusca(semResultado = false) {
+  botaoLimparBusca.hidden = campoBusca.value === "";
+  caixaBusca.classList.toggle("busca--sem-resultado", semResultado);
+  campoBusca.setAttribute("aria-invalid", String(semResultado));
+}
+
+/* Acha o bairro digitado: o nome inteiro, ou o único nome que contém o texto. */
+function acharBairro(texto) {
+  const consulta = semAcento(texto);
+  if (!consulta) return null;
+  if (bairrosPorNome.has(consulta)) return bairrosPorNome.get(consulta);
+  const candidatos = [...bairrosPorNome].filter(([nome]) => nome.includes(consulta));
+  return candidatos.length === 1 ? candidatos[0][1] : null;
+}
+
+async function selecionarBairro(codigo) {
+  if (!visao) return;
+  const mudanca = vega.changeset().remove(() => true);
+  if (codigo) {
+    mudanca.insert({ unit: "", fields: [{ type: "E", field: "CD_BAIRRO" }], values: [codigo] });
+  }
+  await visao.change("bairro_store", mudanca).runAsync();
+}
+
+campoBusca.addEventListener("input", () => {
+  atualizarBusca();
+  if (campoBusca.value === "") { selecionarBairro(null); return; }
+  // Escolher uma sugestão da lista (ou digitar o nome inteiro) já aplica o filtro
+  const exato = bairrosPorNome.get(semAcento(campoBusca.value));
+  if (exato) selecionarBairro(exato.codigo);
+});
+
+// Enter ou sair do campo: aceita também um trecho que só combine com um bairro
+campoBusca.addEventListener("change", () => {
+  if (campoBusca.value === "") return;
+  const achado = acharBairro(campoBusca.value);
+  if (achado) {
+    campoBusca.value = achado.nome;
+    atualizarBusca();
+    selecionarBairro(achado.codigo);
+  } else {
+    // Sem bairro correspondente, o painel não fica filtrado por um bairro que o campo não mostra
+    atualizarBusca(true);
+    selecionarBairro(null);
+  }
+});
+
+campoBusca.addEventListener("keydown", (evento) => {
+  if (evento.key === "Escape" && campoBusca.value) {
+    evento.preventDefault();
+    campoBusca.value = "";
+    atualizarBusca();
+    selecionarBairro(null);
+  }
+});
+
+botaoLimparBusca.addEventListener("click", () => {
+  campoBusca.value = "";
+  atualizarBusca();
+  selecionarBairro(null);
+  campoBusca.focus();
+});
 
 // Controles
 function aplicarControle(nome, valor) {
@@ -423,6 +525,9 @@ async function alternarSimulacao() {
   botaoSimular.textContent = modoSimulacao ? "SAIR DA SIMULAÇÃO" : "SIMULAR NOVA UNIDADE";
   areaDica.textContent = modoSimulacao ? DICA_SIMULANDO : TEXTO_DICA;
   travarBase(modoSimulacao);
+  // O clique no mapa da simulação limpa a seleção de bairro; a busca fica parada junto
+  campoBusca.disabled = modoSimulacao || !visao;
+  caixaBusca.classList.toggle("busca--travada", modoSimulacao);
   document.body.classList.toggle("simulando", modoSimulacao);
 
   esconderCartao();                           // some com o território de uma unidade existente
