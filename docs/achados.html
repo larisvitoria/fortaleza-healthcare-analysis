@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light">
   <title>O que encontramos · Quem está longe do cuidado?</title>
-  <meta name="description" content="O que os dados mostram sobre cada hipótese do projeto: distância e carga das UBS, UPAs e hospitais de Fortaleza, por renda e por bairro.">
+  <meta name="description" content="Resultado de cada hipótese do projeto sobre o acesso a UBS, UPAs e hospitais de Fortaleza, com a distância em linha reta e pelas vias.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M12 4h8v8h8v8h-8v8h-8v-8H4v-8h8z' fill='%23B3282D'/%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,84 +17,173 @@
 </head>
 <body>
   <main>
-    <a class="voltar" href="./">← Voltar ao painel</a>
+    <a class="voltar" href="./">Voltar ao painel</a>
     <h1>O que encontramos</h1>
-    <p class="lead">O que os dados mostram sobre cada hipótese do projeto.</p>
+    <p class="lead">Este projeto foi desenvolvido para verificar cinco hipóteses, formuladas no início do trabalho, sobre o acesso a unidades básicas de saúde (UBS), unidades de pronto atendimento (UPA) e hospitais em Fortaleza. A página apresenta o resultado de cada uma e a evidência correspondente no painel.</p>
 
-    <p class="destaque">
-      Cada achado traz a distância em linha reta e pelas vias, porque a linha reta é o limite inferior da desassistência (o caminho pelas vias é cerca de 1,4 vez maior) e só as duas juntas dão uma leitura justa. A carga é sempre calculada em linha reta, e a simulação da H5 também. Os limiares estão descritos na <a href="metodologia.html">metodologia</a>.
-      A renda é a média do setor, por isso falamos de setores de renda média baixa ou alta, e não de pessoas.
-    </p>
+    <nav class="indice" aria-label="Nesta página">
+      <a href="#resumo">Resumo</a>
+      <a href="#h1">H1</a>
+      <a href="#h2">H2</a>
+      <a href="#h3">H3</a>
+      <a href="#h4">H4</a>
+      <a href="#h5">H5</a>
+      <a href="#leitura">Leitura dos números</a>
+    </nav>
 
-    <section class="achado">
+    <section class="secao" id="resumo">
+      <h2>Resumo</h2>
+      <p>Cada hipótese corresponde a uma tarefa de visualização, descrita por uma ação, o que se faz com os dados, e por um alvo, aquilo sobre o que a ação incide, segundo a tipologia de Brehmer e Munzner (<a href="#ref-tarefas">2013</a>). A tabela relaciona as cinco hipóteses a essas tarefas e ao resultado de cada uma.</p>
+      <div class="tabela">
+        <table>
+          <thead>
+            <tr><th scope="col">Hipótese</th><th scope="col">Ação e alvo</th><th scope="col">Resultado</th><th scope="col">Conclusão</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="#h1">H1</a></td><td>Sumarizar a distribuição das distâncias</td><td><span class="status status--parcial">Parcialmente sustentada</span></td><td>A falta de cobertura está mais na UPA do que na UBS ou no hospital.</td></tr>
+            <tr><td><a href="#h2">H2</a></td><td>Identificar e comparar as unidades mais carregadas</td><td><span class="status status--parcial">Parcialmente sustentada</span></td><td>Poucos hospitais concentram muita gente.</td></tr>
+            <tr><td><a href="#h3">H3</a></td><td>Comparar distância e carga entre faixas de renda</td><td><span class="status status--nao">Não sustentada</span></td><td>Quem mora em setores de menor renda está mais longe do hospital, não da UBS.</td></tr>
+            <tr><td><a href="#h4">H4</a></td><td>Comparar os atributos de cada bairro</td><td><span class="status status--sim">Sustentada</span></td><td>Cada bairro falha de um jeito.</td></tr>
+            <tr><td><a href="#h5">H5</a></td><td>Explorar e localizar os pontos de maior ganho</td><td><span class="status status--parcial">Parcialmente sustentada</span></td><td>Uma nova unidade rende mais nos vazios de distância do que na sobrecarga.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="secao" id="h1">
       <div class="achado__topo"><span class="achado__id">H1</span><span class="status status--parcial">Parcialmente sustentada</span></div>
       <h2>A falta de cobertura está mais na UPA do que na UBS ou no hospital</h2>
       <p class="hipotese">A distância até a UBS é curta e semelhante entre os bairros; a falta de cobertura se manifesta sobretudo na UPA e no hospital.</p>
-      <ul>
-        <li>A UBS é a mais próxima: 549&nbsp;m de distância mediana entre os bairros em linha reta e 809&nbsp;m pelas vias. É também a de menor variação: o bairro mais distante está 2,8 vezes mais longe que o mais próximo em linha reta e 2,5 pelas vias, contra 4,4 e 3,7 na UPA e 4,5 e 3,5 no hospital.</li>
-        <li>A UPA concentra a falta de cobertura nas duas medidas: 26,7% da população está além do limiar moderado em linha reta e 47,1% pelas vias, contra 14,1% e 36,6% na UBS e 12,7% e 25,5% no hospital.</li>
-        <li>Mas o hospital não é pior que a UBS: pelas vias, tem bem menos gente além do limiar. E a distância até a UBS, que em linha reta parece curta, deixa 36,6% da população além de 1.000&nbsp;m pelas vias, e varia 2,5 a 2,8 vezes entre os bairros: não é propriamente semelhante.</li>
-      </ul>
-      <p class="ver"><strong>Onde ver:</strong> curvas de cobertura e ranking de bairros, trocando o nível de cuidado e a base de distância.</p>
+      <p class="tarefa">Ação: sumarizar. Alvo: a distribuição das distâncias entre os bairros.</p>
+      <p>A hipótese acerta quanto à UBS, que é a unidade mais próxima e a mais homogênea. A distância mediana entre os bairros é de 549&nbsp;m em linha reta, e o bairro mais distante fica 2,8 vezes mais longe que o mais próximo, medida pela razão entre o 90º e o 10º percentis. Na UPA essa razão é de 4,4, e no hospital, de 4,5.</p>
+      <p>Acerta também quanto à UPA, que concentra a falta de cobertura nas duas bases de distância: 26,7% da população está além do limiar moderado em linha reta, e 47,1% pelas vias.</p>
+      <p>O hospital, por sua vez, não confirma a hipótese. Tem menos gente além do limiar que a UBS, tanto em linha reta (12,7% contra 14,1%) quanto pelas vias (25,5% contra 36,6%). Além disso, a distância até a UBS só parece semelhante entre os bairros em termos relativos, já que pelas vias mais de um terço da população fica além de 1.000&nbsp;m.</p>
+      <div class="tabela">
+        <table>
+          <caption>Distância e desassistência por nível, em linha reta e pelas vias</caption>
+          <thead>
+            <tr><th scope="col">Nível</th><th scope="col">Mediana entre bairros</th><th scope="col">Razão entre percentis 90 e 10</th><th scope="col">População além do limiar moderado</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>UBS</td><td>549&nbsp;m · 809&nbsp;m</td><td>2,8 · 2,5</td><td>14,1% · 36,6%</td></tr>
+            <tr><td>UPA</td><td>2.629&nbsp;m · 3.569&nbsp;m</td><td>4,4 · 3,7</td><td>26,7% · 47,1%</td></tr>
+            <tr><td>Hospital</td><td>1.418&nbsp;m · 2.089&nbsp;m</td><td>4,5 · 3,5</td><td>12,7% · 25,5%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ver">Em cada célula, o primeiro valor é em linha reta e o segundo, pelas vias. Onde ver: curvas de cobertura e ranking de bairros, trocando o nível de cuidado e a base de distância.</p>
     </section>
 
-    <section class="achado">
+    <section class="secao" id="h2">
       <div class="achado__topo"><span class="achado__id">H2</span><span class="status status--parcial">Parcialmente sustentada</span></div>
       <h2>Poucos hospitais concentram muita gente</h2>
       <p class="hipotese">A carga por unidade é mais desigual que a distância, com poucas unidades concentrando uma parcela desproporcional da população.</p>
-      <ul>
-        <li>A carga é mais desigual que a distância no hospital (índice de Gini de 0,42 contra 0,34 em linha reta e 0,30 pelas vias) e por pouco na UPA (0,34 contra 0,31 e 0,29), mas não na UBS (0,26 contra 0,32 e 0,29). A conclusão é a mesma nas duas medidas de distância.</li>
-        <li>O décimo de unidades mais carregado atende 29,1% da população no caso dos hospitais, 19,6% na UBS e 15,5% na UPA (uma única unidade, entre 13).</li>
-      </ul>
-      <p class="ver"><strong>Onde ver:</strong> clique em uma unidade no mapa para ver o território que ela atende; o gráfico de carga e renda mostra a carga média por bairro.</p>
+      <p class="tarefa">Ação: identificar e comparar. Alvo: as unidades de maior carga, que são os extremos da distribuição.</p>
+      <p>A carga, definida como a população que tem a unidade como a mais próxima e calculada sempre em linha reta, é mais desigual que a distância no hospital. O índice de Gini, que vai de 0 (igualdade) a 1 (desigualdade máxima), é de 0,42 para a carga e de 0,34 para a distância em linha reta (0,30 pelas vias). Na UPA a diferença é pequena, de 0,34 contra 0,31 e 0,29.</p>
+      <p>Na UBS ocorre o contrário, pois a carga é mais homogênea que a distância (0,26 contra 0,32 e 0,29). Mesmo assim, o décimo de unidades mais carregado atende de duas a três vezes a parcela proporcional da população, e o caso mais extremo é o dos hospitais, com 29,1%.</p>
+      <div class="tabela">
+        <table>
+          <caption>Desigualdade da carga e da distância</caption>
+          <thead>
+            <tr><th scope="col">Nível</th><th scope="col">Unidades</th><th scope="col">Gini da carga</th><th scope="col">Gini da distância</th><th scope="col">População no décimo mais carregado</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>UBS</td><td>143</td><td>0,26</td><td>0,32 · 0,29</td><td>19,6%</td></tr>
+            <tr><td>UPA</td><td>13</td><td>0,34</td><td>0,31 · 0,29</td><td>15,5%</td></tr>
+            <tr><td>Hospital</td><td>37</td><td>0,42</td><td>0,34 · 0,30</td><td>29,1%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ver">No Gini da distância, o primeiro valor é em linha reta e o segundo, pelas vias. Na UPA, o décimo mais carregado é uma única unidade, entre 13. Onde ver: ao clicar em uma unidade no mapa, o painel mostra o território que ela atende, e o gráfico de renda e carga mostra a carga média por bairro.</p>
     </section>
 
-    <section class="achado">
+    <section class="secao" id="h3">
       <div class="achado__topo"><span class="achado__id">H3</span><span class="status status--nao">Não sustentada</span></div>
       <h2>Quem mora em setores de menor renda está mais longe do hospital, não da UBS</h2>
       <p class="hipotese">Entre as faixas de renda, a diferença é pequena na distância e maior na carga.</p>
-      <ul>
-        <li>A distância difere bastante entre as faixas, em linha reta e pelas vias. Até a UBS, a mediana é 489&nbsp;m (734&nbsp;m pelas vias) na faixa de até 2&nbsp;SM e 945&nbsp;m (1.328&nbsp;m) na de mais de 5&nbsp;SM; até a UPA, 2.117&nbsp;m (2.884&nbsp;m) e 3.911&nbsp;m (5.182&nbsp;m).</li>
-        <li>Até o hospital o padrão se inverte: 1.640&nbsp;m (2.274&nbsp;m pelas vias) para a faixa de até 2&nbsp;SM e 1.029&nbsp;m (1.627&nbsp;m) para a de mais de 5&nbsp;SM.</li>
-        <li>A carga varia em proporção parecida com a da distância, e não maior: na UBS, a faixa de mais de 5&nbsp;SM tem 1,8 vez a carga média da de até 2&nbsp;SM (33.583 contra 18.735 pessoas), e a distância, 1,9 vez em linha reta e 1,8 pelas vias.</li>
-      </ul>
-      <p>
-        Os setores de renda média mais alta ficam mais longe da UBS e da UPA, e os de renda mais baixa, do hospital. A explicação provável é que a rede
-        básica foi instalada onde está a demanda que depende dela, e que moradores de renda mais alta usam mais planos de saúde. É uma hipótese:
-        o painel não tem dados sobre quem usa plano privado.
-      </p>
-      <p class="ver"><strong>Onde ver:</strong> barras de renda e curvas de cobertura por faixa, no nível hospital, nas duas bases de distância.</p>
+      <p class="tarefa">Ação: comparar. Alvo: a relação entre a renda do setor e a distância e a carga.</p>
+      <p>A hipótese não se sustenta, porque a distância varia bastante com a renda. Nos setores de renda média de até 2 salários mínimos (SM), a distância mediana até a UBS é de 489&nbsp;m, contra 945&nbsp;m nos de mais de 5&nbsp;SM, e a relação se repete pelas vias (734&nbsp;m contra 1.328&nbsp;m) e na UPA. No hospital, porém, o padrão se inverte: os setores de renda mais baixa ficam mais longe (1.640&nbsp;m contra 1.029&nbsp;m em linha reta).</p>
+      <div class="tabela">
+        <table>
+          <caption>Distância mediana até a unidade mais próxima, por faixa de renda</caption>
+          <thead>
+            <tr><th scope="col">Faixa de renda</th><th scope="col">UBS</th><th scope="col">UPA</th><th scope="col">Hospital</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Até 2&nbsp;SM</td><td>489&nbsp;m · 734&nbsp;m</td><td>2.117&nbsp;m · 2.884&nbsp;m</td><td>1.640&nbsp;m · 2.274&nbsp;m</td></tr>
+            <tr><td>De 2 a 5&nbsp;SM</td><td>602&nbsp;m · 891&nbsp;m</td><td>2.606&nbsp;m · 3.641&nbsp;m</td><td>1.142&nbsp;m · 1.717&nbsp;m</td></tr>
+            <tr><td>Mais de 5&nbsp;SM</td><td>945&nbsp;m · 1.328&nbsp;m</td><td>3.911&nbsp;m · 5.182&nbsp;m</td><td>1.029&nbsp;m · 1.627&nbsp;m</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Quanto à carga, ela varia em proporção parecida com a da distância, e não maior. Na UBS, a unidade mais próxima dos setores de mais de 5&nbsp;SM atende em média 1,8 vez a população da unidade dos setores de até 2&nbsp;SM (33.583 contra 18.735 pessoas), e a distância mediana é 1,9 vez maior em linha reta e 1,8 pelas vias.</p>
+      <p>Assim, os setores de renda média mais alta ficam mais longe da UBS e da UPA, e os de renda média mais baixa, do hospital. Uma explicação provável para o primeiro caso é que a rede básica foi instalada onde está a demanda que depende dela e que moradores de renda mais alta recorrem mais a planos de saúde. Trata-se de uma hipótese, porque o painel não dispõe de dados sobre planos privados.</p>
+      <p class="ver">Em cada célula, o primeiro valor é em linha reta e o segundo, pelas vias. Onde ver: barras de renda e curvas de cobertura por faixa, no nível hospital, nas duas bases de distância.</p>
     </section>
 
-    <section class="achado">
+    <section class="secao" id="h4">
       <div class="achado__topo"><span class="achado__id">H4</span><span class="status status--sim">Sustentada</span></div>
       <h2>Cada bairro falha de um jeito</h2>
       <p class="hipotese">O perfil de deficiência varia entre os bairros, padrão que um mapa único oculta.</p>
-      <ul>
-        <li>Nenhuma dimensão predomina entre os 121 bairros. Em linha reta, a pior dimensão mais frequente (carga da UPA) vale para 27 bairros e a menos frequente (distância até a UPA), para 14. Pelas vias, são 31 e 12.</li>
-        <li>Entre as duas ficam, em linha reta, a distância até o hospital (24 bairros), a carga do hospital (22), a carga da UBS (19) e a distância até a UBS (15). Pelas vias, a carga da UBS (22), a carga do hospital (22), a distância até o hospital (21) e a distância até a UBS (13).</li>
-      </ul>
-      <p class="ver"><strong>Onde ver:</strong> coordenadas paralelas: clique em uma linha para destacar um bairro; a troca de base muda as distâncias.</p>
+      <p class="tarefa">Ação: comparar. Alvo: os atributos de cada bairro, que são seis dimensões (distância e carga em cada nível).</p>
+      <p>Para testar a hipótese, identificou-se, em cada um dos 121 bairros, a dimensão em que sua posição entre os bairros é a pior, considerando a distância e a carga de cada nível. Se o perfil fosse uniforme, uma mesma dimensão predominaria.</p>
+      <p>Isso não ocorre. A dimensão mais frequente, a carga da UPA, é a pior em 27 bairros em linha reta e em 31 pelas vias, e a menos frequente, a distância até a UPA, em 14 e 12. Como as demais dimensões se distribuem entre esses extremos, cada bairro tem uma deficiência diferente, e um mapa único esconderia essa variação.</p>
+      <div class="tabela">
+        <table>
+          <caption>Bairros em que cada dimensão é a mais deficiente</caption>
+          <thead>
+            <tr><th scope="col">Dimensão</th><th scope="col">Em linha reta</th><th scope="col">Pelas vias</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Carga da UPA</td><td>27</td><td>31</td></tr>
+            <tr><td>Distância até o hospital</td><td>24</td><td>21</td></tr>
+            <tr><td>Carga do hospital</td><td>22</td><td>22</td></tr>
+            <tr><td>Carga da UBS</td><td>19</td><td>22</td></tr>
+            <tr><td>Distância até a UBS</td><td>15</td><td>13</td></tr>
+            <tr><td>Distância até a UPA</td><td>14</td><td>12</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="ver">Onde ver: coordenadas paralelas, em que um clique em uma linha destaca um bairro. A troca de base altera as distâncias.</p>
     </section>
 
-    <section class="achado">
+    <section class="secao" id="h5">
       <div class="achado__topo"><span class="achado__id">H5</span><span class="status status--parcial">Parcialmente sustentada</span></div>
       <h2>Uma nova unidade rende mais nos vazios de distância do que na sobrecarga</h2>
       <p class="hipotese">O maior ganho de uma nova unidade se concentra em poucos locais, mais associados a territórios sobrecarregados do que a vazios de distância.</p>
-      <p>
-        Simulamos uma unidade nova em cada um dos 4.268 setores, em linha reta, e medimos o ganho: quantas pessoas saem da desassistência.
-        Cada local é um vazio de distância (o próprio setor está além do limiar moderado), um território sobrecarregado (a unidade mais próxima está no quintil de maior carga) ou os dois.
-      </p>
-      <ul>
-        <li>O ganho se concentra em poucos locais na UBS e no hospital (índice de Gini do ganho de 0,73 e 0,77): 35% e 39% dos locais não tiram ninguém da desassistência. Na UPA a concentração é menor (0,52), mas o melhor local sozinho já tira 45,0% da população desassistida (290.169 pessoas), contra 11,4% na UBS e 55,7% no hospital.</li>
-        <li>A associação com a sobrecarga não se sustenta. O tipo &ldquo;só sobrecarregado&rdquo; não aparece entre o 1% de locais de maior ganho em nenhum nível, e seu ganho mediano é menor que o do &ldquo;só vazio&rdquo;: 1.863 contra 6.967 pessoas na UBS, 44.852 contra 132.187 na UPA e 11.055 contra 34.333 no hospital.</li>
-        <li>Os melhores locais reúnem vazio e sobrecarga (todo o 1% de maior ganho na UBS e no hospital, e 46,5% na UPA), o que é esperado: as unidades mais carregadas atendem áreas extensas, e sem vazio não há ganho. A sobrecarga sozinha rende alívio de carga, e não saída da desassistência.</li>
-        <li>Na UBS, o local de maior ganho (em Aldeota, 38.909 pessoas) beneficia pouco os setores de até 2&nbsp;SM (3,2% do ganho), o mesmo padrão da H3; o de maior ganho para esses setores fica em Itaperi (10.719 pessoas, 64,9%). No hospital, cerca de 97% do ganho está nos setores de até 2&nbsp;SM.</li>
+      <p class="tarefa">Ação: explorar e localizar. Alvo: os locais de maior ganho para uma nova unidade.</p>
+      <p>Para verificar a hipótese, a simulação do painel foi reproduzida em cada um dos 4.268 setores, tomado como local de uma unidade nova. O ganho é a população que sai da desassistência, e cada local foi classificado como vazio de distância (o próprio setor está além do limiar moderado), território sobrecarregado (a unidade mais próxima está no quintil de maior carga) ou ambos.</p>
+      <p>O ganho se concentra em poucos locais, sobretudo na UBS e no hospital, onde 35% e 39% dos locais não tiram ninguém da desassistência. Na UPA a concentração é menor, mas o melhor local sozinho já faz sair da desassistência 45,0% das pessoas que estão nela.</p>
+      <p>A associação com a sobrecarga, porém, não se sustenta. O tipo &ldquo;só sobrecarregado&rdquo; nunca aparece entre o 1% de locais de maior ganho, e seu ganho mediano é menor que o do &ldquo;só vazio&rdquo;. Os melhores locais reúnem as duas condições, o que é esperado, pois as unidades mais carregadas atendem áreas extensas e, sem vazio de distância, não há ganho a obter. A sobrecarga isolada rende, assim, alívio de carga, e não saída da desassistência.</p>
+      <div class="tabela">
+        <table>
+          <caption>Ganho de uma nova unidade, em pessoas que saem da desassistência</caption>
+          <thead>
+            <tr><th scope="col">Nível</th><th scope="col">Gini do ganho</th><th scope="col">Melhor local</th><th scope="col">Mediana, só vazio</th><th scope="col">Mediana, só sobrecarregado</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>UBS</td><td>0,73</td><td>38.909 (11,4%)</td><td>6.967</td><td>1.863</td></tr>
+            <tr><td>UPA</td><td>0,52</td><td>290.169 (45,0%)</td><td>132.187</td><td>44.852</td></tr>
+            <tr><td>Hospital</td><td>0,77</td><td>170.029 (55,7%)</td><td>34.333</td><td>11.055</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Quanto à renda, o melhor local da UBS fica em Aldeota e beneficia pouco os setores de até 2&nbsp;SM (3,2% do ganho), ao passo que no hospital cerca de 97% do ganho está nesses setores. A simulação considera apenas a distância em linha reta, e os locais testados são os centros dos setores.</p>
+      <p class="ver">Entre parênteses, a parcela da população hoje desassistida que sairia dessa condição com o melhor local. Onde ver: botão &ldquo;Simular nova unidade&rdquo; no painel, com um clique no mapa, por exemplo uma UPA em Fátima ou um hospital em Canindezinho.</p>
+    </section>
+
+    <section class="secao" id="leitura">
+      <h2>Leitura dos números</h2>
+      <p>Os resultados trazem a distância em linha reta e pelas vias porque as duas medem coisas diferentes. A linha reta é o limite inferior da desassistência, já que o percurso pelas vias é, em mediana, cerca de 1,4 vez maior. A carga é sempre calculada em linha reta, e a simulação da H5 também. O painel abre pelas vias, que são a estimativa mais próxima do deslocamento real.</p>
+      <p>A renda é a média do setor censitário, e não a de cada pessoa. Por esse motivo, as comparações são entre setores de renda média baixa, média ou alta, e não entre pessoas, pois um mesmo setor pode abrigar moradores com rendas muito diferentes.</p>
+      <p>Os limiares que definem a desassistência moderada e a severa, com a justificativa de cada um, estão na página de <a href="metodologia.html#limiares">metodologia</a>.</p>
+    </section>
+
+    <section class="secao" id="referencias">
+      <h2>Referências</h2>
+      <ul class="refs">
+        <li id="ref-tarefas">BREHMER, M.; MUNZNER, T. <a href="https://www.cs.ubc.ca/labs/imager/tr/2013/MultiLevelTaskTypology/" rel="noopener"><em>A multi-level typology of abstract visualization tasks</em></a>. Vancouver: University of British Columbia, 2013.</li>
       </ul>
-      <p>
-        A simulação considera só a distância em linha reta, porque a distância pelas vias não se recalcula no navegador, e os locais testados são os centros dos setores. Por isso a H5 só tem leitura nessa base. O resultado mostra onde há mais ganho de distância, e não onde há mais demanda ou capacidade.
-      </p>
-      <p class="ver"><strong>Onde ver:</strong> botão "Simular nova unidade" no painel, com um clique no mapa. Por exemplo, uma UPA em Fátima ou um hospital em Canindezinho.</p>
     </section>
   </main>
 
