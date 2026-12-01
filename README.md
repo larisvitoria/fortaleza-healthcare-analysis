@@ -70,8 +70,13 @@ Os limiares servem como referência de leitura e a justificativa está em [explo
 ├── docs/                # Painel publicado no GitHub Pages
 │   ├── data/            # Dados gerados pelo pré-processamento, lidos pela simulação
 │   │   └── qgis/        # GeoPackage para análise no QGIS (não versionado)
+│   ├── css/             # Estilos: base.css (comum), index.css (painel) e leitura.css (textos)
 │   ├── index.html       # Página do painel
-│   ├── simulacao.js     # Simulação de nova unidade e território de cada unidade
+│   ├── achados.html     # O que os dados mostram sobre cada hipótese
+│   ├── metodologia.html # Tratamento dos dados, limiares e limitações
+│   ├── js/
+│   │   ├── index.js     # Lógica do painel (carga dos gráficos, controles, simulação)
+│   │   └── simulacao.js # Simulação de nova unidade e território de cada unidade
 │   └── specs/           # Especificações Vega-Lite do painel (telas largas e estreitas)
 ├── notebooks/           # Pré-processamento, análise exploratória e visualizações
 └── requirements.txt
