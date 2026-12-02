@@ -21,10 +21,10 @@ Alunas: Larissa Vitória Santos Menezes (553875) e Maria Cecília Alves Castro (
 <br>
 
 <a href="https://larisvitoria.github.io/fortaleza-healthcare-analysis/">
-  <img src="assets/painel.png" alt="Painel interativo: mapa de desassistência por setor censitário, barras por faixa de renda e ranking dos bairros mais desassistidos" width="800">
+  <img src="assets/painel.png" alt="Painel interativo: controles de nível de cuidado e distância, campo de busca de bairro, mapa de desassistência por setor censitário, barras por faixa de renda e ranking dos bairros mais desassistidos" width="800">
 </a>
 
-<sub><em>Painel interativo, com UBS e distância pelas vias: mapa de desassistência por setor censitário, barras por faixa de renda e os dez bairros mais desassistidos.</em></sub>
+<sub><em>Painel interativo, com UBS e distância pelas vias: busca de bairro, mapa de desassistência por setor censitário, barras por faixa de renda e os dez bairros mais desassistidos.</em></sub>
 
 </div>
 
@@ -46,6 +46,7 @@ O painel é dirigido a gestores da saúde municipal, conselhos de saúde, pesqui
 * **Carga das unidades**: população para a qual cada unidade é a referência geográfica mais próxima;
 * **Recorte por renda**: desigualdade de acesso entre faixas de renda, em salários mínimos;
 * **Painel interativo e coordenado**: indicadores, mapa de setores, barras de renda, ranking de bairros, curvas de cobertura, dispersão de renda × carga e coordenadas paralelas, com seleção por nível de cuidado, base de distância, faixa de renda e bairro;
+* **Busca de bairro**: campo para localizar um bairro pelo nome, com ou sem acento, ou escolhê-lo na lista. A busca filtra o painel inteiro, como o clique em um bairro, e o campo acompanha as seleções feitas nos gráficos;
 * **Território de uma unidade**: ao clicar em uma unidade no mapa, o painel destaca os setores dos quais ela é a mais próxima;
 * **Simulação de nova unidade**: ao clicar em um ponto do mapa, o navegador recalcula quantas pessoas sairiam da desassistência, quem são elas por faixa de renda e quanto cairia a carga das unidades vizinhas;
 * **Layout responsivo**: versões do painel para telas largas e estreitas;
